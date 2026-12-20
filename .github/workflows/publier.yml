@@ -31,12 +31,13 @@ jobs:
       - name: Collecter le fil et construire le site
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}/
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
         run: python scripts/build.py
       - name: Archiver le fil du jour
         run: |
           git config user.name "meridio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/fil.json
+          git add data/fil.json data/metrics-history.json data/metrics-latest.json
           git diff --cached --quiet || (git commit -m "Fil du $(date -u +%F)" && git pull --rebase -q origin main && git push)
       - id: idx
         run: echo "key=$(python -c "import json;print(json.load(open('config.json')).get('indexnow_key',''))")" >> "$GITHUB_OUTPUT"

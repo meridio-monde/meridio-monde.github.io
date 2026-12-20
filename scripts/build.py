@@ -180,6 +180,9 @@ def norm_title(t: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", plain(t)).strip()[:90]
 
 
+FEED_STATUS: list = []  # santé des flux, pour le tableau de bord
+
+
 def collect(old: dict) -> tuple[list, bool]:
     fresh = []
     ok = 0
@@ -189,7 +192,9 @@ def collect(old: dict) -> tuple[list, bool]:
             ok += 1
         except Exception as e:  # un flux en panne ne bloque jamais la publication
             print(f"  ! {feed['name']}: {e.__class__.__name__}: {e}"[:200], file=sys.stderr)
+            FEED_STATUS.append({"name": feed["name"], "ok": False, "n": 0})
             continue
+        FEED_STATUS.append({"name": feed["name"], "ok": True, "n": len(items)})
         n = 0
         for it in items[:40]:
             rub = classify(it["title"], feed["name"])
@@ -605,6 +610,8 @@ def main():
     if contact:
         exp = (NOW + dt.timedelta(days=180)).strftime("%Y-%m-%dT00:00:00Z")
         (wk / "security.txt").write_text(f"Contact: {contact}\nExpires: {exp}\nPreferred-Languages: fr, en\n", encoding="utf-8")
+    import dashboard
+    dashboard.run(root=ROOT, dist=DIST, cfg=CFG, items=items, feeds=FEED_STATUS, rubrics=RUBRICS, now=NOW, fr_date=fr_date)
     print(f"OK : {len(P)} pages, {len(items)} titres dans le fil, édition « {edition} », adresse : {base or '(relative)'}")
 
 

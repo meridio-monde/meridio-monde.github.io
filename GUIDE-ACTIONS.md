@@ -1,4 +1,10 @@
-# Guide express : mettre Meridio sur son propre domaine et commencer à gagner de l'argent
+# Guide express : faire connaître Meridio et commencer à gagner de l'argent (100 % gratuit)
+
+> **Version gratuite (choisie)** : le site reste à l'adresse **https://quentinniel1403-beep.github.io/Meridio/**, avec HTTPS inclus.
+> Les étapes 1 à 3 (domaine payant) sont **facultatives**, tu peux passer directement à l'étape 4.
+> ⚠️ Dans GitHub → Settings → Pages, le champ *Custom domain* doit rester **vide** tant que tu n'as pas acheté de domaine. Sinon, le site devient inaccessible.
+>
+> Tableau de bord : **https://quentinniel1403-beep.github.io/Meridio/tableau-de-bord.html**
 
 Compte environ 45 minutes en tout, faisable sur iPad. Fais les étapes dans l'ordre.
 Pour chaque étape, il y a un lien direct, quoi cliquer, et ce qu'il faut **m'envoyer** (ou écrire toi-même dans `config.json`).
@@ -75,10 +81,10 @@ La propagation peut prendre de quelques minutes à quelques heures.
 
 ---
 
-## Étape 5 : apparaître dans Google (≈ 5 min, à faire APRÈS l'étape 3)
+## Étape 5 : apparaître dans Google (≈ 5 min)
 
 1. Ouvre **https://search.google.com/search-console**.
-2. Ajoute une propriété, puis choisis **Préfixe de l'URL** et tape `https://meridio.fr/`.
+2. Ajoute une propriété, puis choisis **Préfixe de l'URL** et tape `https://quentinniel1403-beep.github.io/Meridio/` (ou ton domaine si tu en as acheté un).
 3. Comme méthode de validation, choisis **Balise HTML**. Google affiche une ligne qui ressemble à :
    `<meta name="google-site-verification" content="AbC123xyz..." />`
 4. 👉 **Envoie-moi** seulement la valeur entre guillemets de `content="…"`. Je l'ajoute, le site se reconstruit, puis tu cliques sur **Valider**.
