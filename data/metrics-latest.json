@@ -1,13 +1,13 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T15:33+00:00",
- "generated_fr": "20 déc. 2026 · 16 h 33",
- "items": 130,
+ "generated": "2026-12-20T15:47+00:00",
+ "generated_fr": "20 déc. 2026 · 16 h 47",
+ "items": 132,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 59
+   "n": 61
   },
   {
    "id": "macroeconomie",
@@ -27,7 +27,7 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 13
+   "n": 12
   },
   {
    "id": "energie-climat",
@@ -37,7 +37,7 @@
   {
    "id": "societe",
    "label": "Société",
-   "n": 8
+   "n": 9
   },
   {
    "id": "sciences",
@@ -46,12 +46,12 @@
   }
  ],
  "sources": {
+  "RFI": 23,
+  "Le Monde · Économie": 21,
   "Le Monde · International": 22,
   "France 24": 17,
   "Le Monde · Sciences": 9,
-  "RFI": 21,
-  "Le Monde · Économie": 20,
-  "Le Monde · Pixels": 11,
+  "Le Monde · Pixels": 10,
   "Le Monde · Planète": 19,
   "BCE": 2,
   "ONU Info": 6,
@@ -112,7 +112,7 @@
  "traffic": null,
  "setup": {
   "Site en ligne et mis à jour chaque jour": true,
-  "Mesure d'audience GoatCounter": false,
+  "Mesure d'audience GoatCounter": true,
   "Lecture du trafic par le tableau de bord (GOATCOUNTER_TOKEN)": false,
   "Google Search Console": false,
   "Bing Webmaster Tools": false,
@@ -124,11 +124,6 @@
  "advice": [
   {
    "p": 1,
-   "k": "mesure",
-   "t": "Activer la mesure d'audience GoatCounter (étape 4 du guide) : sans chiffres, impossible d'optimiser."
-  },
-  {
-   "p": 1,
    "k": "seo",
    "t": "Valider le site dans Google Search Console et envoyer sitemap.xml (étape 5 du guide)."
   },
@@ -136,6 +131,11 @@
    "p": 1,
    "k": "revenus",
    "t": "Créer une page Ko-fi ou Liberapay : les boutons « Soutenir » restent cachés tant qu'aucun lien n'est renseigné."
+  },
+  {
+   "p": 2,
+   "k": "mesure",
+   "t": "Ajouter le secret GOATCOUNTER_TOKEN dans GitHub pour que le tableau de bord lise le trafic."
   },
   {
    "p": 3,

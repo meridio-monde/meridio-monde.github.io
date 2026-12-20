@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-20T15:33+00:00",
+ "updated": "2026-12-20T15:47+00:00",
  "items": [
+  {
+   "t": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
+   "u": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-20T15:39+00:00"
+  },
+  {
+   "t": "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html",
+   "s": "Le Monde · Économie",
+   "r": "societe",
+   "d": "2026-12-20T15:30+00:00"
+  },
+  {
+   "t": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
+   "u": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-20T15:09+00:00"
+  },
   {
    "t": "En Israël, le chef de la diplomatie française, Jean-Noël Barrot, et Yaïr Lapid, son homologue, amorcent le rapprochement des deux pays",
    "u": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-le-chef-de-la-diplomatie-francaise-jean-noel-barrot-et-yair-lapid-son-homologue-amorcent-le-rapprochement-des-deux-pays_6823759_3210.html",
@@ -903,13 +924,6 @@
    "s": "Le Monde · Pixels",
    "r": "technologie",
    "d": "2026-12-17T15:58+00:00"
-  },
-  {
-   "t": "De la condamnation de Mounim Sabhi à l’affaire Pormanove, les premiers pas du « bannissement numérique »",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/17/de-la-condamnation-de-mounim-sabhi-a-l-affaire-pormanove-les-premiers-pas-du-bannissement-numerique_6822568_4408996.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-17T15:34+00:00"
   }
  ],
  "fx": {
