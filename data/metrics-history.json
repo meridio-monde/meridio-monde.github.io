@@ -1,11 +1,11 @@
 [
  {
   "date": "2026-12-20",
-  "items": 141,
+  "items": 142,
   "feeds_ok": 10,
   "feeds": 10,
   "rub": {
-   "geopolitique": 73,
+   "geopolitique": 74,
    "macroeconomie": 20,
    "marches": 0,
    "entreprises": 4,
@@ -14,7 +14,7 @@
    "societe": 9,
    "sciences": 5
   },
-  "visits_yesterday": null,
-  "visits_30d": null
+  "visits_yesterday": 0,
+  "visits_30d": 0
  }
 ]

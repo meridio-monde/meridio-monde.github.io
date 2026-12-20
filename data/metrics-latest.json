@@ -1,13 +1,13 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T18:19+00:00",
- "generated_fr": "20 déc. 2026 · 19 h 19",
- "items": 141,
+ "generated": "2026-12-20T18:21+00:00",
+ "generated_fr": "20 déc. 2026 · 19 h 21",
+ "items": 142,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 73
+   "n": 74
   },
   {
    "id": "macroeconomie",
@@ -46,10 +46,10 @@
   }
  ],
  "sources": {
+  "France 24": 22,
   "RFI": 28,
   "Le Monde · Économie": 23,
   "Le Monde · International": 25,
-  "France 24": 21,
   "Le Monde · Planète": 19,
   "Le Monde · Sciences": 7,
   "Le Monde · Pixels": 9,
@@ -109,7 +109,44 @@
    "n": 20
   }
  ],
- "traffic": null,
+ "traffic": {
+  "daily": {
+   "2026-11-20": 0,
+   "2026-11-21": 0,
+   "2026-11-22": 0,
+   "2026-11-23": 0,
+   "2026-11-24": 0,
+   "2026-11-25": 0,
+   "2026-11-26": 0,
+   "2026-11-27": 0,
+   "2026-11-28": 0,
+   "2026-11-29": 0,
+   "2026-11-30": 0,
+   "2026-12-01": 0,
+   "2026-12-02": 0,
+   "2026-12-03": 0,
+   "2026-12-04": 0,
+   "2026-12-05": 0,
+   "2026-12-06": 0,
+   "2026-12-07": 0,
+   "2026-12-08": 0,
+   "2026-12-09": 0,
+   "2026-12-10": 0,
+   "2026-12-11": 0,
+   "2026-12-12": 0,
+   "2026-12-13": 0,
+   "2026-12-14": 0,
+   "2026-12-15": 0,
+   "2026-12-16": 0,
+   "2026-12-17": 0,
+   "2026-12-18": 0,
+   "2026-12-19": 0,
+   "2026-12-20": 0
+  },
+  "pages": [],
+  "refs": [],
+  "total_30d": 0
+ },
  "setup": {
   "Site en ligne et mis à jour chaque jour": true,
   "Mesure d'audience GoatCounter": true,
@@ -134,13 +171,18 @@
   },
   {
    "p": 2,
-   "k": "mesure",
-   "t": "Ajouter le secret GOATCOUNTER_TOKEN dans GitHub pour que le tableau de bord lise le trafic."
+   "k": "audience",
+   "t": "Moins de 300 visites en 30 jours : partager le fil sur les réseaux (X, LinkedIn, Reddit r/france) et soigner les titres des pages."
   },
   {
    "p": 3,
    "k": "contenu",
    "t": "Rubriques vides dans le fil : Marchés & Finance. Ajouter une source ou des mots-clés."
+  },
+  {
+   "p": 3,
+   "k": "seo",
+   "t": "Aucune visite venant de Google pour l'instant : c'est normal les premières semaines, vérifier l'indexation dans Search Console."
   }
  ]
 }
