@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T18:21+00:00",
- "generated_fr": "20 déc. 2026 · 19 h 21",
+ "generated": "2026-12-20T18:32+00:00",
+ "generated_fr": "20 déc. 2026 · 19 h 32",
  "items": 142,
  "rubrics": [
   {
@@ -151,7 +151,7 @@
   "Site en ligne et mis à jour chaque jour": true,
   "Mesure d'audience GoatCounter": true,
   "Lecture du trafic par le tableau de bord (GOATCOUNTER_TOKEN)": true,
-  "Google Search Console": false,
+  "Google Search Console": true,
   "Bing Webmaster Tools": false,
   "Dons Ko-fi": false,
   "Dons Liberapay": false,
@@ -159,11 +159,6 @@
   "Identité de l'éditeur (obligatoire dès les premiers revenus)": false
  },
  "advice": [
-  {
-   "p": 1,
-   "k": "seo",
-   "t": "Valider le site dans Google Search Console et envoyer sitemap.xml (étape 5 du guide)."
-  },
   {
    "p": 1,
    "k": "revenus",
