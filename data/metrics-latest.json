@@ -1,13 +1,13 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T18:32+00:00",
- "generated_fr": "20 déc. 2026 · 19 h 32",
- "items": 142,
+ "generated": "2026-12-20T18:42+00:00",
+ "generated_fr": "20 déc. 2026 · 19 h 42",
+ "items": 143,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 74
+   "n": 75
   },
   {
    "id": "macroeconomie",
@@ -46,10 +46,10 @@
   }
  ],
  "sources": {
+  "Le Monde · International": 26,
   "France 24": 22,
   "RFI": 28,
   "Le Monde · Économie": 23,
-  "Le Monde · International": 25,
   "Le Monde · Planète": 19,
   "Le Monde · Sciences": 7,
   "Le Monde · Pixels": 9,
