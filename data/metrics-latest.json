@@ -1,13 +1,13 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T15:05+00:00",
- "generated_fr": "20 déc. 2026 · 16 h 05",
+ "generated": "2026-12-20T15:27+00:00",
+ "generated_fr": "20 déc. 2026 · 16 h 27",
  "items": 130,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 58
+   "n": 59
   },
   {
    "id": "macroeconomie",
@@ -27,7 +27,7 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 14
+   "n": 13
   },
   {
    "id": "energie-climat",
@@ -46,12 +46,12 @@
   }
  ],
  "sources": {
-  "Le Monde · International": 21,
+  "Le Monde · International": 22,
   "France 24": 17,
   "Le Monde · Sciences": 9,
   "RFI": 21,
   "Le Monde · Économie": 20,
-  "Le Monde · Pixels": 12,
+  "Le Monde · Pixels": 11,
   "Le Monde · Planète": 19,
   "BCE": 2,
   "ONU Info": 6,
