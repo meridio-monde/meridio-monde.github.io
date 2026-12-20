@@ -12,6 +12,7 @@ import datetime as dt
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from html import escape
@@ -44,7 +45,11 @@ def goatcounter(code: str, token: str, today: dt.date) -> dict | None:
         req = urllib.request.Request(f"https://{code}.goatcounter.com/api/v0/{path}?{urllib.parse.urlencode(q)}",
                                      headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
                                               "User-Agent": "meridio-dashboard"})
-        return json.load(urllib.request.urlopen(req, timeout=30))
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=30))
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "replace")[:300]
+            raise RuntimeError(f"HTTP {e.code} sur {path} : {body}") from None
 
     out = {"daily": {}, "pages": [], "refs": []}
     try:
@@ -53,8 +58,10 @@ def goatcounter(code: str, token: str, today: dt.date) -> dict | None:
             out["daily"][s.get("day", "")[:10]] = int(s.get("daily", 0))
         out["total_30d"] = int(tot.get("total", sum(out["daily"].values())))
     except Exception as e:
-        print(f"  ! GoatCounter total : {e}"[:200], file=sys.stderr)
-        return None
+        print(f"  ! GoatCounter total : {e}"[:400], file=sys.stderr)
+        if "HTTP 404" not in str(e):
+            return None
+        out["total_30d"] = 0  # compte branché, aucune visite enregistrée pour l'instant
     try:
         out["pages"] = [{"path": h.get("path", ""), "title": h.get("title", ""), "count": int(h.get("count", 0))}
                         for h in api("stats/hits", limit=10).get("hits", [])]
