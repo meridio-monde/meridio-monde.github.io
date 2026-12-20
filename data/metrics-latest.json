@@ -1,8 +1,8 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T18:42+00:00",
- "generated_fr": "20 déc. 2026 · 19 h 42",
- "items": 143,
+ "generated": "2026-12-20T18:47+00:00",
+ "generated_fr": "20 déc. 2026 · 19 h 47",
+ "items": 148,
  "rubrics": [
   {
    "id": "geopolitique",
@@ -12,12 +12,12 @@
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 20
+   "n": 18
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 0
+   "n": 7
   },
   {
    "id": "entreprises",
@@ -46,13 +46,14 @@
   }
  ],
  "sources": {
+  "RFI": 30,
   "Le Monde · International": 26,
   "France 24": 22,
-  "RFI": 28,
-  "Le Monde · Économie": 23,
+  "Le Monde · Économie": 22,
   "Le Monde · Planète": 19,
   "Le Monde · Sciences": 7,
   "Le Monde · Pixels": 9,
+  "Le Monde · Argent": 4,
   "BCE": 2,
   "ONU Info": 6,
   "Réserve fédérale": 1
@@ -80,6 +81,11 @@
   },
   {
    "name": "Le Monde · Économie",
+   "ok": true,
+   "n": 20
+  },
+  {
+   "name": "Le Monde · Argent",
    "ok": true,
    "n": 20
   },
@@ -168,11 +174,6 @@
    "p": 2,
    "k": "audience",
    "t": "Moins de 300 visites en 30 jours : partager le fil sur les réseaux (X, LinkedIn, Reddit r/france) et soigner les titres des pages."
-  },
-  {
-   "p": 3,
-   "k": "contenu",
-   "t": "Rubriques vides dans le fil : Marchés & Finance. Ajouter une source ou des mots-clés."
   },
   {
    "p": 3,

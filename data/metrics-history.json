@@ -1,13 +1,13 @@
 [
  {
   "date": "2026-12-20",
-  "items": 143,
-  "feeds_ok": 10,
-  "feeds": 10,
+  "items": 148,
+  "feeds_ok": 11,
+  "feeds": 11,
   "rub": {
    "geopolitique": 75,
-   "macroeconomie": 20,
-   "marches": 0,
+   "macroeconomie": 18,
+   "marches": 7,
    "entreprises": 4,
    "technologie": 10,
    "energie-climat": 20,

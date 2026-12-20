@@ -1,12 +1,26 @@
 {
- "updated": "2026-12-20T18:42+00:00",
+ "updated": "2026-12-20T18:47+00:00",
  "items": [
+  {
+   "t": "Handball: les Bleues écrasent l'Allemagne et remportent leur 2e Euro",
+   "u": "https://www.rfi.fr/fr/sports/20261220-handball-les-bleues-%C3%A9crasent-l-allemagne-et-remportent-leur-2e-euro",
+   "s": "RFI",
+   "r": "marches",
+   "d": "2026-12-20T18:40+00:00"
+  },
   {
    "t": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
    "u": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
    "s": "Le Monde · International",
    "r": "geopolitique",
    "d": "2026-12-20T18:30+00:00"
+  },
+  {
+   "t": "Mali: dix civils d'une même famille tués par un drone, l'armée et Africa Corps mis en cause",
+   "u": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-20T18:25+00:00"
   },
   {
    "t": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
@@ -663,7 +677,7 @@
    "t": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
    "u": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
    "s": "Le Monde · Économie",
-   "r": "geopolitique",
+   "r": "marches",
    "d": "2026-12-19T16:00+00:00"
   },
   {
@@ -779,6 +793,13 @@
    "d": "2026-12-19T05:30+00:00"
   },
   {
+   "t": "Le régime matrimonial est-il vraiment pour la vie ?",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html",
+   "s": "Le Monde · Argent",
+   "r": "marches",
+   "d": "2026-12-19T05:00+00:00"
+  },
+  {
    "t": "Climat, biodiversité : six livres conseillés par les invités de « Chaleur humaine »",
    "u": "https://www.lemonde.fr/planete/article/2026/12/19/climat-biodiversite-six-livres-conseilles-par-les-invites-de-chaleur-humaine_6823350_3244.html",
    "s": "Le Monde · Planète",
@@ -795,13 +816,6 @@
   {
    "t": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
    "u": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-19T05:00+00:00"
-  },
-  {
-   "t": "Le régime matrimonial est-il vraiment pour la vie ?",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html",
    "s": "Le Monde · Économie",
    "r": "macroeconomie",
    "d": "2026-12-19T05:00+00:00"
@@ -840,6 +854,13 @@
    "s": "Le Monde · Planète",
    "r": "energie-climat",
    "d": "2026-12-18T18:26+00:00"
+  },
+  {
+   "t": "Airbags Takata : l’accord de médiation contesté",
+   "u": "https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html",
+   "s": "Le Monde · Argent",
+   "r": "marches",
+   "d": "2026-12-18T17:23+00:00"
   },
   {
    "t": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
@@ -975,6 +996,20 @@
    "d": "2026-12-18T05:30+00:00"
   },
   {
+   "t": "Epargne non réclamée : quand les banques oublient de prévenir leurs clients",
+   "u": "https://www.lemonde.fr/argent/article/2026/12/18/epargne-non-reclamee-quand-les-banques-oublient-de-prevenir-leurs-clients_6822769_1657007.html",
+   "s": "Le Monde · Argent",
+   "r": "marches",
+   "d": "2026-12-18T05:00+00:00"
+  },
+  {
+   "t": "En France, l’Immobilier neuf mis à terre par la hausse des taux d’intérêt, l’ancien résiste",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html",
+   "s": "Le Monde · Argent",
+   "r": "marches",
+   "d": "2026-12-18T05:00+00:00"
+  },
+  {
    "t": "Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce, face aux questions pressantes des sénateurs américains",
    "u": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
    "s": "Le Monde · Pixels",
@@ -999,7 +1034,7 @@
    "t": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "u": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
    "s": "Réserve fédérale",
-   "r": "macroeconomie",
+   "r": "marches",
    "d": "2026-12-17T20:30+00:00"
   }
  ],
