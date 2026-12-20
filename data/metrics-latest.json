@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T15:05+00:00",
+ "generated_fr": "20 déc. 2026 · 16 h 05",
+ "items": 130,
+ "rubrics": [
+  {
+   "id": "geopolitique",
+   "label": "Géopolitique",
+   "n": 58
+  },
+  {
+   "id": "macroeconomie",
+   "label": "Macroéconomie",
+   "n": 20
+  },
+  {
+   "id": "marches",
+   "label": "Marchés & Finance",
+   "n": 0
+  },
+  {
+   "id": "entreprises",
+   "label": "Entreprises",
+   "n": 4
+  },
+  {
+   "id": "technologie",
+   "label": "Technologie & IA",
+   "n": 14
+  },
+  {
+   "id": "energie-climat",
+   "label": "Énergie & Climat",
+   "n": 19
+  },
+  {
+   "id": "societe",
+   "label": "Société",
+   "n": 8
+  },
+  {
+   "id": "sciences",
+   "label": "Sciences",
+   "n": 7
+  }
+ ],
+ "sources": {
+  "Le Monde · International": 21,
+  "France 24": 17,
+  "Le Monde · Sciences": 9,
+  "RFI": 21,
+  "Le Monde · Économie": 20,
+  "Le Monde · Pixels": 12,
+  "Le Monde · Planète": 19,
+  "BCE": 2,
+  "ONU Info": 6,
+  "Réserve fédérale": 3
+ },
+ "feeds": [
+  {
+   "name": "France 24",
+   "ok": true,
+   "n": 24
+  },
+  {
+   "name": "RFI",
+   "ok": true,
+   "n": 23
+  },
+  {
+   "name": "ONU Info",
+   "ok": true,
+   "n": 30
+  },
+  {
+   "name": "Le Monde · International",
+   "ok": true,
+   "n": 20
+  },
+  {
+   "name": "Le Monde · Économie",
+   "ok": true,
+   "n": 20
+  },
+  {
+   "name": "Le Monde · Planète",
+   "ok": true,
+   "n": 20
+  },
+  {
+   "name": "Le Monde · Sciences",
+   "ok": true,
+   "n": 20
+  },
+  {
+   "name": "Le Monde · Pixels",
+   "ok": true,
+   "n": 20
+  },
+  {
+   "name": "BCE",
+   "ok": true,
+   "n": 15
+  },
+  {
+   "name": "Réserve fédérale",
+   "ok": true,
+   "n": 20
+  }
+ ],
+ "traffic": null,
+ "setup": {
+  "Site en ligne et mis à jour chaque jour": true,
+  "Mesure d'audience GoatCounter": false,
+  "Lecture du trafic par le tableau de bord (GOATCOUNTER_TOKEN)": false,
+  "Google Search Console": false,
+  "Bing Webmaster Tools": false,
+  "Dons Ko-fi": false,
+  "Dons Liberapay": false,
+  "Paiement Stripe / Meridio+": false,
+  "Identité de l'éditeur (obligatoire dès les premiers revenus)": false
+ },
+ "advice": [
+  {
+   "p": 1,
+   "k": "mesure",
+   "t": "Activer la mesure d'audience GoatCounter (étape 4 du guide) : sans chiffres, impossible d'optimiser."
+  },
+  {
+   "p": 1,
+   "k": "seo",
+   "t": "Valider le site dans Google Search Console et envoyer sitemap.xml (étape 5 du guide)."
+  },
+  {
+   "p": 1,
+   "k": "revenus",
+   "t": "Créer une page Ko-fi ou Liberapay : les boutons « Soutenir » restent cachés tant qu'aucun lien n'est renseigné."
+  },
+  {
+   "p": 3,
+   "k": "contenu",
+   "t": "Rubriques vides dans le fil : Marchés & Finance. Ajouter une source ou des mots-clés."
+  }
+ ]
+}
