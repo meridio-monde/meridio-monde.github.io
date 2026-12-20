@@ -1,10 +1,10 @@
 # Guide express : faire connaître Meridio et commencer à gagner de l'argent (100 % gratuit)
 
-> **Version gratuite (choisie)** : le site reste à l'adresse **https://quentinniel1403-beep.github.io/Meridio/**, avec HTTPS inclus.
+> **Version gratuite (choisie)** : le site reste à l'adresse **https://meridio-monde.github.io/**, avec HTTPS inclus.
 > Les étapes 1 à 3 (domaine payant) sont **facultatives**, tu peux passer directement à l'étape 4.
 > ⚠️ Dans GitHub → Settings → Pages, le champ *Custom domain* doit rester **vide** tant que tu n'as pas acheté de domaine. Sinon, le site devient inaccessible.
 >
-> Tableau de bord : **https://quentinniel1403-beep.github.io/Meridio/tableau-de-bord.html**
+> Tableau de bord : **https://meridio-monde.github.io/tableau-de-bord.html**
 
 Compte environ 45 minutes en tout, faisable sur iPad. Fais les étapes dans l'ordre.
 Pour chaque étape, il y a un lien direct, quoi cliquer, et ce qu'il faut **m'envoyer** (ou écrire toi-même dans `config.json`).
@@ -49,7 +49,7 @@ Sur OVH : **https://www.ovh.com/manager/** → *Web Cloud* → *Noms de domaine*
 | A | *(laisser vide)* | `185.199.109.153` |
 | A | *(laisser vide)* | `185.199.110.153` |
 | A | *(laisser vide)* | `185.199.111.153` |
-| CNAME | `www` | `quentinniel1403-beep.github.io.` *(avec le point final)* |
+| CNAME | `www` | `meridio-monde.github.io.` *(avec le point final)* |
 
 La propagation peut prendre de quelques minutes à quelques heures.
 
@@ -58,7 +58,7 @@ La propagation peut prendre de quelques minutes à quelques heures.
 ## Étape 3 : déclarer le domaine dans GitHub (≈ 3 min)
 
 1. *(Recommandé, contre le vol de domaine)* Ouvre **https://github.com/settings/pages**, puis **Add a domain**. Tape `meridio.fr` et suis les instructions : il faut ajouter une entrée `TXT` dans la zone DNS OVH, comme à l'étape 2. Termine par **Verify**.
-2. Ouvre **https://github.com/quentinniel1403-beep/Meridio/settings/pages**.
+2. Ouvre **https://github.com/meridio-monde/meridio-monde.github.io/settings/pages**.
 3. Dans **Custom domain**, tape `meridio.fr` puis **Save**. Attends que la coche verte apparaisse (quelques minutes à quelques heures).
 4. Coche **Enforce HTTPS**. Le site devient sécurisé (cadenas) gratuitement.
 
@@ -73,7 +73,7 @@ La propagation peut prendre de quelques minutes à quelques heures.
 3. Renseigne un e-mail et un mot de passe, puis valide l'e-mail reçu.
 4. Dans *Settings*, coche **« Allow adding visitor counts on your website »** : cela fait apparaître le compteur public sur la page Audience.
 5. *(Pour que je puisse lire les chiffres et améliorer le site seul)* : *Settings* → **API** → *Create new token*, avec la permission « Read statistics ». Copie le jeton, puis ajoute-le **toi-même** dans GitHub (pas dans le chat, celui-là est secret) :
-   **https://github.com/quentinniel1403-beep/Meridio/settings/secrets/actions/new**
+   **https://github.com/meridio-monde/meridio-monde.github.io/settings/secrets/actions/new**
    - Name : `GOATCOUNTER_TOKEN`
    - Secret : colle le jeton → **Add secret**
 
@@ -84,7 +84,7 @@ La propagation peut prendre de quelques minutes à quelques heures.
 ## Étape 5 : apparaître dans Google (≈ 5 min)
 
 1. Ouvre **https://search.google.com/search-console**.
-2. Ajoute une propriété, puis choisis **Préfixe de l'URL** et tape `https://quentinniel1403-beep.github.io/Meridio/` (ou ton domaine si tu en as acheté un).
+2. Ajoute une propriété, puis choisis **Préfixe de l'URL** et tape `https://meridio-monde.github.io/` (ou ton domaine si tu en as acheté un).
 3. Comme méthode de validation, choisis **Balise HTML**. Google affiche une ligne qui ressemble à :
    `<meta name="google-site-verification" content="AbC123xyz..." />`
 4. 👉 **Envoie-moi** seulement la valeur entre guillemets de `content="…"`. Je l'ajoute, le site se reconstruit, puis tu cliques sur **Valider**.
@@ -125,7 +125,7 @@ Commence par les dons. C'est ce qui marche le plus vite pour un petit site, et c
 ## Modifier toi-même `config.json` (optionnel)
 
 Si tu préfères ne pas passer par moi :
-**https://github.com/quentinniel1403-beep/Meridio/edit/main/config.json**
+**https://github.com/meridio-monde/meridio-monde.github.io/edit/main/config.json**
 Remplis la valeur entre guillemets, par exemple `"goatcounter_code": "meridio"`, puis **Commit changes**. Le site se reconstruit tout seul en 2 minutes environ.
 
 ## Récapitulatif de ce qu'il faut m'envoyer
