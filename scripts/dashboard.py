@@ -17,9 +17,10 @@ import urllib.request
 from html import escape
 from pathlib import Path
 
-ACCENT = "#4fd8eb"      # série unique : la couleur d'accent du site
-SURFACE = "#0a1426"
-INK, SOFT, MUTE, GRID = "#edf2f8", "#c3cedd", "#8e9cb4", "rgba(142,156,180,.18)"
+ACCENT = "#b69cff"      # série unique : violet néon
+ACCENT_DEEP = "#7c3aed"
+SURFACE = "rgba(28,14,58,.62)"
+INK, SOFT, MUTE, GRID = "#f3eeff", "#d3c6f5", "#9d8fc4", "rgba(182,156,255,.16)"
 GOOD, WARN, BAD = "#6fd39a", "#f2c14e", "#ff7a5c"
 
 
@@ -108,7 +109,7 @@ def hbars(rows: list[tuple[str, int]], unit: str) -> str:
         out.append(f'<g><title>{esc(lab)} : {fmt(n)} {unit}</title>'
                    f'<rect x="0" y="{y}" width="{lw + bw + 60}" height="{rh}" fill="transparent"/>'
                    f'<text x="{lw - 10}" y="{y + 17}" text-anchor="end" class="lab">{esc(lab)}</text>'
-                   + (f'<rect x="{lw}" y="{y + 6}" width="{w:.1f}" height="14" rx="4" fill="{ACCENT}"/>' if n else "")
+                   + (f'<rect x="{lw}" y="{y + 6}" width="{w:.1f}" height="14" rx="4" fill="url(#vg-h)" class="bar"/>' if n else "")
                    + f'<text x="{lw + w + 8:.1f}" y="{y + 17}" class="val">{fmt(n)}</text></g>')
     out.append("</svg>")
     return "".join(out)
@@ -135,7 +136,7 @@ def columns(series: list[tuple[str, int | None]], unit: str) -> str:
         if v is not None:
             bh = max(2, H * v / mx) if v else 0
             out.append(f'<g><title>{label} : {fmt(v)} {unit}</title><rect x="{pad_l + i * step:.1f}" y="0" width="{step:.1f}" height="{H}" fill="transparent"/>'
-                       + (f'<rect x="{x:.1f}" y="{H - bh:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="3" fill="{ACCENT}"/>' if v else "") + "</g>")
+                       + (f'<rect x="{x:.1f}" y="{H - bh:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="3" fill="url(#vg-v)" class="bar"/>' if v else "") + "</g>")
         if i in (0, n - 1) or (n > 10 and i == n // 2):
             anchor = "start" if i == 0 else "end" if i == n - 1 else "middle"
             lx = x if i == 0 else x + bw if i == n - 1 else x + bw / 2
@@ -152,29 +153,48 @@ def table(head: list[str], rows: list[list]) -> str:
     return f'<details><summary>Voir le tableau</summary><table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></details>'
 
 
+def ring_tile(label: str, ok: int, total: int, sub: str) -> str:
+    frac = ok / total if total else 0
+    c = 2 * 3.14159 * 26
+    ring = (f'<svg viewBox="0 0 64 64" class="ring" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="{GRID}" stroke-width="7"/>'
+            f'<circle cx="32" cy="32" r="26" fill="none" stroke="url(#vg-v)" stroke-width="7" stroke-linecap="round" '
+            f'stroke-dasharray="{c * frac:.1f} {c:.1f}" transform="rotate(-90 32 32)" class="bar"/></svg>')
+    return (f'<div class="tile rt"><div><div class="tl">{esc(label)}</div><div class="tv">{ok}/{total}</div>'
+            f'<div class="ts">{esc(sub)}</div></div>{ring}</div>')
+
+
 def tile(label: str, value: str, sub: str = "") -> str:
     return f'<div class="tile"><div class="tl">{esc(label)}</div><div class="tv">{value}</div><div class="ts">{esc(sub)}</div></div>'
 
 
 CSS = f"""
 :root{{color-scheme:dark}}*{{box-sizing:border-box}}
-body{{margin:0;background:#040914;color:{INK};font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}}
-main{{max-width:1080px;margin:0 auto;padding:28px 18px 60px}}
-a{{color:{ACCENT}}}h1{{font-size:28px;margin:0 0 4px}}h2{{font-size:17px;margin:0 0 12px}}
-.sub{{color:{MUTE};margin:0 0 22px}}
+body{{margin:0;min-height:100vh;color:{INK};font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:radial-gradient(1200px 600px at 85% -10%,rgba(124,58,237,.45),transparent 60%),
+  radial-gradient(900px 500px at -10% 30%,rgba(192,38,211,.22),transparent 60%),
+  radial-gradient(800px 600px at 60% 110%,rgba(91,33,182,.35),transparent 60%),#0b0618;background-attachment:fixed}}
+main{{max-width:1080px;margin:0 auto;padding:30px 18px 60px}}
+a{{color:{ACCENT}}}h2{{font-size:16px;margin:0 0 12px;color:{INK};letter-spacing:.2px}}
+h1{{font-size:32px;margin:0 0 4px;background:linear-gradient(90deg,#fff,#c4b5fd 45%,#e879f9);-webkit-background-clip:text;background-clip:text;color:transparent}}
+.sub{{color:{MUTE};margin:0 0 24px}}
 .tiles{{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}}
-.tile,.card{{background:{SURFACE};border:1px solid {GRID};border-radius:12px;padding:14px 16px}}
-.tl{{color:{SOFT};font-size:13px}}.tv{{font-size:30px;font-weight:650;font-variant-numeric:tabular-nums}}.ts{{color:{MUTE};font-size:12px}}
+.tile,.card{{background:{SURFACE};border:1px solid {GRID};border-radius:16px;padding:16px 18px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.03) inset,0 10px 40px -12px rgba(124,58,237,.45);backdrop-filter:blur(10px)}}
+.tile{{position:relative;overflow:hidden}}.tile::after{{content:"";position:absolute;inset:auto -30% -60% auto;width:140px;height:140px;
+  background:radial-gradient(circle,rgba(182,156,255,.28),transparent 70%)}}
+.rt{{display:flex;align-items:center;justify-content:space-between;gap:8px}}.ring{{width:64px;height:64px;flex:none;position:relative;z-index:1}}
+.tl{{color:{SOFT};font-size:13px}}.tv{{font-size:30px;font-weight:700;font-variant-numeric:tabular-nums;text-shadow:0 0 18px rgba(182,156,255,.55)}}.ts{{color:{MUTE};font-size:12px}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:16px;margin-bottom:16px}}
-.chart{{width:100%;height:auto;display:block}}.lab{{fill:{SOFT};font-size:12px}}.val{{fill:{INK};font-size:12px;font-variant-numeric:tabular-nums}}
+.chart{{width:100%;height:auto;display:block;overflow:visible}}.bar{{filter:drop-shadow(0 0 5px rgba(182,156,255,.65))}}
+.lab{{fill:{SOFT};font-size:12px}}.val{{fill:{INK};font-size:12px;font-variant-numeric:tabular-nums}}
 .ax{{fill:{MUTE};font-size:11px}}.na{{color:{MUTE}}}
 details{{margin-top:10px;color:{SOFT};font-size:13px}}summary{{cursor:pointer;color:{MUTE}}}
-table{{border-collapse:collapse;width:100%;margin-top:8px}}td,th{{text-align:left;padding:5px 8px;border-bottom:1px solid {GRID}}}
+table{{border-collapse:collapse;width:100%;margin-top:8px}}td,th{{text-align:left;padding:6px 8px;border-bottom:1px solid {GRID}}}
 td:last-child,th:last-child{{text-align:right;font-variant-numeric:tabular-nums}}
 .st{{font-weight:600}}.ok{{color:{GOOD}}}.ko{{color:{BAD}}}.wa{{color:{WARN}}}
-ol.adv{{margin:0;padding-left:20px}}ol.adv li{{margin:6px 0}}.tag{{font-size:11px;color:#040914;border-radius:4px;padding:1px 6px;margin-right:6px;font-weight:600}}
+ol.adv{{margin:0;padding-left:20px}}ol.adv li{{margin:7px 0}}.tag{{font-size:11px;color:#140a2a;border-radius:6px;padding:1px 7px;margin-right:6px;font-weight:700}}
 .p1{{background:{BAD}}}.p2{{background:{WARN}}}.p3{{background:{SOFT}}}
-.chk li{{list-style:none;margin:4px 0}}.chk{{padding:0;margin:0}}
+.chk li{{list-style:none;margin:5px 0}}.chk{{padding:0;margin:0}}
 """
 
 
@@ -193,7 +213,7 @@ def page(snap: dict, hist: list[dict]) -> str:
         visit_series = []
     feeds_ok = sum(f["ok"] for f in snap["feeds"])
     tiles += (tile("Titres dans le fil", fmt(snap["items"]), "sur 3 jours glissants"),
-              tile("Sources en service", f"{feeds_ok}/{len(snap['feeds'])}", "flux RSS lus ce matin"))
+              ring_tile("Sources en service", feeds_ok, len(snap["feeds"]), "flux RSS lus ce matin"))
 
     by_day = {h["date"]: h for h in hist}
     item_series = [(d, by_day[d]["items"] if d in by_day else None) for d in days]
@@ -221,7 +241,10 @@ def page(snap: dict, hist: list[dict]) -> str:
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:">
 <meta name="referrer" content="no-referrer">
 <title>Tableau de bord · Meridio</title><style>{CSS}</style></head>
-<body><main>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="vg-h" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="{ACCENT_DEEP}"/><stop offset="1" stop-color="#e3d7ff"/></linearGradient>
+<linearGradient id="vg-v" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="{ACCENT_DEEP}"/><stop offset="1" stop-color="#e3d7ff"/></linearGradient>
+</defs></svg><main>
 <h1>Tableau de bord</h1>
 <p class="sub">Mis à jour le {esc(snap["generated_fr"])}, chaque matin. <a href="./">← Retour au site</a> · <a href="metrics.json">données brutes (JSON)</a></p>
 <div class="tiles">{"".join(tiles)}</div>
