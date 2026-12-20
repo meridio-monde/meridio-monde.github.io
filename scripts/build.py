@@ -58,10 +58,10 @@ KEYWORDS = [
     ("technologie", "intelligence artificielle, ia, openai, nvidia, puce, puces, semi-conducteurs, numerique, cyberattaque, technologie, logiciel, apple, google, microsoft, meta, tiktok, internet, donnees personnelles"),
     ("entreprises", "entreprise, entreprises, pdg, resultats, chiffre d'affaires, benefice, rachat, fusion, acquisition, licenciements, usine, constructeur, stellantis, renault, airbus, totalenergies, lvmh, faillite"),
     ("sciences", "science, scientifique, scientifiques, etude, chercheurs, espace, nasa, esa, fusee, telescope, sante, virus, vaccin, epidemie, medecine, decouverte"),
-    ("geopolitique", "guerre, armee, militaire, frappe, frappes, missile, missiles, otan, onu, sanctions, diplomatie, sommet, president, election, elections, gouvernement, ministre, parlement, ukraine, russie, israel, gaza, iran, chine, etats-unis, trump, poutine, conflit, cessez-le-feu, attaque"),
-    ("societe", "justice, proces, greve, manifestation, education, ecole, migrants, migration, refugies, droits des femmes, logement, pauvrete"),
+    ("geopolitique", "guerre, armee, militaire, frappe, frappes, missile, missiles, otan, onu, sanctions, diplomatie, sommet, president, election, elections, gouvernement, ministre, parlement, ukraine, russie, israel, gaza, iran, chine, etats-unis, trump, poutine, conflit, cessez-le-feu, attaque, attentat, terrorisme, terroriste, otages, coup d'etat, opposition, desarmement, diplomate, ambassade, frontiere, liban, hezbollah, syrie, irak, yemen, arabie saoudite, turquie, egypte, israelien, palestinien, palestiniens, hamas, cisjordanie, venezuela, cuba, mexique, bresil, argentine, colombie, coree du nord, coree du sud, japon, taiwan, inde, pakistan, afghanistan, bangladesh, birmanie, soudan, mali, niger, burkina faso, rdc, congo, ethiopie, nigeria, afrique du sud, serbie, kosovo, pologne, hongrie, allemagne, royaume-uni, europe, union europeenne, bruxelles, kremlin, maison blanche, pekin, washington, moscou, kiev, kramatorsk, zelensky, macron, vance, nunez, barrot, lecornu, moyen-orient, haiti, jordanie, indonesie, senegal, cameroun, tunisie"),
+    ("societe", "justice, proces, greve, manifestation, education, ecole, migrants, migration, refugies, droits des femmes, logement, pauvrete, mobilisation, vie chere, colere sociale, peine de mort, execution, religion, masculinisme"),
 ]
-EXCLUDE = [w.strip() for w in "football, ligue 1, ligue des champions, mondial de football, tennis, rugby, basket, cyclisme, tour de france, jeux olympiques, formule 1, ballon d'or, mercato, people, horoscope, meteo, recette, faits divers".split(",")]
+EXCLUDE = [w.strip() for w in "football, ligue 1, ligue des champions, mondial de football, tennis, rugby, basket, cyclisme, tour de france, jeux olympiques, formule 1, ballon d'or, mercato, people, horoscope, meteo, recette, faits divers, cinema, festival, buche, buches, gastronomie, chef etoile, defile de mode, concert, album, serie tele, replay, telerealite, loto, insolite".split(",")]
 SOURCE_DEFAULT = {"BCE": "macroeconomie", "Réserve fédérale": "macroeconomie", "Le Monde · Économie": "macroeconomie",
                   "Le Monde · Planète": "energie-climat", "Le Monde · Sciences": "sciences", "Le Monde · Pixels": "technologie"}
 MONTHS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
@@ -159,7 +159,10 @@ def parse_feed(raw: bytes):
                 if date:
                     break
         if title and link.startswith("http"):
-            yield {"title": re.sub(r"\s+", " ", html.unescape(title)), "link": link, "date": date}
+            title = re.sub(r"\s+", " ", html.unescape(title))
+            title = re.sub(r"^(?:[^\w«\"(]+\s*)+", "", title)  # pastilles, émojis
+            title = re.sub(r"^(?:Replay|Vidéo|VIDÉO|En direct|DIRECT|Live)\s*[-:–]\s*", "", title, flags=re.I)
+            yield {"title": title, "link": link, "date": date}
 
 
 def classify(title: str, source: str):
@@ -170,7 +173,7 @@ def classify(title: str, source: str):
     for rub, words in KEYWORDS:
         if any(has(w.strip()) for w in words.split(",")):
             return rub
-    return SOURCE_DEFAULT.get(source, "geopolitique")
+    return SOURCE_DEFAULT.get(source)  # sans mot-clé : gardé seulement pour les flux spécialisés
 
 
 def norm_title(t: str) -> str:
