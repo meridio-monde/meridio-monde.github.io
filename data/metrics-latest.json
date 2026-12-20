@@ -1,13 +1,13 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T15:47+00:00",
- "generated_fr": "20 déc. 2026 · 16 h 47",
- "items": 132,
+ "generated": "2026-12-20T18:19+00:00",
+ "generated_fr": "20 déc. 2026 · 19 h 19",
+ "items": 141,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 61
+   "n": 73
   },
   {
    "id": "macroeconomie",
@@ -27,12 +27,12 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 12
+   "n": 10
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 19
+   "n": 20
   },
   {
    "id": "societe",
@@ -42,20 +42,20 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 7
+   "n": 5
   }
  ],
  "sources": {
-  "RFI": 23,
-  "Le Monde · Économie": 21,
-  "Le Monde · International": 22,
-  "France 24": 17,
-  "Le Monde · Sciences": 9,
-  "Le Monde · Pixels": 10,
+  "RFI": 28,
+  "Le Monde · Économie": 23,
+  "Le Monde · International": 25,
+  "France 24": 21,
   "Le Monde · Planète": 19,
+  "Le Monde · Sciences": 7,
+  "Le Monde · Pixels": 9,
   "BCE": 2,
   "ONU Info": 6,
-  "Réserve fédérale": 3
+  "Réserve fédérale": 1
  },
  "feeds": [
   {
@@ -113,7 +113,7 @@
  "setup": {
   "Site en ligne et mis à jour chaque jour": true,
   "Mesure d'audience GoatCounter": true,
-  "Lecture du trafic par le tableau de bord (GOATCOUNTER_TOKEN)": false,
+  "Lecture du trafic par le tableau de bord (GOATCOUNTER_TOKEN)": true,
   "Google Search Console": false,
   "Bing Webmaster Tools": false,
   "Dons Ko-fi": false,
