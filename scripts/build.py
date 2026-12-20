@@ -52,8 +52,8 @@ RUBRICS = {
 }
 # Mots-clés (sans accents, en minuscules) : le premier groupe qui correspond l'emporte.
 KEYWORDS = [
+    ("marches", "bourse, bourses, wall street, cac 40, nasdaq, s&p 500, dow jones, nikkei, marche obligataire, obligataire, obligations, actions, marches financiers, investisseurs, krach, introduction en bourse, capitalisation, valorisation, cotation, devise, devises, dollar, euro, yen, yuan, bitcoin, cryptomonnaie, cryptomonnaies, cryptoactifs, cours de l'or, taux a 10 ans, epargne, livret a, assurance-vie, placements, fonds d'investissement, banques"),
     ("macroeconomie", "inflation, bce, fed, reserve federale, banque centrale, banque d'angleterre, banque du japon, taux directeur, taux directeurs, croissance, pib, recession, chomage, emploi, budget, deficit, dette publique, fmi, ocde, banque mondiale, economie, economique, salaires, pouvoir d'achat, droits de douane, douanes"),
-    ("marches", "bourse, wall street, cac 40, nasdaq, s&p 500, dow jones, marche obligataire, obligations, actions, marches financiers, indice, devise, bitcoin, cryptomonnaie, cours de l'or, taux a 10 ans"),
     ("energie-climat", "petrole, brent, gaz, opep, energie, electricite, nucleaire, climat, climatique, cop, rechauffement, carbone, emissions, renouvelable, solaire, eolien, secheresse, canicule, inondations"),
     ("technologie", "intelligence artificielle, ia, openai, nvidia, puce, puces, semi-conducteurs, numerique, cyberattaque, technologie, logiciel, apple, google, microsoft, meta, tiktok, internet, donnees personnelles"),
     ("entreprises", "entreprise, entreprises, pdg, resultats, chiffre d'affaires, benefice, rachat, fusion, acquisition, licenciements, usine, constructeur, stellantis, renault, airbus, totalenergies, lvmh, faillite"),
@@ -63,7 +63,8 @@ KEYWORDS = [
 ]
 EXCLUDE = [w.strip() for w in "football, ligue 1, ligue des champions, mondial de football, tennis, rugby, basket, cyclisme, tour de france, jeux olympiques, formule 1, ballon d'or, mercato, people, horoscope, meteo, recette, faits divers, cinema, festival, buche, buches, gastronomie, chef etoile, defile de mode, concert, album, serie tele, replay, telerealite, loto, insolite".split(",")]
 SOURCE_DEFAULT = {"BCE": "macroeconomie", "Réserve fédérale": "macroeconomie", "Le Monde · Économie": "macroeconomie",
-                  "Le Monde · Planète": "energie-climat", "Le Monde · Sciences": "sciences", "Le Monde · Pixels": "technologie"}
+                  "Le Monde · Planète": "energie-climat", "Le Monde · Sciences": "sciences", "Le Monde · Pixels": "technologie",
+                  "Le Monde · Argent": "marches"}
 MONTHS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 MONTHS_LONG = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 DAYS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
