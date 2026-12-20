@@ -1,1 +1,59 @@
-# Meridio
+# Meridio · Le monde, en clair
+
+Média d'actualité internationale expliquée, publié gratuitement sur GitHub Pages et actualisé automatiquement chaque matin.
+
+## Ce qui tourne tout seul
+
+Chaque jour vers 5 h 23 (heure de Paris), l'action **Publier Meridio** (`.github/workflows/publier.yml`) :
+
+1. collecte les titres des flux publics listés dans `config.json` (titre, date et lien uniquement : aucun texte d'article n'est copié) ;
+2. récupère les taux de change de référence de la BCE ;
+3. régénère la une, le fil du jour, une page HTML par sujet, le plan du site (`sitemap.xml`), `robots.txt` et le flux RSS ;
+4. publie le site et prévient les moteurs de recherche (IndexNow : Bing, Yandex, Seznam, Naver).
+
+Le fil est archivé dans `data/fil.json`. Si une source ne répond pas, elle est ignorée ; si aucune ne répond, le fil de la veille reste en ligne avec sa date d'origine.
+
+Pour publier immédiatement : onglet **Actions** → **Publier Meridio** → **Run workflow**.
+
+## Réglages (`config.json`)
+
+| Champ | À quoi il sert |
+|---|---|
+| `contact_email` | Adresse affichée dans les mentions légales et la politique de confidentialité. Vide : le contact passe par les « Issues » GitHub du projet. |
+| `editor` | Identité de l'éditeur. Vide : régime de l'éditeur non professionnel anonyme (art. 6-III-2 LCEN). **Obligatoire dès que le site vous rapporte de l'argent.** |
+| `goatcounter_code` | Active la mesure d'audience anonyme et la page « Audience du site ». |
+| `google_site_verification`, `bing_site_verification` | Codes de vérification de Google Search Console et Bing Webmaster Tools. |
+| `support` | Liens Ko-fi, Liberapay, Stripe Payment Link, lettre payante : les boutons de la page « Soutenir » s'activent dès qu'un lien est renseigné. |
+| `custom_domain` | Votre nom de domaine, si vous en achetez un (ex. `meridio.fr`). |
+| `feeds` | Les sources du fil. |
+
+Après toute modification, l'action se relance d'elle-même.
+
+## Tableau de bord d'audience (gratuit, sans cookie)
+
+1. Créez un compte sur [goatcounter.com](https://www.goatcounter.com/signup) en choisissant un code, par exemple `meridio`.
+2. Dans GoatCounter, **Settings** : cochez *Allow adding visitor counts on your website* et, pour un tableau de bord public, *Make dashboard viewable by anyone*.
+3. Mettez `"goatcounter_code": "meridio"` dans `config.json`.
+
+Le tableau de bord est alors à l'adresse `https://meridio.goatcounter.com`, et le site affiche le total des visites sur sa page « Audience ».
+
+## Être trouvé
+
+- [Google Search Console](https://search.google.com/search-console) : ajoutez le site (préfixe d'URL), choisissez la vérification par balise HTML, copiez le code dans `google_site_verification`, puis soumettez `sitemap.xml`.
+- [Bing Webmaster Tools](https://www.bing.com/webmasters) : importez depuis Google Search Console, ou procédez de la même façon avec `bing_site_verification`.
+- Partagez les liens d'articles (`a-….html`) : chaque page a son titre, sa description et son image d'aperçu pour les réseaux sociaux.
+
+## Construire en local
+
+```bash
+python3 scripts/build.py            # collecte + construction dans dist/
+python3 scripts/build.py --offline  # sans réseau, avec le fil archivé
+python3 -m http.server -d dist 8000
+```
+
+## Structure
+
+- `site/` : le site (gabarit `shell.html`, contenus `pages.json`, styles, globe 3D, images, polices, three.js hébergé localement).
+- `scripts/build.py` : collecte et construction (Python standard, sans dépendance).
+- `data/fil.json` : archive du fil.
+- `config.json` : réglages.

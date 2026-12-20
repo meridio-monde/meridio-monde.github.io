@@ -1,0 +1,186 @@
+{
+const main = document.getElementById("contenu");
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let PAGES = {};
+let anchor = null;
+let G = null, gReady = null, ios = [];
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const INDISPO = `<div class="wrap pgh" style="min-height:50vh"><p class="eyebrow">Bientôt</p><h1>Cette page arrive bientôt</h1><p class="lede">La recherche, le quiz, les comptes lecteurs et l'espace rédaction sont en préparation. En attendant, le fil des dépêches est mis à jour chaque matin.</p><p><a class="btn" href="#fil">Voir le fil du jour</a> <a class="btn" href="#une">Retour à la une</a></p></div>`;
+
+// ---------- globe 3D (moteur partagé, imagerie NASA) ----------
+function engine() {
+  if (gReady) return gReady;
+  gReady = (async () => {
+    try {
+      const c = document.createElement("canvas");
+      if (!(c.getContext("webgl2") || c.getContext("webgl"))) return null;
+      const [{ createGlobe }, geo] = await Promise.all([import("./globe.js"), fetch("data/geo3d.json").then((r) => r.json())]);
+      G = createGlobe({ day: "tex/day.jpg", night: "tex/night.jpg", geo, onPick: (p) => { if (p.id) location.hash = "a-" + p.id; } });
+      return G;
+    } catch (e) { console.warn("3D indisponible", e); return null; }
+  })();
+  return gReady;
+}
+function mountGlobe(root) {
+  const slot = root.querySelector(".gslot[data-state]");
+  if (G) G.detach();
+  if (!slot) return;
+  const st = JSON.parse(slot.dataset.state);
+  (window.requestIdleCallback || ((f) => setTimeout(f, 120)))(() => engine().then((g) => {
+    if (!g || !slot.isConnected) return;
+    g.attach(slot); g.set(st);
+  }));
+}
+
+// ---------- graphiques ----------
+const fmtN = (v) => v.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
+const unitS = (u) => (u === "%" ? " %" : u.startsWith("$") ? " $" : "");
+const fmtD = (s) => new Date(s.length === 10 ? s + "T12:00:00" : s).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" });
+function chart(fig) {
+  const c = JSON.parse(fig.dataset.chart), svg = fig.querySelector("svg"), tip = fig.querySelector(".tip");
+  const draw = () => {
+    const w = svg.clientWidth || 600, h = 260, L = 46, R = 14, T = 14, B = 30;
+    svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    const all = c.series.flatMap((s) => s.points);
+    if (!all.length) return;
+    const ts = all.map((p) => +new Date(p.t)), t0 = Math.min(...ts), t1 = Math.max(...ts);
+    let lo = Math.min(...all.map((p) => p.v), c.ref ?? Infinity), hi = Math.max(...all.map((p) => p.v));
+    const pad = (hi - lo) * 0.15 || 1; lo = Math.max(0, lo - pad); hi += pad;
+    const X = (d) => L + ((w - L - R) * (+new Date(d) - t0)) / (t1 - t0 || 1);
+    const Y = (v) => T + (h - T - B) * (1 - (v - lo) / (hi - lo));
+    let g = "";
+    for (let k = 0; k <= 4; k++) { const v = lo + ((hi - lo) * k) / 4; g += `<line x1="${L}" x2="${w - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(142,156,180,.14)"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end" fill="#8e9cb4" font-size="11">${v.toLocaleString("fr-FR", { maximumFractionDigits: c.unit === "pts" ? 0 : 1 })}</text>`; }
+    const sorted = [...all].sort((a, b) => +new Date(a.t) - +new Date(b.t));
+    g += `<text x="${L}" y="${h - 8}" fill="#8e9cb4" font-size="11">${fmtD(sorted[0].t)}</text><text x="${w - R}" y="${h - 8}" text-anchor="end" fill="#8e9cb4" font-size="11">${fmtD(sorted[sorted.length - 1].t)}</text>`;
+    if (c.ref != null) g += `<line x1="${L}" x2="${w - R}" y1="${Y(c.ref)}" y2="${Y(c.ref)}" stroke="#f2c14e" stroke-dasharray="4 4"/><text x="${w - R}" y="${Y(c.ref) - 6}" text-anchor="end" fill="#f2c14e" font-size="11">objectif ${c.ref} %</text>`;
+    g += c.series.map((s) => { let d = ""; s.points.forEach((p, i) => { const x = X(p.t), y = Y(p.v); d += i === 0 ? `M${x},${y}` : c.step ? `H${x}V${y}` : `L${x},${y}`; });
+      return `<path class="ln" d="${d}" fill="none" stroke="${s.color}" stroke-width="2.4" stroke-linejoin="round"/>` + (c.step ? "" : s.points.map((p) => `<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="3.5" fill="${s.color}"/>`).join("")); }).join("");
+    svg.innerHTML = g + `<line class="cur" y1="${T}" y2="${h - B}" stroke="rgba(237,242,248,.35)" opacity="0"/>`;
+    svg.querySelectorAll(".ln").forEach((p) => p.style.setProperty("--len", String(Math.ceil(p.getTotalLength()))));
+    const cur = svg.querySelector(".cur");
+    svg.onpointermove = (e) => {
+      const r = svg.getBoundingClientRect(), mx = e.clientX - r.left; let best = null, bd = 1e9;
+      all.forEach((p) => { const dd = Math.abs(X(p.t) - mx); if (dd < bd) { bd = dd; best = p; } });
+      if (!best) return; const bx = X(best.t);
+      cur.setAttribute("x1", bx); cur.setAttribute("x2", bx); cur.setAttribute("opacity", "1");
+      const vals = c.series.map((s) => { let v = null; s.points.forEach((p) => { if (+new Date(p.t) <= +new Date(best.t)) v = p.v; }); return v == null ? "" : `<span style="color:${s.color}">${esc(s.name)} ${fmtN(v)}${unitS(c.unit)}</span>`; }).filter(Boolean).join(" · ");
+      tip.innerHTML = `${fmtD(best.t)}<br>${vals}`; tip.style.left = bx + "px"; tip.style.top = "80px"; tip.style.opacity = 1;
+    };
+    svg.onpointerleave = () => { tip.style.opacity = 0; cur.setAttribute("opacity", "0"); };
+  };
+  draw();
+  const ro = new ResizeObserver(draw); ro.observe(svg); ios.push(ro);
+  if (RM) fig.classList.add("vis");
+  else { const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { fig.classList.add("vis"); io.disconnect(); } }), { threshold: 0.3 }); io.observe(fig); ios.push(io); }
+}
+
+// ---------- rubriques : filtres, bascule macro ----------
+function filters(root) {
+  const list = root.querySelector("#rlist");
+  const chips = root.querySelectorAll(".chip[data-sub]");
+  if (!list || !chips.length) return;
+  chips.forEach((b) => b.onclick = () => {
+    const sub = b.dataset.sub; let n = 0;
+    chips.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    list.querySelectorAll(":scope > [data-subs]").forEach((it) => { const show = !sub || JSON.parse(it.dataset.subs).includes(sub); it.hidden = !show; if (show) n++; });
+    let empty = list.querySelector(".empty");
+    if (!n && !empty) { empty = document.createElement("p"); empty.className = "empty"; empty.textContent = "Aucun article dans cette sous-thématique pour le moment."; list.append(empty); }
+    if (empty) empty.hidden = n > 0;
+  });
+}
+function macro(root) {
+  const ui = root.querySelector(".macro-ui");
+  if (!ui) return;
+  const modes = JSON.parse(ui.dataset.modes), pins = JSON.parse(ui.dataset.pins);
+  const slot = root.querySelector(".gslot");
+  ui.querySelectorAll(".chip[data-mode]").forEach((b) => b.onclick = () => {
+    const k = b.dataset.mode, m = modes[k];
+    ui.querySelectorAll(".chip[data-mode]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    ui.querySelector(".macro-src").textContent = `Source : ${m.src}.`;
+    ui.querySelector("thead th").textContent = m.titre;
+    ui.querySelector("tbody").innerHTML = m.v.map((x) => `<tr><td>${esc(x[0])}</td><td><b>${fmtN(x[3])} ${esc(m.u)}</b></td></tr>`).join("");
+    const max = Math.max(...m.v.map((x) => x[3]), 0.01);
+    const st = { pins, columns: m.v.map((x) => ({ lat: x[1], lon: x[2], h: 0.04 + (0.26 * Math.max(0, x[3])) / max, c: k === "taux" ? "#3d6bff" : "#4fd8eb", label: `<span>${esc(x[0])}<b>${fmtN(x[3])} ${esc(m.u)}</b></span>` })), focus: [40, 20, 4.3] };
+    if (slot) slot.dataset.state = JSON.stringify(st);
+    if (G) G.set(st);
+  });
+}
+let fT = 0;
+function focusArea(root) {
+  const a = root.querySelector(".une3");
+  if (!a) return;
+  a.addEventListener("pointerleave", () => clearTimeout(fT));
+  a.addEventListener("pointerover", (e) => {
+    if (e.pointerType !== "mouse") return;
+    const el = e.target.closest("[data-lat]");
+    clearTimeout(fT);
+    if (!el) return;
+    fT = setTimeout(() => {
+      const s = document.querySelector(".intro .gslot");
+      if (!G || !s || s.getBoundingClientRect().bottom < 0) return;
+      G.focus(Number(el.dataset.lat), Number(el.dataset.lon), 4.5);
+    }, 140);
+  });
+}
+const STAGGER = ".nums, .une3 .c1, .une3 .c3, .une3 .pair, .tools, .brv, .ag, .relg, .five, .keyf, .srcs";
+const delay = (i) => Math.round(38 * Math.min(i, 8) ** 0.85);
+function motion(root) {
+  root.querySelectorAll(STAGGER).forEach((c) => { c.classList.add("stg"); [...c.children].forEach((el, i) => el.style.setProperty("--d", delay(i) + "ms")); });
+  const els = root.querySelectorAll(".rv, .stg");
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("vis"); io.unobserve(e.target); } }), { threshold: 0.1, rootMargin: "0px 0px -6% 0px" });
+  els.forEach((e) => io.observe(e)); ios.push(io);
+}
+const pars = () => document.querySelectorAll("[data-par]");
+let praf = 0;
+addEventListener("scroll", () => {
+  if (RM || praf) return;
+  praf = requestAnimationFrame(() => {
+    praf = 0;
+    const h = innerHeight;
+    pars().forEach((el) => { const r = el.parentElement.getBoundingClientRect(); if (r.bottom < 0 || r.top > h) return; el.style.transform = `translate3d(0,${((r.top + r.height / 2 - h / 2) * -Number(el.dataset.par)).toFixed(1)}px,0)`; });
+  });
+}, { passive: true });
+
+// ---------- navigation ----------
+document.addEventListener("click", (e) => { const a = e.target.closest("a[data-anchor]"); if (a) anchor = a.dataset.anchor; });
+document.addEventListener("submit", (e) => e.preventDefault());
+let firstRoute = true;
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1)) || document.body.dataset.page || "une";
+  if (!PAGES[id] && id !== "indispo" && document.getElementById(id)) return; // ancre interne
+  ios.forEach((o) => o.disconnect()); ios = [];
+  const p = PAGES[id];
+  main.innerHTML = p ? p.h : INDISPO;
+  document.title = p ? p.t : "Meridio";
+  document.querySelectorAll(".rubnav a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + id));
+  main.querySelectorAll("form").forEach((f) => f.addEventListener("submit", (e) => e.preventDefault()));
+  motion(main); main.querySelectorAll("figure[data-chart]").forEach(chart); filters(main); macro(main); focusArea(main); mountGlobe(main);
+  const target = anchor && document.getElementById(anchor);
+  anchor = null;
+  if (target) target.scrollIntoView(); else scrollTo(0, 0);
+  optout(main);
+  gcTotal(main);
+  if (!firstRoute && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: location.pathname + location.hash });
+  firstRoute = false;
+}
+// Compteur public (réglage GoatCounter « Allow adding visitor counts on your website »).
+function gcTotal(root) {
+  const box = root.querySelector("[data-gc]"), out = root.querySelector("#gc-total");
+  if (!box || !out || !/^[a-z0-9-]+$/.test(box.dataset.gc)) return;
+  fetch(`https://${box.dataset.gc}.goatcounter.com/counter/TOTAL.json`).then((r) => (r.ok ? r.json() : Promise.reject()))
+    .then((d) => { out.textContent = String(d.count).replace(/[,\u202f]/g, " "); })
+    .catch(() => { out.parentElement.hidden = true; });
+}
+// Refus de la mesure d'audience (GoatCounter respecte la clé "skipgc").
+function optout(root) {
+  const b = root.querySelector("#gc-optout");
+  if (!b) return;
+  const st = root.querySelector("#gc-state");
+  const paint = () => { const off = localStorage.getItem("skipgc") === "t"; st.textContent = off ? "Mesure d'audience désactivée sur cet appareil." : "Mesure d'audience active (anonyme, sans cookie)."; b.textContent = off ? "Réactiver la mesure" : "Refuser la mesure d'audience"; };
+  b.onclick = () => { if (localStorage.getItem("skipgc") === "t") localStorage.removeItem("skipgc"); else localStorage.setItem("skipgc", "t"); paint(); };
+  paint();
+}
+addEventListener("hashchange", route);
+fetch("pages.json").then((r) => r.json()).then((p) => { PAGES = p; route(); }).catch(() => { main.innerHTML = INDISPO; });
+}

@@ -1,0 +1,21 @@
+/* Ajouts pour la version publique : lien d'évitement, fil, soutien, audience. */
+.mast .srch{display:none}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#4fd8eb;color:#060b16;padding:8px 14px;border-radius:8px;font-weight:600}
+.skip:focus{left:8px}
+.fil-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:28px 40px;padding-bottom:40px}
+.fil-g section h2{font-size:15px;letter-spacing:.04em;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--rc,#4fd8eb)}
+.fil-g .brv article a{color:inherit;text-decoration:none}
+.fil-g .brv article a:hover h3{text-decoration:underline;text-underline-offset:3px}
+.fx{width:100%;max-width:560px;border-collapse:collapse;margin:8px 0 6px}
+.fx td,.fx th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+.fx td.v{font-variant-numeric:tabular-nums;font-weight:600}
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:10px 0 30px}
+.cards3>div{border:1px solid var(--line);border-radius:16px;padding:20px;background:rgba(255,255,255,.03)}
+.cards3 h3{margin:0 0 6px;font-size:18px}
+.cards3 p{margin:0 0 12px;color:var(--soft);font-size:14.5px}
+.legal section{max-width:760px;margin:0 0 26px}
+.legal h2{font-size:19px;margin:0 0 8px}
+.legal p,.legal li{color:var(--soft);font-size:15.5px;line-height:1.65}
+.legal ul{padding-left:20px;list-style:disc}
+.statframe{width:100%;height:1400px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.wrap.pgh{padding-left:max(3.5vw,16px);padding-right:max(3.5vw,16px)}
