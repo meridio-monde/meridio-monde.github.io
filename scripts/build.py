@@ -208,6 +208,10 @@ def collect(old: dict) -> tuple[list, bool]:
             continue
         if NOW - dt.datetime.fromisoformat(it["d"]) > dt.timedelta(days=3):
             continue
+        r = classify(it["t"], it["s"])  # réapplique le tri actuel aux titres archivés
+        if not r:
+            continue
+        it["r"] = r
         seen_u.add(it["u"]); seen_t.add(k); merged.append(it)
     return merged[:200], ok > 0 and bool(fresh)
 
