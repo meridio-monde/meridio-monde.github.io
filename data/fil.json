@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-20T14:50+00:00",
+ "updated": "2026-12-20T14:52+00:00",
  "items": [
+  {
+   "t": "L’Iran fermera ses administrations mardi afin d’« économiser l’énergie », en raison des pénuries de gaz",
+   "u": "https://www.lemonde.fr/international/article/2026/12/20/l-iran-fermera-ses-administrations-mardi-afin-d-economiser-l-energie-en-raison-des-penuries-de-gaz_6823755_3210.html",
+   "s": "Le Monde · International",
+   "r": "energie-climat",
+   "d": "2026-12-20T14:50+00:00"
+  },
   {
    "t": "La France en visite diplomatique espère retisser des liens dégradés avec Israël",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-la-france-en-visite-diplomatique-esp%C3%A8re-retisser-des-liens-d%C3%A9grad%C3%A9s-avec-isra%C3%ABl",
@@ -9,25 +16,11 @@
    "d": "2026-12-20T14:46+00:00"
   },
   {
-   "t": "Replay - En Israël, Jean-Noël Barrot veut relancer le dialogue avec la France",
+   "t": "En Israël, Jean-Noël Barrot veut relancer le dialogue avec la France",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-replay-en-isra%C3%ABl-jean-no%C3%ABl-barrot-veut-relancer-le-dialogue-avec-la-france",
    "s": "France 24",
    "r": "geopolitique",
    "d": "2026-12-20T14:42+00:00"
-  },
-  {
-   "t": "Tunisie : les Journées cinématographiques de Carthage célèbrent le cinéma africain et arabe",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-tunisie-les-journ%C3%A9es-cin%C3%A9matographiques-de-carthage-c%C3%A9l%C3%A8brent-le-cin%C3%A9ma-africain-et-arabe",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-20T14:39+00:00"
-  },
-  {
-   "t": "La Maison Lenôtre dévoile ses bûches de Noël et son \"Village enneigé\"",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-la-maison-len%C3%B4tre-d%C3%A9voile-ses-b%C3%BBches-de-no%C3%ABl-et-son-village-enneig%C3%A9",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-20T14:37+00:00"
   },
   {
    "t": "Le Bangladesh déploie des forces de sécurité après des violences meurtrières qui ont fait huit morts",
@@ -51,7 +44,7 @@
    "d": "2026-12-20T14:30+00:00"
   },
   {
-   "t": "🔴 France : Laurent Nuñez confirme qu’un projet d’attentat visant des personnalités politiques et des médias a été déjoué",
+   "t": "France : Laurent Nuñez confirme qu’un projet d’attentat visant des personnalités politiques et des médias a été déjoué",
    "u": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
    "s": "France 24",
    "r": "geopolitique",
@@ -110,7 +103,7 @@
    "t": "Colère sociale en France : une mobilisation moins forte qu’attendu",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-col%C3%A8re-sociale-en-france-une-mobilisation-moins-forte-qu-attendu",
    "s": "France 24",
-   "r": "geopolitique",
+   "r": "societe",
    "d": "2026-12-20T11:41+00:00"
   },
   {
@@ -142,7 +135,7 @@
    "d": "2026-12-20T10:59+00:00"
   },
   {
-   "t": "À Jakarta, Noël s’affiche comme un symbole de tolérance religieuse",
+   "t": "À Jakarta, Noël illustre les paradoxes de la liberté religieuse en Indonésie",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-jakarta-no%C3%ABl-s-affiche-comme-un-symbole-de-tol%C3%A9rance-religieuse",
    "s": "France 24",
    "r": "geopolitique",
@@ -201,14 +194,7 @@
    "t": "Vie chère en France, la mobilisation s’essouffle à l’approche de Noël",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-vie-ch%C3%A8re-en-france-la-mobilisation-s-essouffle-%C3%A0-l-approche-de-no%C3%ABl",
    "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-20T10:32+00:00"
-  },
-  {
-   "t": "Liverpool renoue avec la victoire avec un doublé de Cody Gakpo contre Tottenham",
-   "u": "https://www.france24.com/fr/%C3%A9missions/sports/20261220-liverpool-renoue-avec-la-victoire-avec-un-doubl%C3%A9-de-cody-gakpo-contre-tottenham",
-   "s": "France 24",
-   "r": "geopolitique",
+   "r": "societe",
    "d": "2026-12-20T10:32+00:00"
   },
   {
@@ -226,14 +212,7 @@
    "d": "2026-12-20T10:19+00:00"
   },
   {
-   "t": "De Yaoundé à Melilla, le témoignage d’un ancien réfugié camerounais sur les routes migratoires",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-de-yaound%C3%A9-%C3%A0-melilla-le-t%C3%A9moignage-d-un-ancien-r%C3%A9fugi%C3%A9-camerounais-sur-les-routes-migratoires",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-20T10:13+00:00"
-  },
-  {
-   "t": "EN DIRECT - Au Liban, le chef du Hezbollah s'en prend au gouvernement et aux États-Unis devant plus de 150000 personnes",
+   "t": "Au Liban, le chef du Hezbollah s'en prend au gouvernement et aux États-Unis devant plus de 150000 personnes",
    "u": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
    "s": "RFI",
    "r": "geopolitique",
@@ -334,7 +313,7 @@
    "t": "Masculinisme: derrière les influenceurs, un business bien rodé",
    "u": "https://www.rfi.fr/fr/monde/20261220-masculinisme-des-discours-toujours-plus-s%C3%A9duisants-%C3%A0-travers-le-mondentoique",
    "s": "RFI",
-   "r": "geopolitique",
+   "r": "societe",
    "d": "2026-12-20T07:00+00:00"
   },
   {
@@ -350,13 +329,6 @@
    "s": "RFI",
    "r": "technologie",
    "d": "2026-12-20T06:44+00:00"
-  },
-  {
-   "t": "Le film égyptien «Safe exit» remporte le Tanit d'or des Journées cinématographiques de Carthage",
-   "u": "https://www.rfi.fr/fr/afrique/20261220-le-film-%C3%A9gyptien-safe-exit-remporte-le-tanit-d-or-des-journ%C3%A9es-cin%C3%A9matographiques-de-carthage",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-20T06:29+00:00"
   },
   {
    "t": "Explosion en Serbie: les renseignements américains pointent Moscou du doigt, selon le New York Times",
@@ -404,7 +376,7 @@
    "t": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
    "u": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
    "s": "Le Monde · Économie",
-   "r": "macroeconomie",
+   "r": "geopolitique",
    "d": "2026-12-20T05:00+00:00"
   },
   {
@@ -508,7 +480,7 @@
   {
    "t": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
    "u": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Planète",
    "r": "societe",
    "d": "2026-12-19T17:07+00:00"
   },
@@ -523,7 +495,7 @@
    "t": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
    "u": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
    "s": "Le Monde · Économie",
-   "r": "macroeconomie",
+   "r": "geopolitique",
    "d": "2026-12-19T16:00+00:00"
   },
   {
@@ -586,7 +558,7 @@
    "t": "Mobilisation du 19 décembre en France: une journée de manifestations moins suivie face à un important dispositif policier",
    "u": "https://www.rfi.fr/fr/france/20261219-ri",
    "s": "RFI",
-   "r": "geopolitique",
+   "r": "societe",
    "d": "2026-12-19T09:46+00:00"
   },
   {
@@ -621,7 +593,7 @@
    "t": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
    "u": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
    "s": "Le Monde · Économie",
-   "r": "macroeconomie",
+   "r": "geopolitique",
    "d": "2026-12-19T07:34+00:00"
   },
   {
@@ -817,7 +789,7 @@
    "t": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
    "u": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html",
    "s": "Le Monde · Pixels",
-   "r": "technologie",
+   "r": "geopolitique",
    "d": "2026-12-18T07:07+00:00"
   },
   {
