@@ -1,62 +1,60 @@
 {
- "date": "2026-12-20",
- "generated": "2026-12-20T18:47+00:00",
- "generated_fr": "20 déc. 2026 · 19 h 47",
- "items": 148,
+ "date": "2026-12-21",
+ "generated": "2026-12-21T12:02+00:00",
+ "generated_fr": "21 déc. 2026 · 13 h 02",
+ "items": 198,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 75
+   "n": 110
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 18
+   "n": 21
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 7
+   "n": 5
   },
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 4
+   "n": 6
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 10
+   "n": 12
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 20
+   "n": 22
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 9
+   "n": 12
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 5
+   "n": 10
   }
  ],
  "sources": {
-  "RFI": 30,
-  "Le Monde · International": 26,
-  "France 24": 22,
-  "Le Monde · Économie": 22,
-  "Le Monde · Planète": 19,
-  "Le Monde · Sciences": 7,
-  "Le Monde · Pixels": 9,
-  "Le Monde · Argent": 4,
-  "BCE": 2,
-  "ONU Info": 6,
-  "Réserve fédérale": 1
+  "France 24": 42,
+  "RFI": 47,
+  "Le Monde · International": 43,
+  "Le Monde · Planète": 16,
+  "Le Monde · Sciences": 8,
+  "BCE": 4,
+  "Le Monde · Économie": 29,
+  "Le Monde · Pixels": 7,
+  "Le Monde · Argent": 2
  },
  "feeds": [
   {
@@ -117,7 +115,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-11-20": 0,
    "2026-11-21": 0,
    "2026-11-22": 0,
    "2026-11-23": 0,
@@ -147,11 +144,72 @@
    "2026-12-17": 0,
    "2026-12-18": 0,
    "2026-12-19": 0,
-   "2026-12-20": 0
+   "2026-12-20": 17,
+   "2026-12-21": 0
   },
-  "pages": [],
-  "refs": [],
-  "total_30d": 0
+  "pages": [
+   {
+    "path": "/#geopolitique",
+    "title": "Géopolitique · Meridio",
+    "count": 2
+   },
+   {
+    "path": "/#technologie",
+    "title": "Technologie & IA · Meridio",
+    "count": 2
+   },
+   {
+    "path": "/#entreprises",
+    "title": "Entreprises · Meridio",
+    "count": 2
+   },
+   {
+    "path": "/#marches",
+    "title": "Marchés & Finance · Meridio",
+    "count": 2
+   },
+   {
+    "path": "/#macroeconomie",
+    "title": "Macroéconomie · Meridio",
+    "count": 2
+   },
+   {
+    "path": "/",
+    "title": "Meridio · Le monde, en clair",
+    "count": 2
+   },
+   {
+    "path": "/#une",
+    "title": "Meridio · Le monde, en clair",
+    "count": 1
+   },
+   {
+    "path": "/#a-ukraine-treves",
+    "title": "Ukraine : Moscou annonce trois trêves de 48 heures pour les fêtes · Meridio",
+    "count": 1
+   },
+   {
+    "path": "/#sciences",
+    "title": "Sciences · Meridio",
+    "count": 1
+   },
+   {
+    "path": "/#societe",
+    "title": "Société · Meridio",
+    "count": 1
+   }
+  ],
+  "refs": [
+   {
+    "name": "github.com",
+    "count": 11
+   },
+   {
+    "name": "(direct)",
+    "count": 6
+   }
+  ],
+  "total_30d": 17
  },
  "setup": {
   "Site en ligne et mis à jour chaque jour": true,
