@@ -1,7 +1,7 @@
 """Tableau de bord de Meridio : métriques du fil, santé des flux, trafic (GoatCounter) et pistes d'amélioration.
 
 Produit :
-  data/metrics-latest.json   instantané du jour (lu par l'agent hebdomadaire)
+  data/metrics-latest.json   instantané du jour (lu par l'agent quotidien)
   data/metrics-history.json  une ligne par jour, 180 jours
   dist/tableau-de-bord.html  page visuelle, non indexée
   dist/metrics.json          même contenu que metrics-latest, en ligne
@@ -17,6 +17,9 @@ import urllib.parse
 import urllib.request
 from html import escape
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+PARIS = ZoneInfo("Europe/Paris")
 
 ACCENT = "#b69cff"      # série unique : violet néon
 ACCENT_DEEP = "#7c3aed"
@@ -38,10 +41,9 @@ def goatcounter(code: str, token: str, today: dt.date) -> dict | None:
     if not (code and token):
         return None
     start = (today - dt.timedelta(days=30)).isoformat()
-    end = today.isoformat()
 
     def api(path, **q):
-        q.update(start=start, end=end)
+        q = {"start": start, **q}  # fin par défaut : maintenant
         req = urllib.request.Request(f"https://{code}.goatcounter.com/api/v0/{path}?{urllib.parse.urlencode(q)}",
                                      headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
                                               "User-Agent": "meridio-dashboard"})
@@ -56,23 +58,37 @@ def goatcounter(code: str, token: str, today: dt.date) -> dict | None:
         tot = api("stats/total")
         for s in tot.get("stats", []):
             out["daily"][s.get("day", "")[:10]] = int(s.get("daily", 0))
-        out["total_30d"] = int(tot.get("total", sum(out["daily"].values())))
+        out["total_30d"] = max(0, int(tot.get("total", 0)) - int(tot.get("total_events", 0)))  # sans les clics
     except Exception as e:
         print(f"  ! GoatCounter total : {e}"[:400], file=sys.stderr)
         if "HTTP 404" not in str(e):
             return None
         out["total_30d"] = 0  # compte branché, aucune visite enregistrée pour l'instant
     try:
-        out["pages"] = [{"path": h.get("path", ""), "title": h.get("title", ""), "count": int(h.get("count", 0))}
-                        for h in api("stats/hits", limit=10).get("hits", [])]
+        hits = [{"path": h.get("path", ""), "title": h.get("title", ""), "count": int(h.get("count", 0)), "event": bool(h.get("event"))}
+                for h in api("stats/hits", limit=100).get("hits", [])]
+        out["pages"] = [h for h in hits if not h["event"]][:10]
+        out["soutenir_views"] = sum(h["count"] for h in hits if "soutenir" in h["path"] and not h["event"])
+        out["kofi_clicks"] = sum(h["count"] for h in hits if h["path"].strip("/") == "clic-kofi")
     except Exception as e:
         print(f"  ! GoatCounter pages : {e}"[:200], file=sys.stderr)
     try:
         out["refs"] = [{"name": r.get("name") or "(direct)", "count": int(r.get("count", 0))}
-                       for r in api("stats/toprefs", limit=10).get("stats", [])]
+                       for r in api("stats/toprefs", limit=50).get("stats", [])]
+        out["bluesky_30d"] = sum(r["count"] for r in out["refs"] if is_bluesky(r["name"]))
     except Exception as e:
         print(f"  ! GoatCounter provenances : {e}"[:200], file=sys.stderr)
+    try:  # chaque lien de post porte utm_campaign=AAAA-MM-JJ : visites exactes par post
+        out["bluesky_by_day"] = {r["name"]: int(r.get("count", 0)) for r in api("stats/campaigns", limit=100).get("stats", [])
+                                 if len(r.get("name", "")) == 10 and r["name"][:2] == "20"}
+    except Exception as e:
+        print(f"  ! GoatCounter campagnes : {e}"[:200], file=sys.stderr)
     return out
+
+
+def is_bluesky(name: str) -> bool:
+    n = (name or "").lower()
+    return "bluesky" in n or "bsky" in n
 
 
 # ---------- pistes d'amélioration (règles simples, lues aussi par l'agent) ----------
@@ -87,6 +103,14 @@ def advice(cfg: dict, snap: dict) -> list[dict]:
         a.append({"p": 1, "k": "seo", "t": "Valider le site dans Google Search Console et envoyer sitemap.xml (étape 5 du guide)."})
     if not (sup.get("kofi") or sup.get("liberapay")):
         a.append({"p": 1, "k": "revenus", "t": "Créer une page Ko-fi ou Liberapay : les boutons « Soutenir » restent cachés tant qu'aucun lien n'est renseigné."})
+    if sup.get("kofi") and not cfg.get("editor", {}).get("name"):
+        a.append({"p": 2, "k": "légal", "t": "Compléter l'identité de l'éditeur (nom, adresse) dans config.json : obligatoire dès le premier don reçu sur Ko-fi."})
+    if cfg.get("agent_actif") is False:
+        a.append({"p": 1, "k": "agent", "t": "L'agent est en pause (agent_actif = false) : plus aucun post ni amélioration automatique."})
+    st = snap.get("bluesky_status", {})
+    for part, lab in (("post", "Le dernier post Bluesky"), ("profil", "La mise à jour du profil Bluesky"), ("stats", "La lecture des statistiques Bluesky")):
+        if st.get(part) and not st[part].get("ok"):
+            a.append({"p": 1 if part == "post" else 2, "k": "bluesky", "t": f"{lab} a échoué : {st[part].get('error', 'erreur inconnue')[:140]}"})
     down = [f["name"] for f in snap["feeds"] if not f["ok"]]
     if down:
         a.append({"p": 2, "k": "contenu", "t": f"Flux en panne : {', '.join(down)}. Vérifier l'adresse ou le remplacer."})
@@ -174,6 +198,94 @@ def tile(label: str, value: str, sub: str = "") -> str:
     return f'<div class="tile"><div class="tl">{esc(label)}</div><div class="tv">{value}</div><div class="ts">{esc(sub)}</div></div>'
 
 
+# ---------- Bluesky, parcours, journal ----------
+FORMAT_LABELS = {"essentiel": "L'essentiel en 3 titres", "chiffre": "Le chiffre du jour", "explique": "Info expliquée",
+                 "question": "Question ouverte", "soutien": "Soutien", "presentation": "Présentation", "carte": "Carte de lien (ancien format)"}
+
+
+def interactions(p: dict) -> int:
+    return sum(int(p.get(k) or 0) for k in ("likes", "reposts", "replies", "quotes"))
+
+
+def ranking(posts: list[dict], key: str, labels: dict) -> str:
+    """Moyenne d'interactions par format ou rubrique ; aucune conclusion sous 8 posts."""
+    groups: dict[str, list[int]] = {}
+    for p in posts:
+        if p.get("format") not in ("presentation", "soutien"):
+            groups.setdefault(p.get(key) or "?", []).append(interactions(p))
+    n = sum(len(v) for v in groups.values())
+    if n < 8 or not any(sum(v) for v in groups.values()):
+        return f'<p class="na">Pas encore assez de données ({n} post(s) mesuré(s), 8 minimum).</p>'
+    rows = sorted(((labels.get(k, k), sum(v) / len(v), len(v)) for k, v in groups.items()), key=lambda r: -r[1])
+    tr = "".join(f"<tr><td>{esc(a)}</td><td>{c}</td><td>{str(round(b, 1)).replace('.', ',')}</td></tr>" for a, b, c in rows)
+    return f"<table><thead><tr><th></th><th>Posts</th><th>Interactions / post</th></tr></thead><tbody>{tr}</tbody></table>"
+
+
+def post_url(handle: str, uri: str) -> str:
+    return f"https://bsky.app/profile/{handle}/post/{uri.rsplit('/', 1)[-1]}"
+
+
+def bluesky_html(snap: dict, days: list[str]) -> str:
+    b, handle = snap.get("bluesky") or {}, snap.get("bluesky_handle", "")
+    if not handle:
+        return ""
+    posts = [p for p in b.get("posts", []) if p.get("uri")]
+    foll = b.get("followers", {})
+    cards = []
+    for p in reversed(posts[-6:]):
+        thumb = p.get("thumb", "")
+        img = (f'<img src="{esc(thumb)}" alt="" loading="lazy">' if thumb.startswith("https://cdn.bsky.app/")
+               else '<div class="noimg">sans image</div>')
+        first = next((ln for ln in p.get("text", "").split("\n") if ln.strip()), "")
+        cards.append(
+            f'<li>{img}<div><div class="ts">{dt.date.fromisoformat(p["date"]).strftime("%d/%m")} · {esc(FORMAT_LABELS.get(p.get("format"), p.get("format", "")))}</div>'
+            f'<a href="{esc(post_url(handle, p["uri"]))}" rel="noopener">{esc(first)}</a>'
+            f'<div class="ts">{fmt(p.get("likes", 0))} j\'aime · {fmt(p.get("reposts", 0))} reposts · {fmt(p.get("replies", 0))} réponses · '
+            f'{fmt(p.get("quotes", 0))} citations · {fmt(p.get("visits"))} visites</div></div></li>')
+    rub = {r["id"]: r["label"] for r in snap["rubrics"]}
+    t = snap.get("traffic") or {}
+    funnel = [("Bluesky → site", t.get("bluesky_30d", 0)), ("Page Soutenir", t.get("soutenir_views", 0)), ("Clics Ko-fi", t.get("kofi_clicks", 0))]
+    return (
+        f'<div class="grid"><section class="card"><h2>Derniers posts Bluesky</h2><ul class="posts">{"".join(cards) or "<li>Aucun post pour le moment.</li>"}</ul></section>'
+        f'<section class="card"><h2>Abonnés Bluesky (30 jours)</h2>{columns([(d, foll.get(d)) for d in days], "abonnés") if foll else NO_DATA}'
+        f'{table(["Jour", "Abonnés"], [[d, fmt(v)] for d, v in sorted(foll.items())[-30:]])}</section></div>'
+        f'<div class="grid"><section class="card"><h2>Meilleur format</h2>{ranking(posts, "format", FORMAT_LABELS)}</section>'
+        f'<section class="card"><h2>Meilleure rubrique</h2>{ranking(posts, "rubric", rub)}</section></div>'
+        f'<section class="card" style="margin-bottom:16px"><h2>Parcours : de Bluesky au don (30 jours)</h2>'
+        f'{hbars(funnel, "")if t else NO_DATA}</section>')
+
+
+NO_DATA = '<p class="na">Pas encore de données.</p>'
+
+
+def journal_html(entries: list[dict]) -> str:
+    li = "".join(
+        f'<li><div class="ts">{esc(e.get("date", ""))}</div><b>{esc(e.get("changement", ""))}</b>'
+        f'<div>{esc(e.get("constat", ""))}</div><div class="ts">Hypothèse : {esc(e.get("hypothese", "—"))} · Suivi : {esc(e.get("indicateur", "—"))} · '
+        f'Résultat : {esc(e.get("resultat") or "à mesurer après 7 jours")}</div></li>' for e in reversed(entries[-10:]))
+    return f'<section class="card" style="margin-bottom:16px"><h2>Journal de l\'agent</h2><ul class="jr">{li or "<li>Aucune entrée.</li>"}</ul></section>'
+
+
+def connections_html(snap: dict) -> str:
+    st, j = snap.get("bluesky_status", {}), snap.get("journal", [])
+
+    def when(iso: str) -> str:
+        return dt.datetime.fromisoformat(iso).astimezone(PARIS).strftime("%d/%m à %H:%M") if iso else ""
+
+    def row(name: str, part: str) -> tuple:
+        x = st.get(part)
+        return (name, None if not x else bool(x.get("ok")), when(x["at"]) if x else "pas encore exécuté")
+    rows = [("Site", True, when(snap["generated"])),
+            ("GoatCounter", snap.get("traffic") is not None, "lu à la dernière publication" if snap.get("traffic") is not None else "non lu"),
+            row("Bluesky · post", "post"), row("Bluesky · profil", "profil"), row("Bluesky · statistiques", "stats"),
+            ("Agent quotidien", None if not j else snap.get("agent_actif", True),
+             ("en pause" if not snap.get("agent_actif", True) else f"dernière entrée : {j[-1].get('date', '')}") if j else "pas encore exécuté")]
+    tr = "".join(f'<tr><td>{esc(n)}</td><td class="st {"wa" if ok is None else "ok" if ok else "ko"}">{"○ en attente" if ok is None else "✔ connecté" if ok else "✖ en erreur"}</td>'
+                 f'<td>{esc(w)}</td></tr>' for n, ok, w in rows)
+    return (f'<section class="card" style="margin-bottom:16px"><h2>État des connexions</h2><table><thead><tr><th>Service</th><th>État</th>'
+            f'<th>Dernière exécution</th></tr></thead><tbody>{tr}</tbody></table></section>')
+
+
 CSS = f"""
 :root{{color-scheme:dark}}*{{box-sizing:border-box}}
 body{{margin:0;min-height:100vh;color:{INK};font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -201,6 +313,9 @@ td:last-child,th:last-child{{text-align:right;font-variant-numeric:tabular-nums}
 .st{{font-weight:600}}.ok{{color:{GOOD}}}.ko{{color:{BAD}}}.wa{{color:{WARN}}}
 ol.adv{{margin:0;padding-left:20px}}ol.adv li{{margin:7px 0}}.tag{{font-size:11px;color:#140a2a;border-radius:6px;padding:1px 7px;margin-right:6px;font-weight:700}}
 .p1{{background:{BAD}}}.p2{{background:{WARN}}}.p3{{background:{SOFT}}}
+.posts,.jr{{list-style:none;margin:0;padding:0}}.posts li{{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid {GRID}}}.jr li{{padding:10px 0;border-bottom:1px solid {GRID}}}
+.posts img,.noimg{{width:64px;height:80px;object-fit:cover;border-radius:8px;flex:none;border:1px solid {GRID}}}
+.noimg{{display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:{MUTE}}}.posts a,.jr li{{overflow-wrap:anywhere}}
 .chk li{{list-style:none;margin:5px 0}}.chk{{padding:0;margin:0}}
 """
 
@@ -221,6 +336,15 @@ def page(snap: dict, hist: list[dict]) -> str:
     feeds_ok = sum(f["ok"] for f in snap["feeds"])
     tiles += (tile("Titres dans le fil", fmt(snap["items"]), "sur 3 jours glissants"),
               ring_tile("Sources en service", feeds_ok, len(snap["feeds"]), "flux RSS lus ce matin"))
+
+    foll = (snap.get("bluesky") or {}).get("followers", {})
+    if foll:
+        last = max(foll)
+        ref = [d for d in foll if d <= (dt.date.fromisoformat(last) - dt.timedelta(days=7)).isoformat()]
+        delta = foll[last] - foll[max(ref)] if ref else None
+        tiles += (tile("Abonnés Bluesky", fmt(foll[last]), f"{delta:+d} en 7 jours" if delta is not None else "évolution dans 7 jours"),)
+    if t:
+        tiles += (tile("Clics vers Ko-fi", fmt(t.get("kofi_clicks", 0)), "30 jours"),)
 
     by_day = {h["date"]: h for h in hist}
     item_series = [(d, by_day[d]["items"] if d in by_day else None) for d in days]
@@ -245,7 +369,7 @@ def page(snap: dict, hist: list[dict]) -> str:
     return f"""<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data: https://cdn.bsky.app">
 <meta name="referrer" content="no-referrer">
 <title>Tableau de bord · Meridio</title><style>{CSS}</style></head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -259,6 +383,9 @@ def page(snap: dict, hist: list[dict]) -> str:
 <section class="card" style="margin-bottom:16px"><h2>Visites par jour (30 derniers jours)</h2>{columns(visit_series, "visites")}
 {table(["Jour", "Visites"], [[d, fmt(v)] for d, v in visit_series if v])}</section>
 {traffic_cards}
+{bluesky_html(snap, days)}
+{journal_html(snap.get("journal", []))}
+{connections_html(snap)}
 <div class="grid">
 <section class="card"><h2>Titres du fil par rubrique</h2>{hbars(rub_rows, "titres")}{table(["Rubrique", "Titres"], [[esc(a), fmt(b)] for a, b in rub_rows])}</section>
 <section class="card"><h2>Titres du fil par source</h2>{hbars(src_rows, "titres")}{table(["Source", "Titres"], [[esc(a), fmt(b)] for a, b in src_rows])}</section>
@@ -280,6 +407,14 @@ def run(*, root: Path, dist: Path, cfg: dict, items: list, feeds: list, rubrics:
         rub_n[it["r"]] = rub_n.get(it["r"], 0) + 1
         src_n[it["s"]] = src_n.get(it["s"], 0) + 1
     sup = cfg.get("support", {})
+
+    def load(name, default):
+        try:
+            return json.loads((root / "data" / name).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return default
+    bsky = load("bluesky-history.json", {})
+    journal = load("journal-agent.json", [])
     snap = {
         "date": today.isoformat(),
         "generated": now.isoformat(timespec="minutes"),
@@ -289,18 +424,29 @@ def run(*, root: Path, dist: Path, cfg: dict, items: list, feeds: list, rubrics:
         "sources": src_n,
         "feeds": feeds,
         "traffic": goatcounter(cfg.get("goatcounter_code", "").strip(), os.environ.get("GOATCOUNTER_TOKEN", "").strip(), today),
+        "bluesky_handle": (cfg.get("bluesky_handle") or "").strip().lstrip("@"),
+        "bluesky": bsky,
+        "bluesky_status": load("bluesky-status.json", {}),
+        "journal": journal if isinstance(journal, list) else [],
+        "agent_actif": cfg.get("agent_actif") is not False,
         "setup": {
             "Site en ligne et mis à jour chaque jour": True,
             "Mesure d'audience GoatCounter": bool(cfg.get("goatcounter_code")),
             "Lecture du trafic par le tableau de bord (GOATCOUNTER_TOKEN)": bool(os.environ.get("GOATCOUNTER_TOKEN")),
             "Google Search Console": bool(cfg.get("google_site_verification")),
-            "Bing Webmaster Tools": bool(cfg.get("bing_site_verification")),
+            "Bing Webmaster Tools": bool(cfg.get("bing_site_verification") or cfg.get("bing_connecte")),
             "Dons Ko-fi": bool(sup.get("kofi")),
             "Dons Liberapay": bool(sup.get("liberapay")),
             "Paiement Stripe / Meridio+": bool(sup.get("stripe_payment_link") or sup.get("premium_newsletter")),
             "Identité de l'éditeur (obligatoire dès les premiers revenus)": bool(cfg.get("editor", {}).get("name")),
         },
     }
+    by_day_visits = (snap["traffic"] or {}).get("bluesky_by_day")
+    if by_day_visits is not None and feeds:
+        for p in bsky.get("posts", []):
+            if "utm_campaign" in p.get("link", "") and (today - dt.date.fromisoformat(p["date"])).days <= 28:
+                p["visits"] = by_day_visits.get(p["date"], 0)
+        (root / "data" / "bluesky-history.json").write_text(json.dumps(bsky, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     snap["advice"] = advice(cfg, snap)
 
     data = root / "data"

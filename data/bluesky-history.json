@@ -1,0 +1,21 @@
+{
+ "posts": [
+  {
+   "date": "2026-12-21",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n57bayr3z424",
+   "cid": "",
+   "format": "carte",
+   "rubric": "geopolitique",
+   "link": "https://meridio-monde.github.io/fil.html",
+   "page": "fil.html",
+   "image": false,
+   "text": "🌍 L'essentiel du monde ce matin, 21 déc.",
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "visits": null
+  }
+ ],
+ "followers": {}
+}

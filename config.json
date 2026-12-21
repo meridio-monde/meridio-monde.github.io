@@ -1,4 +1,5 @@
 {
+  "agent_actif": true,
   "site_url": "https://meridio-monde.github.io/",
   "custom_domain": "",
   "contact_email": "",
@@ -12,6 +13,7 @@
   "goatcounter_code": "meridio-monde",
   "google_site_verification": "OPdXIRX-JCvhNnau34qUKIp6vvpolsgkED6PKokk_G8",
   "bing_site_verification": "",
+  "bing_connecte": true,
   "bluesky_handle": "meridio-word.bsky.social",
   "indexnow_key": "13a047eba36e507490b5be09afb08a58",
   "support": {

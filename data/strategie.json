@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "rotation": [
+  "essentiel",
+  "chiffre",
+  "explique",
+  "question"
+ ],
+ "accroches": {
+  "essentiel": "L'essentiel du monde",
+  "chiffre": "Le chiffre du jour",
+  "explique": "Une info, expliquée simplement",
+  "question": "La question du jour"
+ },
+ "rubriques_prioritaires": [
+  "geopolitique",
+  "macroeconomie",
+  "marches",
+  "energie-climat",
+  "technologie",
+  "entreprises",
+  "sciences",
+  "societe"
+ ],
+ "hashtags": {
+  "general": [
+   "actualité"
+  ],
+  "geopolitique": [
+   "géopolitique",
+   "international"
+  ],
+  "macroeconomie": [
+   "économie"
+  ],
+  "marches": [
+   "bourse",
+   "finance"
+  ],
+  "entreprises": [
+   "entreprises"
+  ],
+  "technologie": [
+   "tech",
+   "IA"
+  ],
+  "energie-climat": [
+   "climat",
+   "énergie"
+  ],
+  "societe": [
+   "société"
+  ],
+  "sciences": [
+   "sciences"
+  ]
+ },
+ "hashtags_max": 2,
+ "questions": {
+  "technologie": "Selon vous, qu'est-ce que cela change au quotidien ?",
+  "energie-climat": "Selon vous, est-ce un pas dans la bonne direction ?",
+  "macroeconomie": "Selon vous, quel effet sur le pouvoir d'achat ?",
+  "marches": "Selon vous, signal passager ou tendance durable ?",
+  "entreprises": "Selon vous, quelles conséquences pour les salariés et les clients ?",
+  "sciences": "Selon vous, quelle sera la prochaine étape ?",
+  "societe": "Selon vous, quelle serait la bonne réponse ?"
+ },
+ "image": {
+  "actif": true,
+  "style": "nuit"
+ },
+ "soutien": {
+  "actif": true,
+  "intervalle_jours": 14,
+  "jour_semaine": 6,
+  "posts_minimum": 7
+ },
+ "profil": {
+  "displayName": "",
+  "description": "L'essentiel de l'actualité mondiale en français, chaque matin : géopolitique, économie, marchés, climat, tech. Compte automatisé, titres issus de sources fiables.\nhttps://meridio-monde.github.io/",
+  "label_bot": true
+ },
+ "notes": ""
+}

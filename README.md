@@ -57,3 +57,14 @@ python3 -m http.server -d dist 8000
 - `scripts/build.py` : collecte et construction (Python standard, sans dépendance).
 - `data/fil.json` : archive du fil.
 - `config.json` : réglages.
+
+## Agent autonome (site + Bluesky)
+
+- **Chaque matin** (`publier.yml`, planifié) : collecte, site, déploiement, puis un seul post Bluesky avec image (`scripts/bluesky.py`, `scripts/visuel.py`). Aucun post lors d'un simple push.
+- **Vers 7 h 40**, l'agent lit `data/metrics-latest.json`, `data/bluesky-history.json` et `data/journal-agent.json`, fait au plus une amélioration, puis l'inscrit au journal.
+- **Réglages des posts** : `data/strategie.json` (écrit par l'agent ; toute valeur absente ou invalide retombe sur la valeur par défaut).
+- **Mesure** : chaque lien porte `utm_campaign=AAAA-MM-JJ`, donc GoatCounter compte les visites de chaque post. Les clics vers Ko-fi sont l'événement `clic-kofi`, sans cookie.
+- **Bouton d'arrêt** : `"agent_actif": false` dans `config.json` stoppe les posts et l'agent.
+- **Essais sans publier** : `python scripts/bluesky.py exemples --out exemples` ou `python scripts/bluesky.py post --dry-run --out essai` (nécessite Pillow).
+- **Relancer à la main** : Actions > Publier Meridio > Run workflow, choix Bluesky « rien », « profil » ou « tout » (un post par jour au maximum).
+- Polices DejaVu : voir `scripts/fonts/LICENSE-DejaVu.txt`.

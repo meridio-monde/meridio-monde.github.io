@@ -1,0 +1,11 @@
+[
+ {
+  "date": "2026-12-21",
+  "constat": "Compte Bluesky neuf et site récent : pas assez de visites pour tirer des conclusions des chiffres.",
+  "changement": "Mise en service : posts avec image en 4 formats, profil Bluesky, suivi des visites par post et des clics Ko-fi, tableau de bord étendu.",
+  "hypothese": "Un post illustré et régulier, avec un lien suivi, amène les premiers visiteurs réguliers.",
+  "indicateur": "visites venues de Bluesky et abonnés",
+  "resultat": null,
+  "commit": "mise en service"
+ }
+]

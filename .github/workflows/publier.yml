@@ -5,7 +5,13 @@ on:
     - cron: "23 4 * * *"   # chaque jour vers 5 h 23 (Paris, heure d'hiver)
   push:
     branches: [main]
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      bluesky:
+        description: "Bluesky : tout (post du jour + profil), profil seul, ou rien"
+        type: choice
+        options: [rien, profil, tout]
+        default: rien
 
 permissions:
   contents: write
@@ -39,7 +45,7 @@ jobs:
         run: |
           git config user.name "meridio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/fil.json data/metrics-history.json data/metrics-latest.json
+          git add data/fil.json data/metrics-history.json data/metrics-latest.json data/bluesky-history.json data/bluesky-status.json
           git diff --cached --quiet || (git commit -m "Fil du $(date -u +%F)" && git pull --rebase -X theirs -q origin main && git push)
       - id: idx
         run: echo "key=$(python -c "import json;print(json.load(open('config.json')).get('indexnow_key',''))")" >> "$GITHUB_OUTPUT"
@@ -73,19 +79,22 @@ jobs:
               req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
               print("IndexNow :", urllib.request.urlopen(req, timeout=30).status)
           PY
+      # ---- Bluesky : seulement après un déploiement réussi, jamais lors d'un simple push ----
       - uses: actions/checkout@v4
-        if: github.event_name != 'push'
+        if: github.event_name == 'schedule' || inputs.bluesky == 'tout' || inputs.bluesky == 'profil'
         with:
           ref: main
-      - name: Publier les titres du jour sur Bluesky
-        if: github.event_name != 'push'
+      - name: Bluesky, post du jour et profil
+        if: github.event_name == 'schedule' || inputs.bluesky == 'tout' || inputs.bluesky == 'profil'
         continue-on-error: true
         env:
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          ACTION: ${{ inputs.bluesky }}
         run: |
-          python3 scripts/bluesky.py
-          if [ -n "$(git status --porcelain data/bluesky-last.txt)" ]; then
-            git config user.name "meridio-bot"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/bluesky-last.txt && git commit -m "Bluesky : publication du $(date -u +%F)" && git pull --rebase -q origin main && git push
-          fi
+          python3 -m venv /tmp/venv && /tmp/venv/bin/pip install -q "pillow>=11,<14" || echo "Pillow indisponible : carte de lien à la place de l'image"
+          if [ "$ACTION" != "profil" ]; then /tmp/venv/bin/python scripts/bluesky.py post; fi
+          /tmp/venv/bin/python scripts/bluesky.py profil
+          git config user.name "meridio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -q -m "Bluesky : $(date -u +%F)" && git pull --rebase -X theirs -q origin main && git push -q)

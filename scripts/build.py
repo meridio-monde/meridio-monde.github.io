@@ -275,7 +275,10 @@ def page_fil(items: list, fx: dict, updated: str) -> str:
             f'<div class="wrap"><h2 style="font-size:20px;margin:0 0 4px">Taux de change de référence</h2>{fx_table(fx)}</div>'
             f'<div class="wrap" style="padding-top:28px"><div class="fil-g">{body}</div>'
             '<p class="small" style="padding-bottom:60px">Sélection automatique par mots-clés ; les sujets sport, people et faits divers sont écartés. '
-            'Un titre n\'est pas une information vérifiée par Meridio. <a href="#methode">Notre méthode</a> · <a href="rss.xml">Flux RSS</a></p></div></div>')
+            'Un titre n\'est pas une information vérifiée par Meridio. <a href="#methode">Notre méthode</a> · <a href="rss.xml">Flux RSS</a></p>'
+            + (f'<p style="padding-bottom:60px;margin-top:-40px">Ce fil vous est utile ? Meridio est gratuit et sans publicité : '
+               f'<a href="#soutenir">soutenez-le</a> ou <a href="{esc(CFG["support"]["kofi"])}" rel="noopener" target="_blank">offrez un café sur Ko-fi</a>.</p>'
+               if CFG.get("support", {}).get("kofi") else "") + '</div></div>')
 
 
 def une_strip(items: list, updated: str) -> str:
@@ -353,7 +356,7 @@ def page_confidentialite(updated_day: str) -> str:
     who, _ = editor_block()
     resp = esc(CFG["editor"]["name"]) if CFG.get("editor", {}).get("name") else "L'éditeur du site (voir les mentions légales)"
     audience = ('<section><h2>Mesure d\'audience</h2><p>Meridio utilise <a href="https://www.goatcounter.com/help/privacy" rel="noopener" target="_blank">GoatCounter</a> '
-                'pour compter les pages vues. Aucun cookie n\'est déposé et aucune adresse IP n\'est conservée. Sont enregistrés : la page consultée, le site '
+                'pour compter les pages vues. Aucun cookie n\'est déposé et aucune adresse IP n\'est conservée. Sont enregistrés : la page consultée, les clics vers Ko-fi, le site '
                 'de provenance, la taille d\'écran, le type de navigateur et de système, et le pays (déduit de l\'adresse IP, qui est ensuite effacée). '
                 'Ces statistiques anonymes et agrégées servent uniquement à savoir quels contenus sont lus ; elles relèvent de l\'exemption de consentement '
                 'prévue par la CNIL pour la mesure d\'audience strictement nécessaire. Vous pouvez néanmoins la refuser :</p>'
@@ -588,7 +591,15 @@ def main():
             out = out.replace("<head>", f'<head>\n<base href="{esc(base)}">' if base else "<head>", 1).replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">')
         (DIST / name).write_text(out, encoding="utf-8")
 
-    (DIST / "gc-init.js").write_text("window.goatcounter = { path: function () { return location.pathname + location.hash; } };\n", encoding="utf-8")
+    (DIST / "gc-init.js").write_text(
+        "window.goatcounter = { path: function () { return location.pathname + location.hash; } };\n"
+        "// clic vers Ko-fi : événement GoatCounter anonyme, sans cookie\n"
+        "document.addEventListener('click', function (e) {\n"
+        "  var a = e.target.closest && e.target.closest('a[href*=\"ko-fi.com\"]');\n"
+        "  if (a && window.goatcounter && window.goatcounter.count) {\n"
+        "    window.goatcounter.count({ path: 'clic-kofi', title: 'Clic vers Ko-fi', event: true });\n"
+        "  }\n"
+        "}, true);\n", encoding="utf-8")
     today = NOW.date().isoformat()
     urls = [pid for pid in P if pid != "introuvable"]
     if base:
@@ -612,6 +623,9 @@ def main():
         exp = (NOW + dt.timedelta(days=180)).strftime("%Y-%m-%dT00:00:00Z")
         (wk / "security.txt").write_text(f"Contact: {contact}\nExpires: {exp}\nPreferred-Languages: fr, en\n", encoding="utf-8")
     import dashboard
+    if not OFFLINE:
+        import bluesky
+        bluesky.update_stats(CFG)
     dashboard.run(root=ROOT, dist=DIST, cfg=CFG, items=items, feeds=FEED_STATUS, rubrics=RUBRICS, now=NOW, fr_date=fr_date)
     print(f"OK : {len(P)} pages, {len(items)} titres dans le fil, édition « {edition} », adresse : {base or '(relative)'}")
 
