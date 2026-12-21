@@ -1,13 +1,13 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T19:25+00:00",
- "generated_fr": "21 déc. 2026 · 20 h 25",
+ "generated": "2026-12-21T19:44+00:00",
+ "generated_fr": "21 déc. 2026 · 20 h 44",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 128
+   "n": 131
   },
   {
    "id": "macroeconomie",
@@ -32,28 +32,28 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 18
+   "n": 17
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 12
+   "n": 11
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 9
+   "n": 8
   }
  ],
  "sources": {
+  "France 24": 57,
+  "Le Monde · International": 48,
   "Le Monde · Pixels": 6,
-  "Le Monde · International": 46,
   "RFI": 49,
   "Le Monde · Économie": 20,
-  "France 24": 56,
-  "Le Monde · Planète": 13,
+  "Le Monde · Planète": 11,
   "ONU Info": 2,
-  "Le Monde · Sciences": 5,
+  "Le Monde · Sciences": 4,
   "BCE": 3
  },
  "feeds": [
@@ -145,84 +145,150 @@
    "2026-12-18": 0,
    "2026-12-19": 0,
    "2026-12-20": 17,
-   "2026-12-21": 0
+   "2026-12-21": 25,
+   "2026-12-22": 0
   },
   "pages": [
    {
     "path": "/#geopolitique",
     "title": "Géopolitique · Meridio",
-    "count": 2
+    "count": 4,
+    "event": false
    },
    {
     "path": "/#technologie",
     "title": "Technologie & IA · Meridio",
-    "count": 2
+    "count": 4,
+    "event": false
    },
    {
     "path": "/#entreprises",
     "title": "Entreprises · Meridio",
-    "count": 2
+    "count": 4,
+    "event": false
    },
    {
     "path": "/#marches",
     "title": "Marchés & Finance · Meridio",
-    "count": 2
+    "count": 4,
+    "event": false
    },
    {
     "path": "/#macroeconomie",
     "title": "Macroéconomie · Meridio",
-    "count": 2
+    "count": 4,
+    "event": false
    },
    {
     "path": "/",
     "title": "Meridio · Le monde, en clair",
-    "count": 2
+    "count": 4,
+    "event": false
+   },
+   {
+    "path": "/#energie-climat",
+    "title": "Énergie & Climat · Meridio",
+    "count": 3,
+    "event": false
+   },
+   {
+    "path": "/#indicateurs",
+    "title": "Indicateurs et marchés · Meridio",
+    "count": 2,
+    "event": false
    },
    {
     "path": "/#une",
     "title": "Meridio · Le monde, en clair",
-    "count": 1
+    "count": 2,
+    "event": false
    },
    {
     "path": "/#a-ukraine-treves",
     "title": "Ukraine : Moscou annonce trois trêves de 48 heures pour les fêtes · Meridio",
-    "count": 1
-   },
-   {
-    "path": "/#sciences",
-    "title": "Sciences · Meridio",
-    "count": 1
-   },
-   {
-    "path": "/#societe",
-    "title": "Société · Meridio",
-    "count": 1
+    "count": 2,
+    "event": false
    }
   ],
   "refs": [
    {
-    "name": "github.com",
-    "count": 11
+    "name": "(direct)",
+    "count": 31
    },
    {
-    "name": "(direct)",
-    "count": 6
+    "name": "github.com",
+    "count": 11
    }
   ],
-  "total_30d": 17
+  "total_30d": 42,
+  "soutenir_views": 1,
+  "kofi_clicks": 0,
+  "bluesky_30d": 0,
+  "bluesky_by_day": {}
  },
+ "bluesky_handle": "meridio-word.bsky.social",
+ "bluesky": {
+  "posts": [
+   {
+    "date": "2026-12-21",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n57bayr3z424",
+    "cid": "",
+    "format": "carte",
+    "rubric": "geopolitique",
+    "link": "https://meridio-monde.github.io/fil.html",
+    "page": "fil.html",
+    "image": false,
+    "text": "🌍 L'essentiel du monde ce matin, 21 déc.",
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": null
+   }
+  ],
+  "followers": {}
+ },
+ "bluesky_status": {
+  "stats": {
+   "ok": false,
+   "at": "2026-12-21T19:44+00:00",
+   "error": "HTTP 400 sur app.bsky.actor.getProfile : {\"error\":\"InvalidRequest\",\"message\":\"Profile not found\"}"
+  }
+ },
+ "journal": [
+  {
+   "date": "2026-12-21",
+   "constat": "Compte Bluesky neuf et site récent : pas assez de visites pour tirer des conclusions des chiffres.",
+   "changement": "Mise en service : posts avec image en 4 formats, profil Bluesky, suivi des visites par post et des clics Ko-fi, tableau de bord étendu.",
+   "hypothese": "Un post illustré et régulier, avec un lien suivi, amène les premiers visiteurs réguliers.",
+   "indicateur": "visites venues de Bluesky et abonnés",
+   "resultat": null,
+   "commit": "mise en service"
+  }
+ ],
+ "agent_actif": true,
  "setup": {
   "Site en ligne et mis à jour chaque jour": true,
   "Mesure d'audience GoatCounter": true,
   "Lecture du trafic par le tableau de bord (GOATCOUNTER_TOKEN)": true,
   "Google Search Console": true,
-  "Bing Webmaster Tools": false,
+  "Bing Webmaster Tools": true,
   "Dons Ko-fi": true,
   "Dons Liberapay": false,
   "Paiement Stripe / Meridio+": false,
   "Identité de l'éditeur (obligatoire dès les premiers revenus)": false
  },
  "advice": [
+  {
+   "p": 2,
+   "k": "légal",
+   "t": "Compléter l'identité de l'éditeur (nom, adresse) dans config.json : obligatoire dès le premier don reçu sur Ko-fi."
+  },
+  {
+   "p": 2,
+   "k": "bluesky",
+   "t": "La lecture des statistiques Bluesky a échoué : HTTP 400 sur app.bsky.actor.getProfile : {\"error\":\"InvalidRequest\",\"message\":\"Profile not found\"}"
+  },
   {
    "p": 2,
    "k": "audience",

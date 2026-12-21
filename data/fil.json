@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-21T19:25+00:00",
+ "updated": "2026-12-21T19:44+00:00",
  "items": [
+  {
+   "t": "Un marché de Noël a-t-il été attaqué en France lors des manifestations du 19 décembre ?",
+   "u": "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T19:34+00:00"
+  },
+  {
+   "t": "Etats-Unis : J. D. Vance copieusement hué lors d’une convention de la jeunesse MAGA",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/etats-unis-j-d-vance-copieusement-hue-lors-d-une-convention-de-la-jeunesse-maga_6824132_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T19:30+00:00"
+  },
+  {
+   "t": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky annonce avoir approuvé de nouvelles opérations en territoire russe",
+   "u": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-volodymyr-zelensky-annonce-avoir-approuve-de-nouvelles-operations-en-territoire-russe_6823647_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T19:27+00:00"
+  },
   {
    "t": "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées",
    "u": "https://www.lemonde.fr/pixels/article/2026/12/21/l-ia-a-t-elle-une-influence-sur-les-campagnes-electorales-ce-que-nous-apprennent-les-elections-passees_6824129_4408996.html",
@@ -338,17 +359,17 @@
    "d": "2026-12-21T14:01+00:00"
   },
   {
-   "t": "Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/staline-modele-de-vertu-et-de-clairvoyance-d-une-serie-televisee-a-succes-en-russie_6824085_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T14:00+00:00"
-  },
-  {
    "t": "Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin",
    "u": "https://www.lemonde.fr/argent/article/2026/12/21/derriere-les-investissements-en-cryptomonnaies-de-jeunes-hommes-toujours-aussi-convaincus-par-la-performance-du-bitcoin_6824084_1657007.html",
    "s": "Le Monde · Économie",
    "r": "marches",
+   "d": "2026-12-21T14:00+00:00"
+  },
+  {
+   "t": "Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/staline-modele-de-vertu-et-de-clairvoyance-d-une-serie-televisee-a-succes-en-russie_6824085_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
    "d": "2026-12-21T14:00+00:00"
   },
   {
@@ -1379,27 +1400,6 @@
    "s": "Le Monde · Planète",
    "r": "energie-climat",
    "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "Chaînes télé pour chiens et chats, jeux sur tablette… Nos animaux peuvent-ils devenir accros aux écrans ?",
-   "u": "https://www.lemonde.fr/m-perso/article/2026/12/20/chaines-tele-pour-chiens-et-chats-jeux-sur-tablette-nos-animaux-peuvent-ils-devenir-accros-aux-ecrans_6823684_4497916.html",
-   "s": "Le Monde · Sciences",
-   "r": "sciences",
-   "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
-   "u": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-   "s": "Le Monde · Planète",
-   "r": "societe",
-   "d": "2026-12-19T17:07+00:00"
   }
  ],
  "fx": {

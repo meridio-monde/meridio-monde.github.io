@@ -23,16 +23,16 @@
   "feeds_ok": 11,
   "feeds": 11,
   "rub": {
-   "geopolitique": 128,
+   "geopolitique": 131,
    "macroeconomie": 16,
    "marches": 3,
    "entreprises": 3,
    "technologie": 11,
-   "energie-climat": 18,
-   "societe": 12,
-   "sciences": 9
+   "energie-climat": 17,
+   "societe": 11,
+   "sciences": 8
   },
   "visits_yesterday": 17,
-  "visits_30d": 17
+  "visits_30d": 42
  }
 ]
