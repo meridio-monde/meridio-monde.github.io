@@ -23,6 +23,8 @@ jobs:
       indexnow_key: ${{ steps.idx.outputs.key }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -38,7 +40,7 @@ jobs:
           git config user.name "meridio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/fil.json data/metrics-history.json data/metrics-latest.json
-          git diff --cached --quiet || (git commit -m "Fil du $(date -u +%F)" && git pull --rebase -q origin main && git push)
+          git diff --cached --quiet || (git commit -m "Fil du $(date -u +%F)" && git pull --rebase -X theirs -q origin main && git push)
       - id: idx
         run: echo "key=$(python -c "import json;print(json.load(open('config.json')).get('indexnow_key',''))")" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
