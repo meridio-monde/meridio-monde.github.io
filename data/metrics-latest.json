@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T19:44+00:00",
- "generated_fr": "21 déc. 2026 · 20 h 44",
+ "generated": "2026-12-21T19:45+00:00",
+ "generated_fr": "21 déc. 2026 · 20 h 45",
  "items": 200,
  "rubrics": [
   {
@@ -251,7 +251,7 @@
  "bluesky_status": {
   "stats": {
    "ok": false,
-   "at": "2026-12-21T19:44+00:00",
+   "at": "2026-12-21T19:45+00:00",
    "error": "HTTP 400 sur app.bsky.actor.getProfile : {\"error\":\"InvalidRequest\",\"message\":\"Profile not found\"}"
   }
  },
