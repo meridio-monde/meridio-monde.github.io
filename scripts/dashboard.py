@@ -424,7 +424,7 @@ def run(*, root: Path, dist: Path, cfg: dict, items: list, feeds: list, rubrics:
         "sources": src_n,
         "feeds": feeds,
         "traffic": goatcounter(cfg.get("goatcounter_code", "").strip(), os.environ.get("GOATCOUNTER_TOKEN", "").strip(), today),
-        "bluesky_handle": (cfg.get("bluesky_handle") or "").strip().lstrip("@"),
+        "bluesky_handle": (cfg.get("bluesky_did") or cfg.get("bluesky_handle") or "").strip().lstrip("@"),
         "bluesky": bsky,
         "bluesky_status": load("bluesky-status.json", {}),
         "journal": journal if isinstance(journal, list) else [],

@@ -418,8 +418,13 @@ def xrpc(method: str, body=None, token: str = "", data: bytes | None = None, cty
         raise RuntimeError(f"HTTP {e.code} sur {method} : {e.read().decode('utf-8', 'replace')[:200]}") from None
 
 
+def account(cfg: dict) -> str:
+    """Identifiant permanent (DID) si connu : il résiste à un changement de pseudo."""
+    return (cfg.get("bluesky_did") or cfg.get("bluesky_handle") or "").strip().lstrip("@")
+
+
 def login(cfg: dict) -> dict:
-    handle = (cfg.get("bluesky_handle") or "").strip().lstrip("@")
+    handle = account(cfg)
     password = os.environ.get("BLUESKY_APP_PASSWORD", "").strip()
     if not (handle and password):
         raise LookupError("compte Bluesky non configuré (bluesky_handle ou secret BLUESKY_APP_PASSWORD manquant)")
@@ -568,14 +573,14 @@ def cmd_profil(args) -> int:
 
 def update_stats(cfg: dict) -> dict:
     """Abonnés et interactions via l'API publique (aucun secret). Écrit data/bluesky-history.json."""
-    handle = (cfg.get("bluesky_handle") or "").strip().lstrip("@")
+    handle = account(cfg)
     hist = load_json(DATA / "bluesky-history.json", {})
     if not handle:
         return hist
     try:
         prof = xrpc("app.bsky.actor.getProfile", base=APPVIEW, params={"actor": handle})
         hist.setdefault("followers", {})[today_paris().isoformat()] = prof.get("followersCount", 0)
-        hist["profile"] = {"followers": prof.get("followersCount", 0), "posts": prof.get("postsCount", 0),
+        hist["profile"] = {"handle": prof.get("handle", ""), "followers": prof.get("followersCount", 0), "posts": prof.get("postsCount", 0),
                            "avatar": prof.get("avatar", ""), "displayName": prof.get("displayName", ""),
                            "pinned": bool(prof.get("pinnedPost")),
                            "bot_label": any(l.get("val") == "bot" for l in prof.get("labels", []))}
