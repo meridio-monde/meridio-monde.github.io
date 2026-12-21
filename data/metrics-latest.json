@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T19:50+00:00",
- "generated_fr": "21 déc. 2026 · 20 h 50",
+ "generated": "2026-12-21T19:52+00:00",
+ "generated_fr": "21 déc. 2026 · 20 h 52",
  "items": 200,
  "rubrics": [
   {
@@ -46,14 +46,14 @@
   }
  ],
  "sources": {
-  "France 24": 57,
   "Le Monde · International": 48,
+  "France 24": 57,
   "Le Monde · Pixels": 6,
-  "RFI": 49,
   "Le Monde · Économie": 20,
+  "RFI": 48,
   "Le Monde · Planète": 11,
+  "Le Monde · Sciences": 5,
   "ONU Info": 2,
-  "Le Monde · Sciences": 4,
   "BCE": 3
  },
  "feeds": [
@@ -253,22 +253,27 @@
    "handle": "meridio-world.bsky.social",
    "followers": 0,
    "posts": 1,
-   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreiegs7lrj4jefe43j7z3i5hmcldvrhcq6rjdu6syfziza4c4himfqu",
-   "displayName": "",
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
+   "displayName": "Meridio",
    "pinned": false,
-   "bot_label": false
+   "bot_label": true
   }
  },
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-21T19:50+00:00",
+   "at": "2026-12-21T19:53+00:00",
    "followers": 0
   },
   "profil": {
-   "ok": false,
-   "at": "2026-12-21T19:46+00:00",
-   "error": "HTTP 401 sur com.atproto.server.createSession : {\"error\":\"AuthenticationRequired\",\"message\":\"Invalid identifier or password\"}"
+   "ok": true,
+   "at": "2026-12-21T19:51+00:00",
+   "changes": [
+    "texte",
+    "avatar",
+    "bannière",
+    "label bot"
+   ]
   }
  },
  "journal": [
@@ -299,11 +304,6 @@
    "p": 2,
    "k": "légal",
    "t": "Compléter l'identité de l'éditeur (nom, adresse) dans config.json : obligatoire dès le premier don reçu sur Ko-fi."
-  },
-  {
-   "p": 2,
-   "k": "bluesky",
-   "t": "La mise à jour du profil Bluesky a échoué : HTTP 401 sur com.atproto.server.createSession : {\"error\":\"AuthenticationRequired\",\"message\":\"Invalid identifier or password\"}"
   },
   {
    "p": 2,

@@ -24,9 +24,9 @@
   "handle": "meridio-world.bsky.social",
   "followers": 0,
   "posts": 1,
-  "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreiegs7lrj4jefe43j7z3i5hmcldvrhcq6rjdu6syfziza4c4himfqu",
-  "displayName": "",
+  "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
+  "displayName": "Meridio",
   "pinned": false,
-  "bot_label": false
+  "bot_label": true
  }
 }
