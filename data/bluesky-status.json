@@ -5,8 +5,13 @@
   "followers": 0
  },
  "profil": {
-  "ok": false,
-  "at": "2026-12-21T19:46+00:00",
-  "error": "HTTP 401 sur com.atproto.server.createSession : {\"error\":\"AuthenticationRequired\",\"message\":\"Invalid identifier or password\"}"
+  "ok": true,
+  "at": "2026-12-21T19:51+00:00",
+  "changes": [
+   "texte",
+   "avatar",
+   "bannière",
+   "label bot"
+  ]
  }
 }
