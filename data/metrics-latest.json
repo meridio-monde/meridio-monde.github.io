@@ -1,28 +1,28 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T12:36+00:00",
- "generated_fr": "21 déc. 2026 · 13 h 36",
- "items": 199,
+ "generated": "2026-12-21T19:17+00:00",
+ "generated_fr": "21 déc. 2026 · 20 h 17",
+ "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 110
+   "n": 130
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 21
+   "n": 16
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 6
+   "n": 5
   },
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 6
+   "n": 3
   },
   {
    "id": "technologie",
@@ -32,29 +32,29 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 22
+   "n": 15
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 12
+   "n": 11
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 10
+   "n": 8
   }
  ],
  "sources": {
-  "Le Monde · Économie": 30,
-  "France 24": 42,
-  "RFI": 47,
-  "Le Monde · International": 43,
-  "Le Monde · Planète": 16,
-  "Le Monde · Sciences": 8,
-  "BCE": 4,
-  "Le Monde · Pixels": 7,
-  "Le Monde · Argent": 2
+  "Le Monde · Pixels": 6,
+  "Le Monde · International": 46,
+  "RFI": 51,
+  "Le Monde · Économie": 20,
+  "France 24": 59,
+  "Le Monde · Planète": 9,
+  "ONU Info": 2,
+  "Le Monde · Sciences": 4,
+  "BCE": 3
  },
  "feeds": [
   {
@@ -114,39 +114,7 @@
   }
  ],
  "traffic": {
-  "daily": {
-   "2026-11-21": 0,
-   "2026-11-22": 0,
-   "2026-11-23": 0,
-   "2026-11-24": 0,
-   "2026-11-25": 0,
-   "2026-11-26": 0,
-   "2026-11-27": 0,
-   "2026-11-28": 0,
-   "2026-11-29": 0,
-   "2026-11-30": 0,
-   "2026-12-01": 0,
-   "2026-12-02": 0,
-   "2026-12-03": 0,
-   "2026-12-04": 0,
-   "2026-12-05": 0,
-   "2026-12-06": 0,
-   "2026-12-07": 0,
-   "2026-12-08": 0,
-   "2026-12-09": 0,
-   "2026-12-10": 0,
-   "2026-12-11": 0,
-   "2026-12-12": 0,
-   "2026-12-13": 0,
-   "2026-12-14": 0,
-   "2026-12-15": 0,
-   "2026-12-16": 0,
-   "2026-12-17": 0,
-   "2026-12-18": 0,
-   "2026-12-19": 0,
-   "2026-12-20": 17,
-   "2026-12-21": 0
-  },
+  "daily": {},
   "pages": [
    {
     "path": "/#geopolitique",
@@ -209,7 +177,7 @@
     "count": 6
    }
   ],
-  "total_30d": 17
+  "total_30d": 0
  },
  "setup": {
   "Site en ligne et mis à jour chaque jour": true,

@@ -19,20 +19,20 @@
  },
  {
   "date": "2026-12-21",
-  "items": 199,
+  "items": 200,
   "feeds_ok": 11,
   "feeds": 11,
   "rub": {
-   "geopolitique": 110,
-   "macroeconomie": 21,
-   "marches": 6,
-   "entreprises": 6,
+   "geopolitique": 130,
+   "macroeconomie": 16,
+   "marches": 5,
+   "entreprises": 3,
    "technologie": 12,
-   "energie-climat": 22,
-   "societe": 12,
-   "sciences": 10
+   "energie-climat": 15,
+   "societe": 11,
+   "sciences": 8
   },
-  "visits_yesterday": 17,
-  "visits_30d": 17
+  "visits_yesterday": null,
+  "visits_30d": 0
  }
 ]

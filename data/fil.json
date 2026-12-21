@@ -1,6 +1,419 @@
 {
- "updated": "2026-12-21T12:36+00:00",
+ "updated": "2026-12-21T19:17+00:00",
  "items": [
+  {
+   "t": "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/21/l-ia-a-t-elle-une-influence-sur-les-campagnes-electorales-ce-que-nous-apprennent-les-elections-passees_6824129_4408996.html",
+   "s": "Le Monde · Pixels",
+   "r": "technologie",
+   "d": "2026-12-21T19:00+00:00"
+  },
+  {
+   "t": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T18:50+00:00"
+  },
+  {
+   "t": "Au Liban, Emmanuel Macron appelle au déploiement d'une «nouvelle mission multinationale» après la Finul",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T18:44+00:00"
+  },
+  {
+   "t": "Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-21T18:35+00:00"
+  },
+  {
+   "t": "J.D. Vance hué en Arizona: qui sont les «groypers», ces ultra-radicaux qui parasitent le parti républicain?",
+   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261221-j-d-vance-hu%C3%A9-en-arizona-qui-sont-les-groypers-ces-ultra-radicaux-qui-parasitent-le-parti-r%C3%A9publicain",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T18:23+00:00"
+  },
+  {
+   "t": "Pénuries d'énergie en Iran: un troisième jour férié annoncé, la vie quotidienne des habitants perturbée",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261221-p%C3%A9nuries-d-%C3%A9nergie-en-iran-un-troisi%C3%A8me-jour-f%C3%A9ri%C3%A9-annonc%C3%A9-la-vie-quotidienne-des-habitants-perturb%C3%A9e",
+   "s": "RFI",
+   "r": "energie-climat",
+   "d": "2026-12-21T18:10+00:00"
+  },
+  {
+   "t": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html",
+   "s": "Le Monde · Pixels",
+   "r": "technologie",
+   "d": "2026-12-21T18:05+00:00"
+  },
+  {
+   "t": "Au Danemark, la réforme du service militaire, désormais obligatoire pour les femmes, n’a pas fait ses preuves",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T18:00+00:00"
+  },
+  {
+   "t": "La juge kényane Njoki Ndungu élue à la Cour pénale internationale, dix ans après l’abandon des poursuites contre le président William Ruto",
+   "u": "https://www.lemonde.fr/afrique/article/2026/12/21/la-juge-kenyane-njoki-ndungu-elue-a-la-cour-penale-internationale-dix-ans-apres-l-abandon-des-poursuites-contre-le-president-william-ruto_6824122_3212.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T18:00+00:00"
+  },
+  {
+   "t": "Intercités Paris-Toulouse : reprise du trafic prévue pour le 24 décembre",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/21/intercites-paris-toulouse-reprise-du-trafic-prevue-pour-le-24-decembre_6824120_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-21T17:59+00:00"
+  },
+  {
+   "t": "En Egypte, découverte « exceptionnelle » d’une tombe liée à la famille de Ramsès II",
+   "u": "https://www.lemonde.fr/sciences/article/2026/12/21/en-egypte-decouverte-exceptionnelle-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824119_1650684.html",
+   "s": "Le Monde · International",
+   "r": "sciences",
+   "d": "2026-12-21T17:56+00:00"
+  },
+  {
+   "t": "Mali : 22 associations et ONG locales interdites par les autorités",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T17:50+00:00"
+  },
+  {
+   "t": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T17:46+00:00"
+  },
+  {
+   "t": "Chasse : quatre accidents mortels depuis le début de la saison, selon l’Office français de la biodiversité",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/21/chasse-quatre-accidents-mortels-depuis-le-debut-de-la-saison-selon-l-office-francais-de-la-biodiversite_6824118_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-21T17:42+00:00"
+  },
+  {
+   "t": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide en cas de perturbations",
+   "u": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations",
+   "s": "France 24",
+   "r": "macroeconomie",
+   "d": "2026-12-21T17:29+00:00"
+  },
+  {
+   "t": "Chine : l'avant-première de \"Dune 3\" annulée après une polémique sur le dalaï-lama",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-chine-l-avant-premi%C3%A8re-de-dune-3-annul%C3%A9e-apr%C3%A8s-une-pol%C3%A9mique-sur-le-dala%C3%AF-lama",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T17:28+00:00"
+  },
+  {
+   "t": "Armes du Hezbollah au Liban : \"Seules les autorités légitimes doivent pouvoir les utiliser\"",
+   "u": "https://www.france24.com/fr/moyen-orient/20261221-armes-hezbollah-liban-seules-autorites-legitimes-doivent-pouvoir-utiliser-manifestations-beyrouth",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T17:07+00:00"
+  },
+  {
+   "t": "Royaume-Uni : au-delà de la condamnation de Philip Young, le « Pelicot britannique », une série d’affaires comparables",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-au-dela-de-la-condamnation-de-philip-young-le-pelicot-britannique-une-serie-d-affaires-comparables_6824115_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T17:04+00:00"
+  },
+  {
+   "t": "Budget : « Assainir nos finances publiques ne passera pas par la tronçonneuse »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/21/budget-assainir-nos-finances-publiques-ne-passera-pas-par-la-tronconneuse_6824109_3232.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-21T17:00+00:00"
+  },
+  {
+   "t": "IA et politique : une étude de Sciences Po lève le voile sur les affinités politiques des principaux chatbots",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/21/ia-et-politique-une-etude-de-sciences-po-leve-le-voile-sur-les-affinites-politiques-des-principaux-chatbots_6824112_4408996.html",
+   "s": "Le Monde · Pixels",
+   "r": "technologie",
+   "d": "2026-12-21T17:00+00:00"
+  },
+  {
+   "t": "IA: du modèle expérimental au mariage, une histoire d'amour signée OpenAI",
+   "u": "https://www.rfi.fr/fr/technologies/20261221-ia-du-mod%C3%A8le-exp%C3%A9rimental-au-mariage-une-histoire-d-amour-sign%C3%A9e-openai",
+   "s": "RFI",
+   "r": "technologie",
+   "d": "2026-12-21T16:46+00:00"
+  },
+  {
+   "t": "En Libye, Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l’armée",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T16:30+00:00"
+  },
+  {
+   "t": "En Savoie, la route des gorges de l’Arly, l’une des plus coûteuses de France, de nouveau fermée pour l’hiver",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/21/en-savoie-la-route-des-gorges-de-l-arly-l-une-des-plus-couteuses-de-france-de-nouveau-fermee-pour-l-hiver_6824104_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-21T16:30+00:00"
+  },
+  {
+   "t": "Explosion d'une usine en Serbie: une équipe d'experts européens sur place pour aider sur l'enquête",
+   "u": "https://www.rfi.fr/fr/europe/20261221-explosion-d-une-usine-en-serbie-une-%C3%A9quipe-d-experts-europ%C3%A9ens-attendue-pour-aider-sur-l-enqu%C3%AAte",
+   "s": "RFI",
+   "r": "entreprises",
+   "d": "2026-12-21T16:29+00:00"
+  },
+  {
+   "t": "L'Union européenne veut réexaminer ses accords de libre-échange face à la concurrence chinoise",
+   "u": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-l-union-europ%C3%A9enne-veut-r%C3%A9examiner-ses-accords-de-libre-%C3%A9change-face-%C3%A0-la-concurrence-chinoise",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T16:24+00:00"
+  },
+  {
+   "t": "EN DIRECT, guerre en Ukraine : la Russie souhaite couper en deux Zaporijia, selon l’administration militaire régionale",
+   "u": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-la-russie-souhaite-couper-en-deux-zaporijia-selon-l-administration-militaire-regionale_6823647_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T16:15+00:00"
+  },
+  {
+   "t": "En Thaïlande, 240 migrants retrouvés retenus par des trafiquants dans des camps clandestins",
+   "u": "https://www.france24.com/fr/asie-pacifique/20261221-tha%C3%AFlande-240-migrants-retrouv%C3%A9s-retenus-trafiquants-camps-clandestins-rohingya-birmanie-bangladesh-traite-etres-humains",
+   "s": "France 24",
+   "r": "societe",
+   "d": "2026-12-21T16:06+00:00"
+  },
+  {
+   "t": "Présidentielle 2027 : le point sur les sondages à quatre mois du premier tour des élections",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-pr%C3%A9sidentielle-2027-le-point-sur-les-sondages-%C3%A0-quatre-mois-du-premier-tour-des-%C3%A9lections",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:49+00:00"
+  },
+  {
+   "t": "France : que sait-on du projet d'attentat déjoué et des deux adolescents mis en examen ?",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-que-sait-on-du-projet-d-attentat-d%C3%A9jou%C3%A9-et-des-deux-adolescents-mis-en-examen",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:45+00:00"
+  },
+  {
+   "t": "En Espagne, accord entre la droite, arrivée en tête des législatives, et l’extrême droite pour diriger le Parlement",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/en-espagne-accord-entre-la-droite-arrivee-en-tete-des-legislatives-et-l-extreme-droite-pour-diriger-le-parlement_6824098_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:43+00:00"
+  },
+  {
+   "t": "Barrot dit être entré brièvement à Gaza alors que les frappes israéliennes se poursuivent",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-dit-%C3%AAtre-entr%C3%A9-bri%C3%A8vement-%C3%A0-gaza-alors-que-les-frappes-isra%C3%A9liennes-se-poursuivent",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:41+00:00"
+  },
+  {
+   "t": "France: après le projet d'attentat contre son siège, LFI dénonce le manque de communication des autorités",
+   "u": "https://www.rfi.fr/fr/france/20261221-france-apr%C3%A8s-le-projet-d-attentat-contre-son-si%C3%A8ge-lfi-d%C3%A9nonce-le-manque-de-communication-des-autorit%C3%A9s",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:39+00:00"
+  },
+  {
+   "t": "Syrie : sur la côte, le sentiment d’abandon de la population alaouite après le départ des soldats russes, alliés de l’ancien régime de Damas",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:30+00:00"
+  },
+  {
+   "t": "Royaume-Uni: prison à vie pour le principal accusé de l'«affaire Pelicot» britannique",
+   "u": "https://www.rfi.fr/fr/europe/20261221-royaume-uni-prison-%C3%A0-vie-pour-le-principal-accus%C3%A9-de-l-affaire-pelicot-britannique",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:25+00:00"
+  },
+  {
+   "t": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée",
+   "u": "https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:19+00:00"
+  },
+  {
+   "t": "Euro de hand : la réaction de Sarah Bouktit après la victoire de l'équipe de France féminine",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-euro-de-hand-la-r%C3%A9action-de-sarah-bouktit-apr%C3%A8s-la-victoire-de-l-%C3%A9quipe-de-france-f%C3%A9minine",
+   "s": "France 24",
+   "r": "marches",
+   "d": "2026-12-21T15:18+00:00"
+  },
+  {
+   "t": "Explosion au port de Beyrouth : de hauts gradés de l'armée et des services de sécurité arrêtés",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-explosion-au-port-de-beyrouth-de-hauts-grad%C3%A9s-de-l-arm%C3%A9e-et-des-services-de-s%C3%A9curit%C3%A9-arr%C3%AAt%C3%A9s",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:14+00:00"
+  },
+  {
+   "t": "Explosion dans le port de Beyrouth : la justice entame une procédure contre l’ancien président Michel Aoun ; plusieurs ex-responsables sous mandats d’arrêt",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-la-justice-entame-une-procedure-contre-l-ancien-president-michel-aoun-plusieurs-ex-responsables-sous-mandats-d-arret_6824057_3211.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:13+00:00"
+  },
+  {
+   "t": "Explosion du port de Beyrouth en 2020: la justice libanaise entame une procédure contre l'ancien président Michel Aoun",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-en-2020-la-justice-libanaise-entame-une-proc%C3%A9dure-contre-l-ancien-pr%C3%A9sident-michel-aoun",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T15:05+00:00"
+  },
+  {
+   "t": "Explosion au port de Beyrouth en 2020 : procédure engagée contre l'ancien président Aoun, mandats d'arrêt émis contre d'anciens ministres",
+   "u": "https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T14:59+00:00"
+  },
+  {
+   "t": "Automobile : les pays de l’UE échouent à se mettre d’accord sur une définition du « made in Europe »",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/21/automobile-les-pays-de-l-ue-echouent-a-se-mettre-d-accord-sur-une-definition-du-made-in-europe_6824093_3234.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T14:54+00:00"
+  },
+  {
+   "t": "Benyamin Nétanyahou assure que Gadi Eisenkot a annulé une frappe contre l’Iran, lui dément",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/benyamin-netanyahou-assure-que-gadi-eisenkot-a-annule-une-frappe-contre-l-iran-lui-dement_6824092_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T14:45+00:00"
+  },
+  {
+   "t": "RDC: Kinshasa débute sa médiation pour le retour d'exilés politiques et politico-militaires tchadiens",
+   "u": "https://www.rfi.fr/fr/afrique/20261221-rdc-kinshasa-d%C3%A9bute-sa-m%C3%A9diation-pour-le-retour-d-exil%C3%A9s-politiques-et-politico-militaires-tchadiens",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T14:41+00:00"
+  },
+  {
+   "t": "En Libye, le fils du maréchal Haftar choisi pour reprendre les rênes de l'Armée nationale libyenne",
+   "u": "https://www.france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T14:35+00:00"
+  },
+  {
+   "t": "En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-21T14:32+00:00"
+  },
+  {
+   "t": "Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/21/guerre-dans-l-espace-les-raisons-qui-ont-conduit-les-grandes-puissances-a-moderer-leurs-elans-belliqueux-semblent-de-plus-en-plus-ignorees_6824090_3232.html",
+   "s": "Le Monde · International",
+   "r": "sciences",
+   "d": "2026-12-21T14:30+00:00"
+  },
+  {
+   "t": "Six ans après la normalisation de leurs relations, Israël nomme son premier ambassadeur au Maroc",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261221-six-ans-apr%C3%A8s-la-normalisation-de-leurs-relations-isra%C3%ABl-nomme-son-premier-ambassadeur-au-maroc",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T14:27+00:00"
+  },
+  {
+   "t": "France : deux adolescents écroués pour un projet \"terroriste\" visant notamment le siège de LFI",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-deux-adolescents-%C3%A9crou%C3%A9s-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T14:02+00:00"
+  },
+  {
+   "t": "Israël nomme son premier ambassadeur au Maroc, après une mesure similaire de Rabat",
+   "u": "https://www.lemonde.fr/afrique/article/2026/12/21/israel-nomme-son-premier-ambassadeur-au-maroc-apres-une-mesure-similaire-de-rabat_6824086_3212.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T14:01+00:00"
+  },
+  {
+   "t": "Staline, modèle de vertu et de clairvoyance d’une série télévisée à succès en Russie",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/staline-modele-de-vertu-et-de-clairvoyance-d-une-serie-televisee-a-succes-en-russie_6824085_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T14:00+00:00"
+  },
+  {
+   "t": "Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin",
+   "u": "https://www.lemonde.fr/argent/article/2026/12/21/derriere-les-investissements-en-cryptomonnaies-de-jeunes-hommes-toujours-aussi-convaincus-par-la-performance-du-bitcoin_6824084_1657007.html",
+   "s": "Le Monde · Économie",
+   "r": "marches",
+   "d": "2026-12-21T14:00+00:00"
+  },
+  {
+   "t": "Macron arrivé dans un Liban sous tension pour fêter Noël avec les soldats français de la FINUL",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-macron-arriv%C3%A9-dans-un-liban-sous-tension-pour-f%C3%AAter-no%C3%ABl-avec-les-soldats-fran%C3%A7ais-de-la-finul",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T13:58+00:00"
+  },
+  {
+   "t": "Serbie: l'ancien Premier ministre et huit autres personnes arrêtés pour corruption",
+   "u": "https://www.rfi.fr/fr/europe/20261221-serbie-l-ancien-premier-ministre-et-huit-autres-personnes-arr%C3%AAt%C3%A9s-pour-corruptions",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-21T13:45+00:00"
+  },
+  {
+   "t": "Nigéria : deux femmes candidates à la présidentielle de janvier 2027",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-nig%C3%A9ria-deux-femmes-candidates-%C3%A0-la-pr%C3%A9sidentielle-de-janvier-2027",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T13:21+00:00"
+  },
+  {
+   "t": "Mathématiques: OpenAI dit avoir résolu un nouveau «problème du millénaire»",
+   "u": "https://www.rfi.fr/fr/science/20261221-math%C3%A9matiques-openai-dit-avoir-r%C3%A9solu-un-nouveau-probl%C3%A8me-du-mill%C3%A9naire",
+   "s": "RFI",
+   "r": "technologie",
+   "d": "2026-12-21T13:17+00:00"
+  },
+  {
+   "t": "Pologne : quatre hommes arrêtés pour des actes de sabotage présumés pour le compte de la Russie",
+   "u": "https://www.france24.com/fr/europe/20261221-pologne-quatre-hommes-arr%C3%AAt%C3%A9s-sabotages-pr%C3%A9sum%C3%A9s-compte-russie",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T12:52+00:00"
+  },
+  {
+   "t": "Israël nomme pour la première fois un ambassadeur au Maroc, après une mesure similaire de Rabat",
+   "u": "https://www.france24.com/fr/afrique/20261221-apr%C3%A8s-mesure-similaire-rabat-isra%C3%ABl-nomme-premi%C3%A8re-fois-ambassadeur-maroc",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T12:40+00:00"
+  },
+  {
+   "t": "Gabon : bras de fer entre les syndicats et le gouvernement autour du droit de grève",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-gabon-bras-de-fer-entre-les-syndicats-et-le-gouvernement-autour-du-droit-de-gr%C3%A8ve",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-21T12:01+00:00"
+  },
+  {
+   "t": "EN DIRECT | Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160047",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-21T12:00+00:00"
+  },
   {
    "t": "Assurance-vie : les produits structurés, une martingale coûteuse",
    "u": "https://www.lemonde.fr/argent/article/2026/12/21/assurance-vie-les-produits-structures-une-martingale-couteuse_6824076_1657007.html",
@@ -51,17 +464,17 @@
    "d": "2026-12-21T11:33+00:00"
   },
   {
-   "t": "Au Royaume-Uni, l’extrême droite s’ancre dans le paysage politique, malgré scandales et controverses",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/au-royaume-uni-l-extreme-droite-s-ancre-dans-le-paysage-politique-malgre-scandales-et-controverses_6824073_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T11:30+00:00"
-  },
-  {
    "t": "« La décision annoncée par Macron de développer le nouveau nucléaire s’est faite sans aucune concertation »",
    "u": "https://www.lemonde.fr/idees/article/2026/12/21/la-decision-annoncee-par-macron-de-developper-le-nouveau-nucleaire-s-est-faite-sans-aucune-concertation_6824074_3232.html",
    "s": "Le Monde · Planète",
    "r": "energie-climat",
+   "d": "2026-12-21T11:30+00:00"
+  },
+  {
+   "t": "Au Royaume-Uni, l’extrême droite s’ancre dans le paysage politique, malgré scandales et controverses",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/au-royaume-uni-l-extreme-droite-s-ancre-dans-le-paysage-politique-malgre-scandales-et-controverses_6824073_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
    "d": "2026-12-21T11:30+00:00"
   },
   {
@@ -102,7 +515,7 @@
   {
    "t": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
    "u": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Planète",
    "r": "energie-climat",
    "d": "2026-12-21T11:03+00:00"
   },
@@ -198,24 +611,17 @@
    "d": "2026-12-21T10:09+00:00"
   },
   {
-   "t": "Explosion au port de Beyrouth : l'ex-chef de l'armée et plusieurs hauts gradés arrêtés",
-   "u": "https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-21T10:04+00:00"
+   "t": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "entreprises",
+   "d": "2026-12-21T10:00+00:00"
   },
   {
    "t": "Israël : la fuite en avant de Benyamin Nétanyahou",
    "u": "https://www.lemonde.fr/idees/article/2026/12/21/israel-la-fuite-en-avant-de-benyamin-netanyahou_6824063_3232.html",
    "s": "Le Monde · International",
    "r": "geopolitique",
-   "d": "2026-12-21T10:00+00:00"
-  },
-  {
-   "t": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "entreprises",
    "d": "2026-12-21T10:00+00:00"
   },
   {
@@ -291,7 +697,7 @@
   {
    "t": "VIDEO Equateur : les images d’un cimetière détruit par les inondations",
    "u": "https://www.lemonde.fr/planete/video/2026/12/21/equateur-les-images-d-un-cimetiere-detruit-par-les-inondations_6824053_3244.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Planète",
    "r": "energie-climat",
    "d": "2026-12-21T08:22+00:00"
   },
@@ -326,7 +732,7 @@
   {
    "t": "En Equateur, 19 personnes sont mortes à San Vicente, victimes d’inondations liées au phénomène El Niño",
    "u": "https://www.lemonde.fr/planete/article/2026/12/21/en-equateur-19-personnes-sont-mortes-a-san-vicente-victimes-d-inondations-liees-au-phenomene-el-nino_6824046_3244.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Planète",
    "r": "energie-climat",
    "d": "2026-12-21T07:36+00:00"
   },
@@ -368,7 +774,7 @@
   {
    "t": "KNDS : la France et l’Allemagne visent une entrée en Bourse en 2027 au moment où la « bulle de la défense » se dégonfle",
    "u": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Économie",
    "r": "marches",
    "d": "2026-12-21T05:41+00:00"
   },
@@ -380,22 +786,8 @@
    "d": "2026-12-21T05:23+00:00"
   },
   {
-   "t": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T05:00+00:00"
-  },
-  {
    "t": "Le chèque est-il un moyen de paiement en voie de disparition ?",
    "u": "https://www.lemonde.fr/argent/article/2026/12/21/le-cheque-est-il-un-moyen-de-paiement-en-voie-de-disparition_6823984_1657007.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-21T05:00+00:00"
-  },
-  {
-   "t": "« La Poste constitue un lien social, parfois le dernier, pour des personnes isolées ou défavorisées »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/21/la-poste-constitue-un-lien-social-parfois-le-dernier-pour-des-personnes-isolees-ou-defavorisees_6823983_3232.html",
    "s": "Le Monde · Économie",
    "r": "macroeconomie",
    "d": "2026-12-21T05:00+00:00"
@@ -405,6 +797,13 @@
    "u": "https://www.lemonde.fr/economie/article/2026/12/21/dans-l-agroalimentaire-la-fusion-entre-agrial-et-terrena-donne-naissance-a-une-cooperative-agricole-geante-qui-bouscule-les-groupements-paysans_6823981_3234.html",
    "s": "Le Monde · Économie",
    "r": "entreprises",
+   "d": "2026-12-21T05:00+00:00"
+  },
+  {
+   "t": "« La Poste constitue un lien social, parfois le dernier, pour des personnes isolées ou défavorisées »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/21/la-poste-constitue-un-lien-social-parfois-le-dernier-pour-des-personnes-isolees-ou-defavorisees_6823983_3232.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
    "d": "2026-12-21T05:00+00:00"
   },
   {
@@ -422,6 +821,13 @@
    "d": "2026-12-21T05:00+00:00"
   },
   {
+   "t": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-21T05:00+00:00"
+  },
+  {
    "t": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
    "u": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
    "s": "Le Monde · International",
@@ -429,17 +835,17 @@
    "d": "2026-12-21T04:30+00:00"
   },
   {
-   "t": "« Trump, le début de la fin » (1/7) : Donald Trump, un Américain comme les autres",
-   "u": "https://www.lemonde.fr/podcasts/article/2026/12/21/trump-le-debut-de-la-fin-1-7-donald-trump-un-americain-comme-les-autres_6823911_5463015.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T04:00+00:00"
-  },
-  {
    "t": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
    "u": "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html",
    "s": "Le Monde · Économie",
    "r": "technologie",
+   "d": "2026-12-21T04:00+00:00"
+  },
+  {
+   "t": "« Trump, le début de la fin » (1/7) : Donald Trump, un Américain comme les autres",
+   "u": "https://www.lemonde.fr/podcasts/article/2026/12/21/trump-le-debut-de-la-fin-1-7-donald-trump-un-americain-comme-les-autres_6823911_5463015.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
    "d": "2026-12-21T04:00+00:00"
   },
   {
@@ -772,6 +1178,13 @@
    "d": "2026-12-20T12:37+00:00"
   },
   {
+   "t": "Ebola en RDC : aux côtés des soignants, le chef de l'OMS plaide pour la paix",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160046",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-20T12:00+00:00"
+  },
+  {
    "t": "Colère sociale en France : une mobilisation moins forte qu’attendu",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261220-col%C3%A8re-sociale-en-france-une-mobilisation-moins-forte-qu-attendu",
    "s": "France 24",
@@ -987,434 +1400,28 @@
    "s": "RFI",
    "r": "societe",
    "d": "2026-12-20T07:00+00:00"
-  },
-  {
-   "t": "Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
-   "u": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-20T06:49+00:00"
-  },
-  {
-   "t": "Australie: le ministère de l'Intérieur ciblé par une nouvelle cyberattaque dans le pays",
-   "u": "https://www.rfi.fr/fr/asie-pacifique/20261220-australie-le-minist%C3%A8re-de-l-int%C3%A9rieur-cibl%C3%A9-par-une-nouvelle-cyberattaque-dans-le-pays",
-   "s": "RFI",
-   "r": "technologie",
-   "d": "2026-12-20T06:44+00:00"
-  },
-  {
-   "t": "Explosion en Serbie: les renseignements américains pointent Moscou du doigt, selon le New York Times",
-   "u": "https://www.rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-20T06:08+00:00"
-  },
-  {
-   "t": "« Le Moyen-Orient a été en partie recomposé à partir d’enclaves assiégées »",
-   "u": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/20/le-moyen-orient-a-ete-en-partie-recompose-a-partir-d-enclaves-assiegees_6823715_6116995.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-20T06:00+00:00"
-  },
-  {
-   "t": "Israël: Jean-Noël Barrot en visite pour renouer des relations dégradées",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-20T05:30+00:00"
-  },
-  {
-   "t": "A Washington, les cheerleaders seniors de la NBA s’éclatent : « Ce qu’on veut, c’est mettre le feu à la salle »",
-   "u": "https://www.lemonde.fr/intimites/article/2026/12/20/a-washington-les-cheerleaders-seniors-de-la-nba-s-eclatent-ce-qu-on-veut-c-est-mettre-le-feu-a-la-salle_6823713_6190330.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-20T05:30+00:00"
-  },
-  {
-   "t": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "geopolitique",
-   "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "Chaînes télé pour chiens et chats, jeux sur tablette… Nos animaux peuvent-ils devenir accros aux écrans ?",
-   "u": "https://www.lemonde.fr/m-perso/article/2026/12/20/chaines-tele-pour-chiens-et-chats-jeux-sur-tablette-nos-animaux-peuvent-ils-devenir-accros-aux-ecrans_6823684_4497916.html",
-   "s": "Le Monde · Sciences",
-   "r": "sciences",
-   "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "Dans l’espace, l’accélération de la « guerre des étoiles » : « Tout le monde montre ses muscles »",
-   "u": "https://www.lemonde.fr/international/article/2026/12/20/dans-l-espace-l-acceleration-de-la-guerre-des-etoiles-tout-le-monde-montre-ses-muscles_6823687_3210.html",
-   "s": "Le Monde · International",
-   "r": "sciences",
-   "d": "2026-12-20T05:00+00:00"
-  },
-  {
-   "t": "Le Nigeria, deuxième pays aux conflits les plus meurtriers au monde, selon l'ONG Acled",
-   "u": "https://www.rfi.fr/fr/afrique/20261220-le-nigeria-deuxi%C3%A8me-pays-aux-conflits-les-plus-meurtriers-au-monde-selon-l-ong-acled",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-20T04:12+00:00"
-  },
-  {
-   "t": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
-   "u": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-20T01:46+00:00"
-  },
-  {
-   "t": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-20T00:03+00:00"
-  },
-  {
-   "t": "États-Unis: Caroline Wren, figure MAGA liée aux manifestations qui ont précédé l'attaque du Capitole, rejoint la Maison Blanche",
-   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-caroline-wren-figure-maga-li%C3%A9e-aux-manifestations-qui-ont-pr%C3%A9c%C3%A9d%C3%A9-l-attaque-du-capitole-rejoint-la-maison-blanche",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-20T00:00+00:00"
-  },
-  {
-   "t": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf",
-   "u": "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-19T22:26+00:00"
-  },
-  {
-   "t": "Haïti: des employés de Médecins sans frontières bloqués dans la commune de Carrefour, théâtre de violents affrontements",
-   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-ha%C3%AFti-des-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-bloqu%C3%A9s-dans-la-commune-de-carrefour-th%C3%A9%C3%A2tre-de-violents-affrontements",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-19T21:34+00:00"
-  },
-  {
-   "t": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
-   "u": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-19T21:19+00:00"
-  },
-  {
-   "t": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le gouvernement Eisenkot",
-   "u": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-19T20:05+00:00"
-  },
-  {
-   "t": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
-   "u": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
-   "s": "Le Monde · International",
-   "r": "entreprises",
-   "d": "2026-12-19T19:50+00:00"
-  },
-  {
-   "t": "Guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence ». Retrouvez les informations du 13 au 19 décembre.",
-   "u": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-19T18:48+00:00"
-  },
-  {
-   "t": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
-   "u": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-   "s": "Le Monde · Planète",
-   "r": "societe",
-   "d": "2026-12-19T17:07+00:00"
-  },
-  {
-   "t": "Addiction à l’alcool : « Les études menées chez les femmes sont traitées par les revues scientifiques comme des anomalies »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/19/addiction-a-l-alcool-les-etudes-menees-chez-les-femmes-sont-traitees-par-les-revues-scientifiques-comme-des-anomalies_6823437_3232.html",
-   "s": "Le Monde · Sciences",
-   "r": "sciences",
-   "d": "2026-12-19T17:00+00:00"
-  },
-  {
-   "t": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "marches",
-   "d": "2026-12-19T16:00+00:00"
-  },
-  {
-   "t": "D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre",
-   "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/19/d-ou-vient-l-uranium-dont-a-besoin-la-france-pour-faire-tourner-ses-reacteurs-nucleaires-les-graphiques-pour-comprendre_6823430_4355770.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-19T16:00+00:00"
-  },
-  {
-   "t": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
-   "u": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-19T15:10+00:00"
-  },
-  {
-   "t": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-19T14:00+00:00"
-  },
-  {
-   "t": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-19T13:00+00:00"
-  },
-  {
-   "t": "IA et mathématiques : « Un résultat n’existe vraiment que s’il est adopté par la communauté scientifique »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/19/ia-et-mathematiques-un-resultat-n-existe-vraiment-que-s-il-est-adopte-par-la-communaute-scientifique_6823422_3232.html",
-   "s": "Le Monde · Sciences",
-   "r": "technologie",
-   "d": "2026-12-19T13:00+00:00"
-  },
-  {
-   "t": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
-   "s": "Le Monde · Économie",
-   "r": "entreprises",
-   "d": "2026-12-19T12:39+00:00"
-  },
-  {
-   "t": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "entreprises",
-   "d": "2026-12-19T12:00+00:00"
-  },
-  {
-   "t": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-19T11:30+00:00"
-  },
-  {
-   "t": "Mobilisation du 19 décembre en France: une journée de manifestations moins suivie face à un important dispositif policier",
-   "u": "https://www.rfi.fr/fr/france/20261219-ri",
-   "s": "RFI",
-   "r": "societe",
-   "d": "2026-12-19T09:46+00:00"
-  },
-  {
-   "t": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-19T09:10+00:00"
-  },
-  {
-   "t": "Les dominombres, l’énigme maths du « Monde » nᵒ 124",
-   "u": "https://www.lemonde.fr/sciences/article/2026/12/19/les-dominombres-l-enigme-maths-du-monde-n-124_6823401_1650684.html",
-   "s": "Le Monde · Sciences",
-   "r": "sciences",
-   "d": "2026-12-19T09:00+00:00"
-  },
-  {
-   "t": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-19T08:54+00:00"
-  },
-  {
-   "t": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "entreprises",
-   "d": "2026-12-19T08:40+00:00"
-  },
-  {
-   "t": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "geopolitique",
-   "d": "2026-12-19T07:34+00:00"
-  },
-  {
-   "t": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
-   "s": "Le Monde · Économie",
-   "r": "geopolitique",
-   "d": "2026-12-19T05:30+00:00"
-  },
-  {
-   "t": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-19T05:30+00:00"
-  },
-  {
-   "t": "Le régime matrimonial est-il vraiment pour la vie ?",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html",
-   "s": "Le Monde · Argent",
-   "r": "marches",
-   "d": "2026-12-19T05:00+00:00"
-  },
-  {
-   "t": "Climat, biodiversité : six livres conseillés par les invités de « Chaleur humaine »",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/19/climat-biodiversite-six-livres-conseilles-par-les-invites-de-chaleur-humaine_6823350_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-19T05:00+00:00"
-  },
-  {
-   "t": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-19T05:00+00:00"
-  },
-  {
-   "t": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-19T05:00+00:00"
-  },
-  {
-   "t": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
-   "u": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
-   "s": "Le Monde · Pixels",
-   "r": "geopolitique",
-   "d": "2026-12-19T00:57+00:00"
-  },
-  {
-   "t": "Washington place sur liste noire Megaspeed Indonésie, au cœur du scandale Nvidia",
-   "u": "https://www.lemonde.fr/international/article/2026/12/18/washington-place-sur-liste-noire-megaspeed-indonesie-au-c-ur-du-scandale-nvidia_6822893_3210.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-18T20:46+00:00"
-  },
-  {
-   "t": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
-   "u": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
-   "s": "Le Monde · Planète",
-   "r": "geopolitique",
-   "d": "2026-12-18T19:25+00:00"
-  },
-  {
-   "t": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-18T18:52+00:00"
-  },
-  {
-   "t": "Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs nucléaires de nouvelle génération",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/18/vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-nucleaires-de-nouvelle-generation_6822878_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-18T18:26+00:00"
-  },
-  {
-   "t": "Airbags Takata : l’accord de médiation contesté",
-   "u": "https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html",
-   "s": "Le Monde · Argent",
-   "r": "marches",
-   "d": "2026-12-18T17:23+00:00"
-  },
-  {
-   "t": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
-   "u": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-18T16:11+00:00"
-  },
-  {
-   "t": "L’Etat assouplit encore un peu plus les règles de tirs sur les loups, accédant aux demandes des agriculteurs",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/18/l-etat-assouplit-encore-un-peu-plus-les-regles-de-tirs-sur-les-loups-accedant-aux-demandes-des-agriculteurs_6822855_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-18T16:03+00:00"
-  },
-  {
-   "t": "Sur Facebook et Instagram, les publicités pour des produits « bien-être » douteux symbole de la modération défaillante",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/18/sur-facebook-et-instagram-les-publicites-pour-des-produits-bien-etre-douteux-symbole-de-la-moderation-defaillante_6822850_4408996.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-18T15:44+00:00"
-  },
-  {
-   "t": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
-   "u": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-18T15:00+00:00"
-  },
-  {
-   "t": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "u": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-   "s": "BCE",
-   "r": "macroeconomie",
-   "d": "2026-12-18T14:00+00:00"
-  },
-  {
-   "t": "Après l’inauguration d’un tunnelier « Rachel » Carson par David Lisnard à Cannes, les héritiers et l’éditeur de la pionnière de l’écologie dénoncent une « usurpation »",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-18T13:40+00:00"
   }
  ],
  "fx": {
   "CHF": {
-   "v": 0.9293,
-   "d": "2026-12-18"
+   "v": 0.9277,
+   "d": "2026-12-21"
   },
   "CNY": {
-   "v": 7.1757,
-   "d": "2026-12-18"
+   "v": 7.1782,
+   "d": "2026-12-21"
   },
   "GBP": {
-   "v": 0.83648,
-   "d": "2026-12-18"
+   "v": 0.83743,
+   "d": "2026-12-21"
   },
   "JPY": {
-   "v": 172.87,
-   "d": "2026-12-18"
+   "v": 173.05,
+   "d": "2026-12-21"
   },
   "USD": {
-   "v": 1.0704,
-   "d": "2026-12-18"
+   "v": 1.0707,
+   "d": "2026-12-21"
   }
  }
 }
