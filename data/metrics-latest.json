@@ -1,13 +1,13 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T19:23+00:00",
- "generated_fr": "21 déc. 2026 · 20 h 23",
+ "generated": "2026-12-21T19:25+00:00",
+ "generated_fr": "21 déc. 2026 · 20 h 25",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 130
+   "n": 128
   },
   {
    "id": "macroeconomie",
@@ -17,7 +17,7 @@
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 5
+   "n": 3
   },
   {
    "id": "entreprises",
@@ -27,33 +27,33 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 12
+   "n": 11
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 15
+   "n": 18
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 11
+   "n": 12
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 8
+   "n": 9
   }
  ],
  "sources": {
   "Le Monde · Pixels": 6,
   "Le Monde · International": 46,
-  "RFI": 51,
+  "RFI": 49,
   "Le Monde · Économie": 20,
-  "France 24": 59,
-  "Le Monde · Planète": 9,
+  "France 24": 56,
+  "Le Monde · Planète": 13,
   "ONU Info": 2,
-  "Le Monde · Sciences": 4,
+  "Le Monde · Sciences": 5,
   "BCE": 3
  },
  "feeds": [

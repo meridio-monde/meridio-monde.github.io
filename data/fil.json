@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:23+00:00",
+ "updated": "2026-12-21T19:25+00:00",
  "items": [
   {
    "t": "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées",
@@ -245,13 +245,6 @@
    "s": "RFI",
    "r": "geopolitique",
    "d": "2026-12-21T15:19+00:00"
-  },
-  {
-   "t": "Euro de hand : la réaction de Sarah Bouktit après la victoire de l'équipe de France féminine",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-euro-de-hand-la-r%C3%A9action-de-sarah-bouktit-apr%C3%A8s-la-victoire-de-l-%C3%A9quipe-de-france-f%C3%A9minine",
-   "s": "France 24",
-   "r": "marches",
-   "d": "2026-12-21T15:18+00:00"
   },
   {
    "t": "Explosion au port de Beyrouth : de hauts gradés de l'armée et des services de sécurité arrêtés",
@@ -583,13 +576,6 @@
    "d": "2026-12-21T10:28+00:00"
   },
   {
-   "t": "Handball : L'équipe de France féminine sacrée championne d'Europe",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-sacr%C3%A9e-championne-d-europe",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-21T10:23+00:00"
-  },
-  {
    "t": "Au Liban, un partisan du Hezbollah tué après une manifestation à Beyrouth",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261221-au-liban-un-partisan-du-hezbollah-tu%C3%A9-apr%C3%A8s-une-manifestation-%C3%A0-beyrouth",
    "s": "France 24",
@@ -737,25 +723,11 @@
    "d": "2026-12-21T07:36+00:00"
   },
   {
-   "t": "Netflix, Amazon, Apple: les plateformes de streaming à la conquête du sport",
-   "u": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261221-netflix-amazon-apple-plateformes-streaming-conqu%C3%AAte-sport-foot",
-   "s": "RFI",
-   "r": "technologie",
-   "d": "2026-12-21T07:25+00:00"
-  },
-  {
    "t": "ONU: «Les États-Unis et surtout la Russie bloquent le processus» de succession du secrétaire général",
    "u": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261221-onu-les-%C3%A9tats-unis-et-surtout-la-russie-bloquent-le-processus-de-succession-du-secr%C3%A9taire-g%C3%A9n%C3%A9ral",
    "s": "RFI",
    "r": "geopolitique",
    "d": "2026-12-21T07:22+00:00"
-  },
-  {
-   "t": "Handball : les Bleues sacrées championnes d'Europe pour la deuxième fois",
-   "u": "https://www.france24.com/fr/%C3%A9missions/sports/20261221-handball-bleues-sacr%C3%A9es-championnes-europe-pour-2e-fois",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-21T06:19+00:00"
   },
   {
    "t": "\"Ici, tu vis l'instant présent\" : Oleh, officier blessé au combat, raconte ses raves à Kiev",
@@ -896,13 +868,6 @@
    "s": "RFI",
    "r": "geopolitique",
    "d": "2026-12-20T21:23+00:00"
-  },
-  {
-   "t": "Handball: les Bleues écrasent l'Allemagne et remportent leur 2e Euro",
-   "u": "https://www.rfi.fr/fr/sports/20261220-handball-les-bleues-%C3%A9crasent-l-allemagne-et-remportent-leur-2e-euro",
-   "s": "RFI",
-   "r": "marches",
-   "d": "2026-12-20T18:40+00:00"
   },
   {
    "t": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
@@ -1400,6 +1365,41 @@
    "s": "RFI",
    "r": "societe",
    "d": "2026-12-20T07:00+00:00"
+  },
+  {
+   "t": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-20T05:00+00:00"
+  },
+  {
+   "t": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-20T05:00+00:00"
+  },
+  {
+   "t": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-20T05:00+00:00"
+  },
+  {
+   "t": "Chaînes télé pour chiens et chats, jeux sur tablette… Nos animaux peuvent-ils devenir accros aux écrans ?",
+   "u": "https://www.lemonde.fr/m-perso/article/2026/12/20/chaines-tele-pour-chiens-et-chats-jeux-sur-tablette-nos-animaux-peuvent-ils-devenir-accros-aux-ecrans_6823684_4497916.html",
+   "s": "Le Monde · Sciences",
+   "r": "sciences",
+   "d": "2026-12-20T05:00+00:00"
+  },
+  {
+   "t": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
+   "u": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
+   "s": "Le Monde · Planète",
+   "r": "societe",
+   "d": "2026-12-19T17:07+00:00"
   }
  ],
  "fx": {
