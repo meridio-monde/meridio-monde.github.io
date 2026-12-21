@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T19:48+00:00",
- "generated_fr": "21 déc. 2026 · 20 h 48",
+ "generated": "2026-12-21T19:50+00:00",
+ "generated_fr": "21 déc. 2026 · 20 h 50",
  "items": 200,
  "rubrics": [
   {
@@ -262,7 +262,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-21T19:48+00:00",
+   "at": "2026-12-21T19:50+00:00",
    "followers": 0
   },
   "profil": {
