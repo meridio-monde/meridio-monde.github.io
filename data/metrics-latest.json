@@ -1,8 +1,8 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T12:02+00:00",
- "generated_fr": "21 déc. 2026 · 13 h 02",
- "items": 198,
+ "generated": "2026-12-21T12:23+00:00",
+ "generated_fr": "21 déc. 2026 · 13 h 23",
+ "items": 199,
  "rubrics": [
   {
    "id": "geopolitique",
@@ -17,7 +17,7 @@
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 5
+   "n": 6
   },
   {
    "id": "entreprises",
@@ -46,13 +46,13 @@
   }
  ],
  "sources": {
+  "Le Monde · Économie": 30,
   "France 24": 42,
   "RFI": 47,
   "Le Monde · International": 43,
   "Le Monde · Planète": 16,
   "Le Monde · Sciences": 8,
   "BCE": 4,
-  "Le Monde · Économie": 29,
   "Le Monde · Pixels": 7,
   "Le Monde · Argent": 2
  },
@@ -217,17 +217,12 @@
   "Lecture du trafic par le tableau de bord (GOATCOUNTER_TOKEN)": true,
   "Google Search Console": true,
   "Bing Webmaster Tools": false,
-  "Dons Ko-fi": false,
+  "Dons Ko-fi": true,
   "Dons Liberapay": false,
   "Paiement Stripe / Meridio+": false,
   "Identité de l'éditeur (obligatoire dès les premiers revenus)": false
  },
  "advice": [
-  {
-   "p": 1,
-   "k": "revenus",
-   "t": "Créer une page Ko-fi ou Liberapay : les boutons « Soutenir » restent cachés tant qu'aucun lien n'est renseigné."
-  },
   {
    "p": 2,
    "k": "audience",
