@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T19:45+00:00",
- "generated_fr": "21 déc. 2026 · 20 h 45",
+ "generated": "2026-12-21T19:48+00:00",
+ "generated_fr": "21 déc. 2026 · 20 h 48",
  "items": 200,
  "rubrics": [
   {
@@ -226,7 +226,7 @@
   "bluesky_30d": 0,
   "bluesky_by_day": {}
  },
- "bluesky_handle": "meridio-word.bsky.social",
+ "bluesky_handle": "did:plc:wneprvamu5wq5uez2b4zv2ov",
  "bluesky": {
   "posts": [
    {
@@ -239,20 +239,36 @@
     "page": "fil.html",
     "image": false,
     "text": "🌍 L'essentiel du monde ce matin, 21 déc.",
-    "likes": 0,
+    "likes": 1,
     "reposts": 0,
     "replies": 0,
     "quotes": 0,
     "visits": null
    }
   ],
-  "followers": {}
+  "followers": {
+   "2026-12-21": 0
+  },
+  "profile": {
+   "handle": "meridio-world.bsky.social",
+   "followers": 0,
+   "posts": 1,
+   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreiegs7lrj4jefe43j7z3i5hmcldvrhcq6rjdu6syfziza4c4himfqu",
+   "displayName": "",
+   "pinned": false,
+   "bot_label": false
+  }
  },
  "bluesky_status": {
   "stats": {
+   "ok": true,
+   "at": "2026-12-21T19:48+00:00",
+   "followers": 0
+  },
+  "profil": {
    "ok": false,
-   "at": "2026-12-21T19:45+00:00",
-   "error": "HTTP 400 sur app.bsky.actor.getProfile : {\"error\":\"InvalidRequest\",\"message\":\"Profile not found\"}"
+   "at": "2026-12-21T19:46+00:00",
+   "error": "HTTP 401 sur com.atproto.server.createSession : {\"error\":\"AuthenticationRequired\",\"message\":\"Invalid identifier or password\"}"
   }
  },
  "journal": [
@@ -287,7 +303,7 @@
   {
    "p": 2,
    "k": "bluesky",
-   "t": "La lecture des statistiques Bluesky a échoué : HTTP 400 sur app.bsky.actor.getProfile : {\"error\":\"InvalidRequest\",\"message\":\"Profile not found\"}"
+   "t": "La mise à jour du profil Bluesky a échoué : HTTP 401 sur com.atproto.server.createSession : {\"error\":\"AuthenticationRequired\",\"message\":\"Invalid identifier or password\"}"
   },
   {
    "p": 2,

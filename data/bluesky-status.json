@@ -1,8 +1,8 @@
 {
  "stats": {
-  "ok": false,
-  "at": "2026-12-21T19:45+00:00",
-  "error": "HTTP 400 sur app.bsky.actor.getProfile : {\"error\":\"InvalidRequest\",\"message\":\"Profile not found\"}"
+  "ok": true,
+  "at": "2026-12-21T19:48+00:00",
+  "followers": 0
  },
  "profil": {
   "ok": false,

@@ -10,12 +10,23 @@
    "page": "fil.html",
    "image": false,
    "text": "🌍 L'essentiel du monde ce matin, 21 déc.",
-   "likes": 0,
+   "likes": 1,
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
    "visits": null
   }
  ],
- "followers": {}
+ "followers": {
+  "2026-12-21": 0
+ },
+ "profile": {
+  "handle": "meridio-world.bsky.social",
+  "followers": 0,
+  "posts": 1,
+  "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreiegs7lrj4jefe43j7z3i5hmcldvrhcq6rjdu6syfziza4c4himfqu",
+  "displayName": "",
+  "pinned": false,
+  "bot_label": false
+ }
 }
