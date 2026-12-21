@@ -1,13 +1,13 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T19:52+00:00",
- "generated_fr": "21 déc. 2026 · 20 h 52",
+ "generated": "2026-12-21T20:06+00:00",
+ "generated_fr": "21 déc. 2026 · 21 h 06",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 131
+   "n": 133
   },
   {
    "id": "macroeconomie",
@@ -32,7 +32,7 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 17
+   "n": 15
   },
   {
    "id": "societe",
@@ -46,12 +46,12 @@
   }
  ],
  "sources": {
+  "France 24": 59,
   "Le Monde · International": 48,
-  "France 24": 57,
   "Le Monde · Pixels": 6,
   "Le Monde · Économie": 20,
   "RFI": 48,
-  "Le Monde · Planète": 11,
+  "Le Monde · Planète": 9,
   "Le Monde · Sciences": 5,
   "ONU Info": 2,
   "BCE": 3
@@ -145,10 +145,16 @@
    "2026-12-18": 0,
    "2026-12-19": 0,
    "2026-12-20": 17,
-   "2026-12-21": 25,
+   "2026-12-21": 26,
    "2026-12-22": 0
   },
   "pages": [
+   {
+    "path": "/",
+    "title": "Meridio · Le monde, en clair",
+    "count": 5,
+    "event": false
+   },
    {
     "path": "/#geopolitique",
     "title": "Géopolitique · Meridio",
@@ -176,12 +182,6 @@
    {
     "path": "/#macroeconomie",
     "title": "Macroéconomie · Meridio",
-    "count": 4,
-    "event": false
-   },
-   {
-    "path": "/",
-    "title": "Meridio · Le monde, en clair",
     "count": 4,
     "event": false
    },
@@ -218,12 +218,16 @@
    {
     "name": "github.com",
     "count": 11
+   },
+   {
+    "name": "go.bsky.app",
+    "count": 1
    }
   ],
-  "total_30d": 42,
+  "total_30d": 43,
   "soutenir_views": 1,
   "kofi_clicks": 0,
-  "bluesky_30d": 0,
+  "bluesky_30d": 1,
   "bluesky_by_day": {}
  },
  "bluesky_handle": "did:plc:wneprvamu5wq5uez2b4zv2ov",
@@ -262,7 +266,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-21T19:53+00:00",
+   "at": "2026-12-21T20:06+00:00",
    "followers": 0
   },
   "profil": {
