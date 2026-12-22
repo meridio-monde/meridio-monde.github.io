@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T06:41+00:00",
- "generated_fr": "22 déc. 2026 · 7 h 41",
+ "generated": "2026-12-22T06:43+00:00",
+ "generated_fr": "22 déc. 2026 · 7 h 43",
  "items": 200,
  "rubrics": [
   {
@@ -249,6 +249,24 @@
     "replies": 0,
     "quotes": 0,
     "visits": null
+   },
+   {
+    "date": "2026-12-22",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5ah5obhbd2s",
+    "cid": "bafyreiav6akhi2nsxg5jytogo6tbdpyh3hf5pcww6wc4wky567juhh5mri",
+    "format": "presentation",
+    "rubric": "meridio",
+    "link": "https://meridio-monde.github.io/?utm_source=bluesky&utm_campaign=2026-12-22",
+    "page": "",
+    "image": true,
+    "text": "Bienvenue sur Meridio.\n\nChaque matin, l'essentiel de l'actualité mondiale en français : géopolitique, économie, marchés, climat, tech. Titres de sources reconnues (RFI, France 24, Le Monde, ONU Info…), classés par rubrique. Compte automatisé.\n\n→ meridio-monde.github.io",
+    "sources": [],
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": 0,
+    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreib3ddqcxewi2fvpppk3qjmryaqlv6sumahpbn7jorw6lzzv3gyfte"
    }
   ],
   "followers": {
@@ -258,28 +276,32 @@
   "profile": {
    "handle": "meridio-world.bsky.social",
    "followers": 0,
-   "posts": 1,
+   "posts": 2,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
-   "pinned": false,
+   "pinned": true,
    "bot_label": true
   }
  },
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-22T06:41+00:00",
+   "at": "2026-12-22T06:44+00:00",
    "followers": 0
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-21T19:51+00:00",
+   "at": "2026-12-22T06:42+00:00",
    "changes": [
-    "texte",
-    "avatar",
-    "bannière",
-    "label bot"
+    "post épinglé"
    ]
+  },
+  "post": {
+   "ok": true,
+   "at": "2026-12-22T06:42+00:00",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5ah5obhbd2s",
+   "format": "presentation",
+   "image": true
   }
  },
  "journal": [
@@ -291,6 +313,15 @@
    "indicateur": "visites venues de Bluesky et abonnés",
    "resultat": null,
    "commit": "mise en service"
+  },
+  {
+   "date": "2026-12-22",
+   "constat": "Le run planifié de 5 h 23 n'était pas parti à 7 h 40 ; celui de la veille avait plus de 7 h de retard (minuteur de GitHub).",
+   "changement": "Publication relancée par l'agent et second horaire de secours à 6 h 08.",
+   "hypothese": "Deux horaires réduisent le risque d'une matinée sans publication ; l'agent relance sinon à 7 h 40.",
+   "indicateur": "heure réelle de publication chaque matin",
+   "resultat": null,
+   "commit": "horaire de secours"
   }
  ],
  "agent_actif": true,
