@@ -1,18 +1,18 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T06:43+00:00",
- "generated_fr": "22 déc. 2026 · 7 h 43",
+ "generated": "2026-12-22T11:50+00:00",
+ "generated_fr": "22 déc. 2026 · 12 h 50",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 133
+   "n": 125
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 16
+   "n": 17
   },
   {
    "id": "marches",
@@ -27,12 +27,12 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 12
+   "n": 15
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 14
+   "n": 15
   },
   {
    "id": "societe",
@@ -42,17 +42,17 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 9
+   "n": 12
   }
  ],
  "sources": {
-  "RFI": 49,
-  "France 24": 54,
-  "Le Monde · Sciences": 5,
   "Le Monde · International": 47,
-  "Le Monde · Économie": 21,
-  "Le Monde · Planète": 12,
-  "Le Monde · Pixels": 4,
+  "Le Monde · Planète": 14,
+  "France 24": 55,
+  "RFI": 46,
+  "Le Monde · Sciences": 7,
+  "Le Monde · Économie": 18,
+  "Le Monde · Pixels": 5,
   "Réserve fédérale": 1,
   "ONU Info": 4,
   "BCE": 3
@@ -146,14 +146,14 @@
    "2026-12-19": 0,
    "2026-12-20": 17,
    "2026-12-21": 26,
-   "2026-12-22": 2,
+   "2026-12-22": 3,
    "2026-12-23": 0
   },
   "pages": [
    {
     "path": "/",
     "title": "Meridio · Le monde, en clair",
-    "count": 6,
+    "count": 7,
     "event": false
    },
    {
@@ -214,7 +214,7 @@
   "refs": [
    {
     "name": "(direct)",
-    "count": 33
+    "count": 34
    },
    {
     "name": "github.com",
@@ -225,7 +225,7 @@
     "count": 1
    }
   ],
-  "total_30d": 45,
+  "total_30d": 46,
   "soutenir_views": 1,
   "kofi_clicks": 0,
   "bluesky_30d": 1,
@@ -244,7 +244,7 @@
     "page": "fil.html",
     "image": false,
     "text": "🌍 L'essentiel du monde ce matin, 21 déc.",
-    "likes": 1,
+    "likes": 2,
     "reposts": 0,
     "replies": 0,
     "quotes": 0,
@@ -261,7 +261,7 @@
     "image": true,
     "text": "Bienvenue sur Meridio.\n\nChaque matin, l'essentiel de l'actualité mondiale en français : géopolitique, économie, marchés, climat, tech. Titres de sources reconnues (RFI, France 24, Le Monde, ONU Info…), classés par rubrique. Compte automatisé.\n\n→ meridio-monde.github.io",
     "sources": [],
-    "likes": 0,
+    "likes": 1,
     "reposts": 0,
     "replies": 0,
     "quotes": 0,
@@ -271,11 +271,11 @@
   ],
   "followers": {
    "2026-12-21": 0,
-   "2026-12-22": 0
+   "2026-12-22": 2
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
-   "followers": 0,
+   "followers": 2,
    "posts": 2,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
@@ -286,8 +286,8 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-22T06:44+00:00",
-   "followers": 0
+   "at": "2026-12-22T11:50+00:00",
+   "followers": 2
   },
   "profil": {
    "ok": true,
