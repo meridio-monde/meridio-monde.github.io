@@ -34,5 +34,14 @@
   "indicateur": "visites venues de Google et vues des articles",
   "resultat": null,
   "commit": "article du lundi"
+ },
+ {
+  "date": "2026-12-22",
+  "constat": "Les articles du 15 décembre portaient la mention « Rédaction » (écrit par une personne) alors qu'ils ont été rédigés par une IA.",
+  "changement": "Mention « Synthèse automatique » sur ces articles, pied de page, méthode et charte corrigés, avec une correction datée.",
+  "hypothese": "Transparence envers les lecteurs.",
+  "indicateur": "aucun",
+  "resultat": "corrigé",
+  "commit": "origine des articles"
  }
 ]

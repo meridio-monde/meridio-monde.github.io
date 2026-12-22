@@ -295,7 +295,7 @@ def page_soutenir() -> str:
             f'<div><h3>Soutien mensuel</h3><p>Un petit montant chaque mois, résiliable à tout moment.</p>{btn(s.get("liberapay") or s.get("stripe_payment_link"), "Soutenir chaque mois")}</div>'
             f'<div><h3>Meridio+</h3><p>La lettre approfondie : un dossier par semaine, les chiffres commentés, les questions des lecteurs.</p>{btn(s.get("premium_newsletter"), "S\'abonner")}</div>'
             '</div><section><h2>Ce qui reste gratuit</h2><p>La une, les articles, le fil du jour, les indicateurs, le dictionnaire et les fiches « Comprendre » restent '
-            'en accès libre. Les contributions financent le temps de vérification et les dossiers approfondis.</p></section>'
+            'en accès libre. Les contributions financent le développement du site et de nouveaux dossiers.</p></section>'
             '<section><h2>Paiements</h2><p>Les paiements sont traités directement par la plateforme choisie ; Meridio ne voit jamais vos données bancaires. '
             'Voir la page <a href="#confidentialite">Confidentialité</a>.</p></section></div></div>')
 
@@ -391,7 +391,7 @@ def page_cgu() -> str:
             '<section><h2>Nature des contenus</h2><p>Les contenus sont fournis à titre informatif et pédagogique. Ils ne constituent ni un conseil financier, '
             'ni un conseil juridique, ni une recommandation d\'investissement. Le fil du jour reprend des titres publiés par des tiers, sans vérification '
             'individuelle par Meridio : seule la source d\'origine fait foi.</p></section>'
-            '<section><h2>Propriété intellectuelle</h2><p>Les textes rédigés par Meridio peuvent être cités brièvement avec mention de la source et un lien vers '
+            '<section><h2>Propriété intellectuelle</h2><p>Les textes publiés par Meridio peuvent être cités brièvement avec mention de la source et un lien vers '
             'l\'article. Toute reproduction intégrale nécessite une autorisation. Les photos restent soumises à leur licence d\'origine, et les contenus des '
             'sources citées appartiennent à leurs éditeurs.</p></section>'
             '<section><h2>Responsabilité</h2><p>Meridio s\'efforce de publier des informations exactes et datées, et corrige les erreurs signalées. Il ne peut être '
@@ -416,7 +416,7 @@ def patch_existing(P: dict, items: list, updated: str):
     if "indicateurs" in P:
         P["indicateurs"]["h"] = re.sub(r'<p class="notice">.*?</p>',
             '<p class="notice">Taux de change, taux directeurs, Brent et taux américain à 10 ans : relevés automatiquement chaque jour auprès de sources publiques. '
-            'Les autres chiffres proviennent de l\'édition vérifiée du 15 déc. 2026, avec leur date d\'origine : '
+            'Les autres chiffres proviennent de l\'édition du 15 déc. 2026, avec leur date d\'origine : '
             'une valeur datée n\'est jamais présentée comme une donnée du jour.</p>', P["indicateurs"]["h"], count=1, flags=re.S)
     for k in ("methode", "charte"):
         if k in P:

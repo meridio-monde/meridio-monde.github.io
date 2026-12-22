@@ -286,7 +286,7 @@ def apply(P: dict, items: list, rubrics: dict, fr_date, updated: str, now: dt.da
     for a, b in (('<a class="cue" href="#grand-sujet">Le grand sujet</a>', '<a class="cue" href="#a-la-une">À la une</a>'),
                  ('>Le grand sujet</p>', '>Dossier</p>'),
                  ('<h2 id="ess">L\'essentiel</h2>', '<h2 id="ess">Nos dossiers</h2>'),
-                 ("Faits arrêtés le 15 décembre 2026 à 10 h 30, cours de clôture du 14 décembre.", "Articles de fond rédigés par Meridio, à lire à leur date : faits arrêtés le 15 décembre 2026."),
+                 ("Faits arrêtés le 15 décembre 2026 à 10 h 30, cours de clôture du 14 décembre.", "Articles de fond rédigés par une IA à partir des sources citées, à lire à leur date : faits arrêtés le 15 décembre 2026."),
                  ('<p class="lab" style="margin-top:22px">Les plus récents</p>', '<p class="lab" style="margin-top:22px">À lire aussi</p>'),
                  ("</b>sujets sur le globe", "</b>dossiers sur le globe"),
                  ("<h2>En bref</h2>", "<h2>En bref, mi-décembre</h2>")):
