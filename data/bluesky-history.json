@@ -15,6 +15,23 @@
    "replies": 0,
    "quotes": 0,
    "visits": null
+  },
+  {
+   "date": "2026-12-22",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5ah5obhbd2s",
+   "cid": "bafyreiav6akhi2nsxg5jytogo6tbdpyh3hf5pcww6wc4wky567juhh5mri",
+   "format": "presentation",
+   "rubric": "meridio",
+   "link": "https://meridio-monde.github.io/?utm_source=bluesky&utm_campaign=2026-12-22",
+   "page": "",
+   "image": true,
+   "text": "Bienvenue sur Meridio.\n\nChaque matin, l'essentiel de l'actualité mondiale en français : géopolitique, économie, marchés, climat, tech. Titres de sources reconnues (RFI, France 24, Le Monde, ONU Info…), classés par rubrique. Compte automatisé.\n\n→ meridio-monde.github.io",
+   "sources": [],
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "visits": null
   }
  ],
  "followers": {
