@@ -16,5 +16,14 @@
   "indicateur": "heure réelle de publication chaque matin",
   "resultat": null,
   "commit": "horaire de secours"
+ },
+ {
+  "date": "2026-12-22",
+  "constat": "Signalé par le propriétaire : « À la une » restait figée au 15 décembre, seuls un bandeau de titres et l'euro/dollar changeaient.",
+  "changement": "« À la une aujourd'hui » refaite à chaque publication (sujet principal + un titre par rubrique), derniers titres sur chaque page de rubrique, repères chiffrés relevés automatiquement, agenda sans dates passées. Les articles du 15 décembre deviennent des dossiers datés.",
+  "hypothese": "Une page d'accueil du jour donne une raison de revenir et aide l'indexation.",
+  "indicateur": "visites directes et pages vues par visite",
+  "resultat": null,
+  "commit": "À la une du jour"
  }
 ]

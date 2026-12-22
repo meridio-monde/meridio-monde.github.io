@@ -31,6 +31,8 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import fraicheur
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 DIST = ROOT / "dist"
@@ -281,15 +283,6 @@ def page_fil(items: list, fx: dict, updated: str) -> str:
                if CFG.get("support", {}).get("kofi") else "") + '</div></div>')
 
 
-def une_strip(items: list, updated: str) -> str:
-    top = items[:6]
-    if not top:
-        return ""
-    return (f'<section class="wrap" aria-label="Le fil du jour" style="padding-top:26px;padding-bottom:8px"><p class="eyebrow">Le fil · {esc(updated)}</p>'
-            f'<div class="brv fil-g" style="padding-bottom:6px">{"".join(item_html(i, True) for i in top)}</div>'
-            '<p><a class="btn" href="#fil">Tout le fil du jour →</a></p></section>')
-
-
 def page_soutenir() -> str:
     s = CFG.get("support", {})
     def btn(url, label):
@@ -418,15 +411,11 @@ def patch_existing(P: dict, items: list, updated: str):
     une = P["une"]["h"]
     une = re.sub(r'(<section aria-label="Meridio" class="intro"><div class="copy"><p class="eyebrow">).*?(</p>)',
                  lambda m: m.group(1) + esc(fr_date(NOW, long=True)) + " · le monde, expliqué" + m.group(2), une, count=1)
-    i = une.find('<section aria-label="Meridio" class="intro">')
-    j = une.find("</section>", i)
-    if i >= 0 and j > 0:
-        une = une[: j + 10] + une_strip(items, updated) + une[j + 10:]
     P["une"]["h"] = une
     if "indicateurs" in P:
         P["indicateurs"]["h"] = re.sub(r'<p class="notice">.*?</p>',
-            '<p class="notice">Les taux de change de référence de la BCE sont actualisés chaque jour dans <a href="#fil">le fil</a>. '
-            'Les autres chiffres ci-dessous proviennent de l\'édition vérifiée du 15 déc. 2026, avec leur date d\'origine : '
+            '<p class="notice">Taux de change, taux directeurs, Brent et taux américain à 10 ans : relevés automatiquement chaque jour auprès de sources publiques. '
+            'Les autres chiffres proviennent de l\'édition vérifiée du 15 déc. 2026, avec leur date d\'origine : '
             'une valeur datée n\'est jamais présentée comme une donnée du jour.</p>', P["indicateurs"]["h"], count=1, flags=re.S)
     for k in ("methode", "charte"):
         if k in P:
@@ -521,17 +510,6 @@ def render(shell: str, pid: str, page: dict, edition: str, base: str) -> str:
     return out
 
 
-def patch_ticker(shell: str, fx: dict) -> str:
-    usd = fx.get("USD")
-    if not usd:
-        return shell
-    d = dt.date.fromisoformat(usd["d"])
-    when = f"{d.day} {MONTHS[d.month - 1]}"
-    new = (f'<a href="#fil" title="Euro / dollar : {num(usd["v"])} $ pour 1 €, taux de référence BCE du {when} {d.year}. Source : BCE">'
-           f'<span>Euro / dollar</span><b>{num(usd["v"])}</b><span class="when">BCE, {when}</span></a>')
-    return re.sub(r'<a href="#indicateurs" title="Euro / dollar.*?</a>', lambda m: new, shell, count=1, flags=re.S)
-
-
 def rss(P: dict, items: list, base: str, updated_dt: dt.datetime) -> str:
     link = base or "./"
     entries = []
@@ -557,19 +535,21 @@ def main():
     store_p = DATA / "fil.json"
     old = json.loads(store_p.read_text(encoding="utf-8")) if store_p.exists() else {}
     if OFFLINE:
-        items, fresh, fx = old.get("items", []), False, old.get("fx", {})
+        items, fresh, fx, rates = old.get("items", []), False, old.get("fx", {}), old.get("rates", {})
     else:
         print("Collecte des flux…")
         items, fresh = collect(old)
         fx = ecb_rates(old)
+        rates = fraicheur.fetch_rates(get, old.get("rates", {}))
     updated_iso = NOW.isoformat(timespec="minutes") if fresh else old.get("updated")
-    store_p.write_text(json.dumps({"updated": updated_iso, "items": items, "fx": fx}, ensure_ascii=False, indent=1), encoding="utf-8")
+    store_p.write_text(json.dumps({"updated": updated_iso, "items": items, "fx": fx, "rates": rates}, ensure_ascii=False, indent=1), encoding="utf-8")
     updated_dt = dt.datetime.fromisoformat(updated_iso) if updated_iso else NOW
     updated = fr_date(updated_dt, hour=True) if updated_iso else "en attente de la première collecte"
     edition = f"Fil actualisé le {updated} (Paris)" if updated_iso else "Fil : première collecte demain matin"
 
     P = json.loads((SITE / "pages.json").read_text(encoding="utf-8"))
     patch_existing(P, items, updated)
+    fraicheur.apply(P, items, RUBRICS, fr_date, updated, NOW, rates, fx, NOW.astimezone(PARIS).date())
     P["fil"] = {"t": "Le fil du jour · Meridio", "h": page_fil(items, fx, updated)}
     P["soutenir"] = {"t": "Soutenir Meridio · Meridio", "h": page_soutenir()}
     P["audience"] = {"t": "Audience du site · Meridio", "h": page_audience()}
@@ -582,7 +562,7 @@ def main():
         shutil.rmtree(DIST)
     shutil.copytree(SITE, DIST, ignore=shutil.ignore_patterns("shell.html", "pages.json"))
     base = base_url()
-    shell = patch_ticker((SITE / "shell.html").read_text(encoding="utf-8"), fx)
+    shell = fraicheur.patch_ticker((SITE / "shell.html").read_text(encoding="utf-8"), fraicheur.indicators(rates, fx))
     (DIST / "pages.json").write_text(json.dumps(P, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for pid, page in P.items():
         name = "404.html" if pid == "introuvable" else file_of(pid)
@@ -602,9 +582,10 @@ def main():
         "}, true);\n", encoding="utf-8")
     today = NOW.date().isoformat()
     urls = [pid for pid in P if pid != "introuvable"]
+    daily = {"une", "fil", "indicateurs", *RUBRICS}
     if base:
-        sm = "".join(f"<url><loc>{esc(base + ('' if p == 'une' else file_of(p)))}</loc><lastmod>{today if p in ('une', 'fil') else '2026-12-15'}</lastmod>"
-                     f"<changefreq>{'daily' if p in ('une', 'fil') else 'monthly'}</changefreq></url>" for p in urls)
+        sm = "".join(f"<url><loc>{esc(base + ('' if p == 'une' else file_of(p)))}</loc><lastmod>{today if p in daily else '2026-12-15'}</lastmod>"
+                     f"<changefreq>{'daily' if p in daily else 'monthly'}</changefreq></url>" for p in urls)
         (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + sm + "</urlset>\n", encoding="utf-8")
         (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n", encoding="utf-8")
     else:

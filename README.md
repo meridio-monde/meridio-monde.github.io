@@ -60,6 +60,8 @@ python3 -m http.server -d dist 8000
 
 ## Agent autonome (site + Bluesky)
 
+« À la une aujourd'hui », les derniers titres par rubrique, les repères chiffrés et l'agenda sont refaits à chaque publication par `scripts/fraicheur.py`. Les articles de fond gardent leur date.
+
 - **Chaque matin** (`publier.yml`, planifié) : collecte, site, déploiement, puis un seul post Bluesky avec image (`scripts/bluesky.py`, `scripts/visuel.py`). Aucun post lors d'un simple push.
 - **Vers 7 h 40**, l'agent contrôle chaque jour le site, les flux et le post, et répare si besoin. **Le lundi seulement**, il lit les statistiques et le journal, puis fait 1 à 3 améliorations, inscrites dans `data/journal-agent.json`.
 - **Réglages des posts** : `data/strategie.json` (écrit par l'agent ; toute valeur absente ou invalide retombe sur la valeur par défaut).
