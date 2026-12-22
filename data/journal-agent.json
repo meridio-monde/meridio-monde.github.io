@@ -43,5 +43,14 @@
   "indicateur": "aucun",
   "resultat": "corrigé",
   "commit": "origine des articles"
+ },
+ {
+  "date": "2026-12-22",
+  "constat": "Le propriétaire trouve les textes du site lourds.",
+  "changement": "Accueil, fiches « Comprendre », dictionnaire, méthode, charte et phrases denses des articles réécrits plus simplement, sans changer les faits. Règles de style ajoutées pour les prochains articles. Article sur les banques centrales mis à jour avec la décision de la BCE du 17 décembre.",
+  "hypothese": "Des textes plus légers se lisent plus longtemps.",
+  "indicateur": "pages vues par visite",
+  "resultat": null,
+  "commit": "textes allégés"
  }
 ]

@@ -86,3 +86,5 @@ Un article par semaine, rédigé par l'agent : `content/articles/<adresse-courte
 ```
 
 Géopolitique, Société et sujets sensibles (conflits, élections, victimes, accusations, santé) : validation humaine obligatoire.
+
+Style (articles et textes du site) : phrases courtes, mots de tous les jours, voix active. On dit « vous », on commence par le fait, on varie le rythme. Pas de tiret long, de formule creuse (« dans un contexte de », « force est de constater », « enjeu majeur »), de liste de trois par réflexe ni de conclusion vague. Alléger ne change jamais un fait, un chiffre ou une citation, et la mention IA reste visible.

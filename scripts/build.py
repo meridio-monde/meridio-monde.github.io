@@ -273,14 +273,14 @@ def page_fil(items: list, fx: dict, updated: str) -> str:
                         f'<div class="brv">{"".join(item_html(i) for i in sel)}</div></section>')
     body = "".join(cols) or '<p class="small">Aucune dépêche disponible pour le moment.</p>'
     return (f'<div class="view pg"><div class="wrap pgh"><p class="eyebrow">Le fil · {esc(updated)}</p><h1>Le fil du jour</h1>'
-            '<p class="lede">Les titres publiés ces dernières 36 heures par des médias et des institutions reconnus, classés par rubrique. '
-            'Meridio n\'en reprend que le titre et renvoie vers l\'article d\'origine : lisez la source pour le détail.</p></div>'
+            '<p class="lede">Les titres des 36 dernières heures, classés par rubrique. '
+            'Un titre vous intéresse ? Le lien mène à l\'article d\'origine.</p></div>'
             f'<div class="wrap"><h2 style="font-size:20px;margin:0 0 4px">Taux de change de référence</h2>{fx_table(fx)}</div>'
             f'<div class="wrap" style="padding-top:28px"><div class="fil-g">{body}</div>'
-            '<p class="small" style="padding-bottom:60px">Sélection automatique par mots-clés ; les sujets sport, people et faits divers sont écartés. '
-            'Un titre n\'est pas une information vérifiée par Meridio. <a href="#methode">Notre méthode</a> · <a href="rss.xml">Flux RSS</a></p>'
-            + (f'<p style="padding-bottom:60px;margin-top:-40px">Ce fil vous est utile ? Meridio est gratuit et sans publicité : '
-               f'<a href="#soutenir">soutenez-le</a> ou <a href="{esc(CFG["support"]["kofi"])}" rel="noopener" target="_blank">offrez un café sur Ko-fi</a>.</p>'
+            '<p class="small" style="padding-bottom:60px">Tri automatique par mots-clés, sans sport, people ni faits divers. '
+            'Meridio n\'a pas vérifié ces titres. <a href="#methode">Notre méthode</a> · <a href="rss.xml">Flux RSS</a></p>'
+            + (f'<p style="padding-bottom:60px;margin-top:-40px">Ce fil vous est utile ? Meridio est gratuit et sans publicité. Vous pouvez '
+               f'<a href="#soutenir">le soutenir</a> ou <a href="{esc(CFG["support"]["kofi"])}" rel="noopener" target="_blank">offrir un café sur Ko-fi</a>.</p>'
                if CFG.get("support", {}).get("kofi") else "") + '</div></div>')
 
 
@@ -289,13 +289,13 @@ def page_soutenir() -> str:
     def btn(url, label):
         return f'<a class="btn" href="{esc(url)}" rel="noopener" target="_blank">{label}</a>' if url else '<span class="small">Bientôt disponible</span>'
     return ('<div class="view pg legal"><div class="wrap pgh"><p class="eyebrow">Soutenir</p><h1>Soutenir Meridio</h1>'
-            '<p class="lede">Meridio est gratuit, sans publicité et sans traceur. Si le site vous est utile, vous pouvez aider à le faire grandir.</p></div>'
+            '<p class="lede">Meridio est gratuit, sans publicité et sans traceur. S\'il vous sert, un café aide à le faire vivre.</p></div>'
             '<div class="wrap" style="padding-bottom:60px"><div class="cards3">'
             f'<div><h3>Un café, une fois</h3><p>Un don ponctuel, du montant de votre choix.</p>{btn(s.get("kofi"), "Faire un don")}</div>'
             f'<div><h3>Soutien mensuel</h3><p>Un petit montant chaque mois, résiliable à tout moment.</p>{btn(s.get("liberapay") or s.get("stripe_payment_link"), "Soutenir chaque mois")}</div>'
             f'<div><h3>Meridio+</h3><p>La lettre approfondie : un dossier par semaine, les chiffres commentés, les questions des lecteurs.</p>{btn(s.get("premium_newsletter"), "S\'abonner")}</div>'
             '</div><section><h2>Ce qui reste gratuit</h2><p>La une, les articles, le fil du jour, les indicateurs, le dictionnaire et les fiches « Comprendre » restent '
-            'en accès libre. Les contributions financent le développement du site et de nouveaux dossiers.</p></section>'
+            'gratuits. Vos dons aident à développer le site et à publier de nouveaux articles.</p></section>'
             '<section><h2>Paiements</h2><p>Les paiements sont traités directement par la plateforme choisie ; Meridio ne voit jamais vos données bancaires. '
             'Voir la page <a href="#confidentialite">Confidentialité</a>.</p></section></div></div>')
 

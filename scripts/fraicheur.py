@@ -112,7 +112,7 @@ def section_une(items, rubrics, fr_date, updated, now) -> str:
     return ('<section aria-labelledby="alu" class="sec" id="a-la-une"><div class="wrap">'
             f'<div class="sech"><h2 id="alu">À la une aujourd\'hui</h2><span class="small">Actualisé le {esc(updated)}</span></div>'
             f'<div class="jour">{head}<div class="jg">{grid}</div></div>'
-            '<p class="jf"><a class="btn" href="#fil">Tout le fil du jour →</a> <span class="small">Sélection automatique : le titre principal est '
+            '<p class="jf"><a class="btn" href="#fil">Tout le fil du jour →</a> <span class="small">Sélection automatique. Le titre principal est '
             'l\'un des sujets les plus repris par les médias suivis. Chaque lien ouvre l\'article de la source.</span></p></div></section>')
 
 
@@ -286,7 +286,7 @@ def apply(P: dict, items: list, rubrics: dict, fr_date, updated: str, now: dt.da
     for a, b in (('<a class="cue" href="#grand-sujet">Le grand sujet</a>', '<a class="cue" href="#a-la-une">À la une</a>'),
                  ('>Le grand sujet</p>', '>Dossier</p>'),
                  ('<h2 id="ess">L\'essentiel</h2>', '<h2 id="ess">Nos dossiers</h2>'),
-                 ("Faits arrêtés le 15 décembre 2026 à 10 h 30, cours de clôture du 14 décembre.", "Articles de fond rédigés par une IA à partir des sources citées, à lire à leur date : faits arrêtés le 15 décembre 2026."),
+                 ("Faits arrêtés le 15 décembre 2026 à 10 h 30, cours de clôture du 14 décembre.", "Écrits par une IA à partir des sources citées, avec les faits connus le 15 décembre 2026."),
                  ('<p class="lab" style="margin-top:22px">Les plus récents</p>', '<p class="lab" style="margin-top:22px">À lire aussi</p>'),
                  ("</b>sujets sur le globe", "</b>dossiers sur le globe"),
                  ("<h2>En bref</h2>", "<h2>En bref, mi-décembre</h2>")):
