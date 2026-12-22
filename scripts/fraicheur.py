@@ -69,7 +69,7 @@ class Titles:
         if not best:
             return None, []
         group = [best[1]] + best[2]
-        head = max((o for o in group if o is best[1] or self.sim(best[1], o) >= 0.4), key=_when)  # titre le plus récent du sujet
+        head = max(group, key=_when)  # titre le plus récent du sujet
         related, seen = [], {B.short_source(head["s"])}
         for o in group:
             if B.short_source(o["s"]) not in seen:
@@ -130,13 +130,7 @@ def section_rubrique(items, rid, rubrics, fr_date, now) -> str:
 def fetch_rates(get, old: dict) -> dict:
     """Séries publiques sans clé. Une série en panne garde sa dernière valeur connue, toujours datée."""
     out = dict(old or {})
-    try:
-        url = "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=400&format=csvdata"
-        rows = [(r["TIME_PERIOD"], float(r["OBS_VALUE"])) for r in csv.DictReader(io.StringIO(get(url).decode("utf-8"))) if r.get("OBS_VALUE")]
-        out["bce"] = _last_change(rows)
-    except Exception as e:
-        print(f"  ! taux BCE : {e}"[:200], file=sys.stderr)
-    for key, sid in (("fed_haut", "DFEDTARU"), ("fed_bas", "DFEDTARL"), ("brent", "DCOILBRENTEU"), ("us10", "DGS10")):
+    for key, sid in (("bce", "ECBDFR"), ("fed_haut", "DFEDTARU"), ("fed_bas", "DFEDTARL"), ("brent", "DCOILBRENTEU"), ("us10", "DGS10")):
         try:
             start = (dt.date.today() - dt.timedelta(days=400)).isoformat()
             raw = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={start}").decode("utf-8")
@@ -181,7 +175,7 @@ def indicators(rates: dict, fx: dict) -> dict:
     out = {}
     if "bce" in rates:
         r = rates["bce"]
-        out["Taux de dépôt BCE"] = (_n(r["v"], 2), "%", "depuis le " + _day(r["since"]), '<a href="https://data.ecb.europa.eu/" rel="noopener" target="_blank">BCE</a>')
+        out["Taux de dépôt BCE"] = (_n(r["v"], 2), "%", "depuis le " + _day(r["since"]), FRED.format("ECBDFR", "BCE, via FRED"))
     if "fed_haut" in rates and "fed_bas" in rates and rates["fed_haut"]["v"] > rates["fed_bas"]["v"]:
         lo, hi = (_n(rates[k]["v"], 2).rstrip("0").rstrip(",") for k in ("fed_bas", "fed_haut"))
         out["Taux de la Fed"] = (f"{lo}-{hi}", "%", "depuis le " + _day(rates["fed_haut"]["since"]), FRED.format("DFEDTARU", "Fed, via FRED"))
