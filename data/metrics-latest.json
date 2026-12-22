@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T14:42+00:00",
- "generated_fr": "22 déc. 2026 · 15 h 42",
+ "generated": "2026-12-22T14:44+00:00",
+ "generated_fr": "22 déc. 2026 · 15 h 44",
  "items": 200,
  "rubrics": [
   {
@@ -286,7 +286,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-22T14:42+00:00",
+   "at": "2026-12-22T14:44+00:00",
    "followers": 2
   },
   "profil": {
@@ -347,6 +347,15 @@
    "indicateur": "aucun",
    "resultat": "corrigé",
    "commit": "origine des articles"
+  },
+  {
+   "date": "2026-12-22",
+   "constat": "Le propriétaire trouve les textes du site lourds.",
+   "changement": "Accueil, fiches « Comprendre », dictionnaire, méthode, charte et phrases denses des articles réécrits plus simplement, sans changer les faits. Règles de style ajoutées pour les prochains articles. Article sur les banques centrales mis à jour avec la décision de la BCE du 17 décembre.",
+   "hypothese": "Des textes plus légers se lisent plus longtemps.",
+   "indicateur": "pages vues par visite",
+   "resultat": null,
+   "commit": "textes allégés"
   }
  ],
  "agent_actif": true,
