@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T14:06+00:00",
- "generated_fr": "22 déc. 2026 · 15 h 06",
+ "generated": "2026-12-22T14:12+00:00",
+ "generated_fr": "22 déc. 2026 · 15 h 12",
  "items": 200,
  "rubrics": [
   {
@@ -46,10 +46,10 @@
   }
  ],
  "sources": {
-  "Le Monde · International": 44,
+  "Le Monde · International": 45,
   "Le Monde · Économie": 16,
   "RFI": 47,
-  "France 24": 62,
+  "France 24": 61,
   "Le Monde · Pixels": 5,
   "ONU Info": 5,
   "Le Monde · Planète": 11,
@@ -286,7 +286,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-22T14:06+00:00",
+   "at": "2026-12-22T14:13+00:00",
    "followers": 2
   },
   "profil": {
@@ -329,6 +329,15 @@
    "indicateur": "visites directes et pages vues par visite",
    "resultat": null,
    "commit": "À la une du jour"
+  },
+  {
+   "date": "2026-12-22",
+   "constat": "Aucun nouvel article de fond depuis le 15 décembre.",
+   "changement": "À la demande du propriétaire : un article sourcé chaque lundi, sujets non sensibles seulement, signalé comme rédigé par une IA. Charte mise à jour. Premier article prévu le 28 décembre.",
+   "hypothese": "Un contenu original et régulier aide le référencement.",
+   "indicateur": "visites venues de Google et vues des articles",
+   "resultat": null,
+   "commit": "article du lundi"
   }
  ],
  "agent_actif": true,
