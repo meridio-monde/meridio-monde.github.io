@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T14:12+00:00",
- "generated_fr": "22 déc. 2026 · 15 h 12",
+ "generated": "2026-12-22T14:42+00:00",
+ "generated_fr": "22 déc. 2026 · 15 h 42",
  "items": 200,
  "rubrics": [
   {
@@ -12,7 +12,7 @@
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 14
+   "n": 15
   },
   {
    "id": "marches",
@@ -32,7 +32,7 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 14
+   "n": 13
   },
   {
    "id": "societe",
@@ -46,13 +46,13 @@
   }
  ],
  "sources": {
-  "Le Monde · International": 45,
+  "France 24": 63,
+  "Le Monde · International": 46,
   "Le Monde · Économie": 16,
-  "RFI": 47,
-  "France 24": 61,
+  "RFI": 45,
   "Le Monde · Pixels": 5,
   "ONU Info": 5,
-  "Le Monde · Planète": 11,
+  "Le Monde · Planète": 10,
   "Le Monde · Sciences": 7,
   "Réserve fédérale": 1,
   "BCE": 2
@@ -286,7 +286,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-22T14:13+00:00",
+   "at": "2026-12-22T14:42+00:00",
    "followers": 2
   },
   "profil": {
@@ -338,6 +338,15 @@
    "indicateur": "visites venues de Google et vues des articles",
    "resultat": null,
    "commit": "article du lundi"
+  },
+  {
+   "date": "2026-12-22",
+   "constat": "Les articles du 15 décembre portaient la mention « Rédaction » (écrit par une personne) alors qu'ils ont été rédigés par une IA.",
+   "changement": "Mention « Synthèse automatique » sur ces articles, pied de page, méthode et charte corrigés, avec une correction datée.",
+   "hypothese": "Transparence envers les lecteurs.",
+   "indicateur": "aucun",
+   "resultat": "corrigé",
+   "commit": "origine des articles"
   }
  ],
  "agent_actif": true,
