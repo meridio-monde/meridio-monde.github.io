@@ -211,6 +211,14 @@ def patch_tiles(h: str, ind: dict) -> str:
     return h[:m.start()] + m.group(1) + "".join(tiles) + m.group(3) + h[m.end():]
 
 
+def refresh_tiles(h: str, ind: dict) -> str:
+    """Repères des pages de rubrique : mêmes valeurs que sur la une ; les autres restent datées."""
+    def sub(m):
+        lab = html.unescape(m.group(1))
+        return _tile(lab, ind[lab]) if lab in ind else m.group(0).replace("<br/>Décision le 17 déc.", "")
+    return re.sub(r'<div class="num"><span class="l">([^<]*)</span>.*?</div>', sub, h, flags=re.S)
+
+
 def patch_table(h: str, ind: dict) -> str:
     seen = set()
 
@@ -282,7 +290,7 @@ def apply(P: dict, items: list, rubrics: dict, fr_date, updated: str, now: dt.da
                  ('<p class="lab" style="margin-top:22px">Les plus récents</p>', '<p class="lab" style="margin-top:22px">À lire aussi</p>'),
                  ("</b>sujets sur le globe", "</b>dossiers sur le globe"),
                  ("<h2>En bref</h2>", "<h2>En bref, mi-décembre</h2>")):
-        if a not in u:
+        if a not in u and "grand sujet</p>" not in a:
             print(f"  ! libellé introuvable dans la une : {a[:50]}", file=sys.stderr)
         u = u.replace(a, b, 1)
     # bandeaux par rubrique : le dernier titre passe devant les dossiers
@@ -298,6 +306,7 @@ def apply(P: dict, items: list, rubrics: dict, fr_date, updated: str, now: dt.da
         p = P[rid]["h"]
         k = p.find("</section>") + len("</section>")
         P[rid]["h"] = p[:k] + section_rubrique(items, rid, rubrics, fr_date, now) + p[k:]
+        P[rid]["h"] = refresh_tiles(P[rid]["h"], ind)
     P["geopolitique"]["h"] = P["geopolitique"]["h"].replace("Relations et tensions de la semaine", "Relations et tensions suivies (15 déc. 2026)")
     P["une"]["h"] = patch_agenda(patch_tiles(u, ind), today)
     P["indicateurs"]["h"] = patch_table(P["indicateurs"]["h"], ind)

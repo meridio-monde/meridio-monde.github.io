@@ -31,6 +31,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import articles
 import fraicheur
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -441,7 +442,12 @@ def describe(pid: str, h: str) -> str:
     return (t[:197] + "…") if len(t) > 200 else t or "Meridio explique l'actualité internationale : géopolitique, économie, marchés, énergie, technologie."
 
 
+ART_IMG: dict = {}  # illustration des articles hebdomadaires
+
+
 def og_image(pid: str) -> str:
+    if pid in ART_IMG:
+        return ART_IMG[pid]
     slug = pid[2:] if pid.startswith("a-") else ""
     for p in (f"img/photos/{slug}.jpg", f"img/orb/{slug}.jpg"):
         if slug and (SITE / p).exists():
@@ -549,6 +555,7 @@ def main():
 
     P = json.loads((SITE / "pages.json").read_text(encoding="utf-8"))
     patch_existing(P, items, updated)
+    ART_IMG.update(articles.apply(P, RUBRICS, contact_html()))
     fraicheur.apply(P, items, RUBRICS, fr_date, updated, NOW, rates, fx, NOW.astimezone(PARIS).date())
     P["fil"] = {"t": "Le fil du jour · Meridio", "h": page_fil(items, fx, updated)}
     P["soutenir"] = {"t": "Soutenir Meridio · Meridio", "h": page_soutenir()}
@@ -584,7 +591,7 @@ def main():
     urls = [pid for pid in P if pid != "introuvable"]
     daily = {"une", "fil", "indicateurs", *RUBRICS}
     if base:
-        sm = "".join(f"<url><loc>{esc(base + ('' if p == 'une' else file_of(p)))}</loc><lastmod>{today if p in daily else '2026-12-15'}</lastmod>"
+        sm = "".join(f"<url><loc>{esc(base + ('' if p == 'une' else file_of(p)))}</loc><lastmod>{today if p in daily else max('2026-12-15', (article_date(P[p]['h']) or NOW).date().isoformat()) if p.startswith('a-') else '2026-12-15'}</lastmod>"
                      f"<changefreq>{'daily' if p in daily else 'monthly'}</changefreq></url>" for p in urls)
         (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + sm + "</urlset>\n", encoding="utf-8")
         (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n", encoding="utf-8")

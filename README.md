@@ -70,3 +70,19 @@ python3 -m http.server -d dist 8000
 - **Essais sans publier** : `python scripts/bluesky.py exemples --out exemples` ou `python scripts/bluesky.py post --dry-run --out essai` (nécessite Pillow).
 - **Relancer à la main** : Actions > Publier Meridio > Run workflow, choix Bluesky « rien », « profil » ou « tout » (un post par jour au maximum).
 - Polices DejaVu : voir `scripts/fonts/LICENSE-DejaVu.txt`.
+
+## Article du lundi
+
+Un article par semaine, rédigé par l'agent : `content/articles/<adresse-courte>.json`. Contrôle : `python3 scripts/articles.py`. Un fichier non conforme n'est pas publié.
+
+```json
+{"titre": "20 à 110 caractères", "rubrique": "macroeconomie | marches | entreprises | technologie | energie-climat | sciences",
+ "date": "2026-12-28", "chapo": "80 à 260 caractères",
+ "sections": [{"titre": "…", "paragraphes": [{"type": "fait | declaration | analyse", "texte": "…", "sources": [1, 2]}]}],
+ "important": "…", "ensuite": "…", "comprendre": ["2 à 5 points"],
+ "chiffres": [{"valeur": "2,75 %", "legende": "unité, période, source"}], "fiches": ["comprendre-inflation"],
+ "sources": [{"nom": "BCE", "url": "https://…", "date": "2026-12-17"}],
+ "corrections": [{"date": "2026-12-29", "texte": "…"}]}
+```
+
+Géopolitique, Société et sujets sensibles (conflits, élections, victimes, accusations, santé) : validation humaine obligatoire.
