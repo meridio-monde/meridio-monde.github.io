@@ -1,7 +1,7 @@
 {
- "date": "2026-12-21",
- "generated": "2026-12-21T20:06+00:00",
- "generated_fr": "21 déc. 2026 · 21 h 06",
+ "date": "2026-12-22",
+ "generated": "2026-12-22T06:41+00:00",
+ "generated_fr": "22 déc. 2026 · 7 h 41",
  "items": 200,
  "rubrics": [
   {
@@ -17,7 +17,7 @@
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 3
+   "n": 5
   },
   {
    "id": "entreprises",
@@ -27,33 +27,34 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 11
+   "n": 12
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 15
+   "n": 14
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 11
+   "n": 8
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 8
+   "n": 9
   }
  ],
  "sources": {
-  "France 24": 59,
-  "Le Monde · International": 48,
-  "Le Monde · Pixels": 6,
-  "Le Monde · Économie": 20,
-  "RFI": 48,
-  "Le Monde · Planète": 9,
+  "RFI": 49,
+  "France 24": 54,
   "Le Monde · Sciences": 5,
-  "ONU Info": 2,
+  "Le Monde · International": 47,
+  "Le Monde · Économie": 21,
+  "Le Monde · Planète": 12,
+  "Le Monde · Pixels": 4,
+  "Réserve fédérale": 1,
+  "ONU Info": 4,
   "BCE": 3
  },
  "feeds": [
@@ -65,7 +66,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 23
+   "n": 24
   },
   {
    "name": "ONU Info",
@@ -115,7 +116,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-11-21": 0,
    "2026-11-22": 0,
    "2026-11-23": 0,
    "2026-11-24": 0,
@@ -146,13 +146,14 @@
    "2026-12-19": 0,
    "2026-12-20": 17,
    "2026-12-21": 26,
-   "2026-12-22": 0
+   "2026-12-22": 2,
+   "2026-12-23": 0
   },
   "pages": [
    {
     "path": "/",
     "title": "Meridio · Le monde, en clair",
-    "count": 5,
+    "count": 6,
     "event": false
    },
    {
@@ -213,7 +214,7 @@
   "refs": [
    {
     "name": "(direct)",
-    "count": 31
+    "count": 33
    },
    {
     "name": "github.com",
@@ -224,7 +225,7 @@
     "count": 1
    }
   ],
-  "total_30d": 43,
+  "total_30d": 45,
   "soutenir_views": 1,
   "kofi_clicks": 0,
   "bluesky_30d": 1,
@@ -251,7 +252,8 @@
    }
   ],
   "followers": {
-   "2026-12-21": 0
+   "2026-12-21": 0,
+   "2026-12-22": 0
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
@@ -266,7 +268,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-21T20:06+00:00",
+   "at": "2026-12-22T06:41+00:00",
    "followers": 0
   },
   "profil": {
