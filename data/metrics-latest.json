@@ -1,23 +1,23 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T11:50+00:00",
- "generated_fr": "22 déc. 2026 · 12 h 50",
+ "generated": "2026-12-22T14:04+00:00",
+ "generated_fr": "22 déc. 2026 · 15 h 04",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 125
+   "n": 131
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 17
+   "n": 14
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 5
+   "n": 4
   },
   {
    "id": "entreprises",
@@ -27,35 +27,35 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 15
+   "n": 16
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 15
+   "n": 14
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 8
+   "n": 7
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 12
+   "n": 11
   }
  ],
  "sources": {
-  "Le Monde · International": 47,
-  "Le Monde · Planète": 14,
-  "France 24": 55,
-  "RFI": 46,
-  "Le Monde · Sciences": 7,
-  "Le Monde · Économie": 18,
+  "Le Monde · International": 44,
+  "Le Monde · Économie": 16,
+  "RFI": 47,
+  "France 24": 62,
   "Le Monde · Pixels": 5,
+  "ONU Info": 5,
+  "Le Monde · Planète": 11,
+  "Le Monde · Sciences": 7,
   "Réserve fédérale": 1,
-  "ONU Info": 4,
-  "BCE": 3
+  "BCE": 2
  },
  "feeds": [
   {
@@ -66,7 +66,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 24
+   "n": 23
   },
   {
    "name": "ONU Info",
@@ -146,44 +146,44 @@
    "2026-12-19": 0,
    "2026-12-20": 17,
    "2026-12-21": 26,
-   "2026-12-22": 3,
+   "2026-12-22": 9,
    "2026-12-23": 0
   },
   "pages": [
    {
     "path": "/",
     "title": "Meridio · Le monde, en clair",
-    "count": 7,
+    "count": 8,
     "event": false
    },
    {
     "path": "/#geopolitique",
     "title": "Géopolitique · Meridio",
-    "count": 4,
+    "count": 5,
     "event": false
    },
    {
     "path": "/#technologie",
     "title": "Technologie & IA · Meridio",
-    "count": 4,
+    "count": 5,
     "event": false
    },
    {
     "path": "/#entreprises",
     "title": "Entreprises · Meridio",
-    "count": 4,
+    "count": 5,
     "event": false
    },
    {
     "path": "/#marches",
     "title": "Marchés & Finance · Meridio",
-    "count": 4,
+    "count": 5,
     "event": false
    },
    {
     "path": "/#macroeconomie",
     "title": "Macroéconomie · Meridio",
-    "count": 4,
+    "count": 5,
     "event": false
    },
    {
@@ -214,7 +214,7 @@
   "refs": [
    {
     "name": "(direct)",
-    "count": 34
+    "count": 40
    },
    {
     "name": "github.com",
@@ -225,7 +225,7 @@
     "count": 1
    }
   ],
-  "total_30d": 46,
+  "total_30d": 52,
   "soutenir_views": 1,
   "kofi_clicks": 0,
   "bluesky_30d": 1,
@@ -286,15 +286,13 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-22T11:50+00:00",
+   "at": "2026-12-22T14:04+00:00",
    "followers": 2
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-22T06:42+00:00",
-   "changes": [
-    "post épinglé"
-   ]
+   "at": "2026-12-22T11:51+00:00",
+   "note": "à jour"
   },
   "post": {
    "ok": true,
@@ -322,6 +320,15 @@
    "indicateur": "heure réelle de publication chaque matin",
    "resultat": null,
    "commit": "horaire de secours"
+  },
+  {
+   "date": "2026-12-22",
+   "constat": "Signalé par le propriétaire : « À la une » restait figée au 15 décembre, seuls un bandeau de titres et l'euro/dollar changeaient.",
+   "changement": "« À la une aujourd'hui » refaite à chaque publication (sujet principal + un titre par rubrique), derniers titres sur chaque page de rubrique, repères chiffrés relevés automatiquement, agenda sans dates passées. Les articles du 15 décembre deviennent des dossiers datés.",
+   "hypothese": "Une page d'accueil du jour donne une raison de revenir et aide l'indexation.",
+   "indicateur": "visites directes et pages vues par visite",
+   "resultat": null,
+   "commit": "À la une du jour"
   }
  ],
  "agent_actif": true,
