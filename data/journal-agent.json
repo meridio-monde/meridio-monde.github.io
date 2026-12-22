@@ -7,5 +7,14 @@
   "indicateur": "visites venues de Bluesky et abonnés",
   "resultat": null,
   "commit": "mise en service"
+ },
+ {
+  "date": "2026-12-22",
+  "constat": "Le run planifié de 5 h 23 n'était pas parti à 7 h 40 ; celui de la veille avait plus de 7 h de retard (minuteur de GitHub).",
+  "changement": "Publication relancée par l'agent et second horaire de secours à 6 h 08.",
+  "hypothese": "Deux horaires réduisent le risque d'une matinée sans publication ; l'agent relance sinon à 7 h 40.",
+  "indicateur": "heure réelle de publication chaque matin",
+  "resultat": null,
+  "commit": "horaire de secours"
  }
 ]

@@ -3,6 +3,7 @@ name: Publier Meridio
 on:
   schedule:
     - cron: "23 4 * * *"   # chaque jour vers 5 h 23 (Paris, heure d'hiver)
+    - cron: "8 5 * * *"    # secours : GitHub retarde ou saute parfois un horaire (un seul post par jour, voir bluesky-last.txt)
   push:
     branches: [main]
   workflow_dispatch:
