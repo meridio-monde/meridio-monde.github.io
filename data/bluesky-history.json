@@ -33,6 +33,27 @@
    "quotes": 0,
    "visits": 0,
    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreib3ddqcxewi2fvpppk3qjmryaqlv6sumahpbn7jorw6lzzv3gyfte"
+  },
+  {
+   "date": "2026-12-23",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5cxmnjw7q2f",
+   "cid": "bafyreiccr7kyujzgktr5suijsin7ovumgk4cmvfwgy6dnzftv5rcm7mtza",
+   "format": "essentiel",
+   "rubric": "geopolitique",
+   "link": "https://meridio-monde.github.io/fil.html?utm_source=bluesky&utm_campaign=2026-12-23",
+   "page": "fil.html",
+   "image": true,
+   "text": "L'essentiel du monde, 23 déc. :\n\n• \"La musique guérit, les explosions tuent\" : Stan, soldat et… (France 24)\n• Prêt de 2 milliards de dollars du FMI au Sénégal: «Une étape… (RFI)\n• Epargne-retraite : le PER, une protection en cas d’accident de… (Le Monde)\n\n→ meridio-monde.github.io\n#géopolitique",
+   "sources": [
+    "https://www.france24.com/fr/europe/20261223-ukraine-guerre-russie-stan-soldat-barman-raves-kiev",
+    "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261223-pr%C3%AAt-de-2-milliards-de-dollars-du-fmi-au-s%C3%A9n%C3%A9gal-une-%C3%A9tape-importante-pour-le-pays",
+    "https://www.lemonde.fr/argent/article/2026/12/22/epargne-retraite-le-per-une-protection-en-cas-d-accident-de-la-vie_6824408_1657007.html"
+   ],
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "visits": null
   }
  ],
  "followers": {

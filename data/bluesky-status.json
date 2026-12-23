@@ -6,14 +6,14 @@
  },
  "profil": {
   "ok": true,
-  "at": "2026-12-22T11:51+00:00",
+  "at": "2026-12-23T06:42+00:00",
   "note": "à jour"
  },
  "post": {
   "ok": true,
-  "at": "2026-12-22T06:42+00:00",
-  "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5ah5obhbd2s",
-  "format": "presentation",
+  "at": "2026-12-23T06:42+00:00",
+  "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5cxmnjw7q2f",
+  "format": "essentiel",
   "image": true
  }
 }
