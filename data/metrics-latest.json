@@ -1,58 +1,58 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-23T06:43+00:00",
- "generated_fr": "23 déc. 2026 · 7 h 43",
+ "generated": "2026-12-23T11:39+00:00",
+ "generated_fr": "23 déc. 2026 · 12 h 39",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 116
+   "n": 120
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 24
+   "n": 22
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 2
+   "n": 3
   },
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 3
+   "n": 2
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 25
+   "n": 23
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 15
+   "n": 14
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 6
+   "n": 5
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 9
+   "n": 11
   }
  ],
  "sources": {
-  "RFI": 47,
-  "France 24": 55,
-  "Le Monde · International": 45,
+  "RFI": 45,
+  "Le Monde · International": 47,
+  "France 24": 54,
+  "Le Monde · Sciences": 6,
   "Le Monde · Économie": 23,
-  "Le Monde · Planète": 13,
-  "Le Monde · Pixels": 10,
-  "Le Monde · Sciences": 4,
+  "Le Monde · Planète": 11,
+  "Le Monde · Pixels": 11,
   "ONU Info": 2,
   "Réserve fédérale": 1
  },
@@ -308,7 +308,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-23T06:43+00:00",
+   "at": "2026-12-23T11:39+00:00",
    "followers": 2
   },
   "profil": {
