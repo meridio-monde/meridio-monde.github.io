@@ -12,6 +12,7 @@ import datetime as dt
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -37,6 +38,14 @@ def fmt(n) -> str:
 
 
 # ---------- GoatCounter ----------
+def last_total() -> dict | None:
+    try:
+        t = json.loads((Path(__file__).resolve().parent.parent / "data" / "metrics-latest.json").read_text(encoding="utf-8"))["traffic"]
+        return t if t.get("total_30d") and t.get("daily") else None
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return None
+
+
 def goatcounter(code: str, token: str, today: dt.date) -> dict | None:
     if not (code and token):
         return None
@@ -54,16 +63,28 @@ def goatcounter(code: str, token: str, today: dt.date) -> dict | None:
             raise RuntimeError(f"HTTP {e.code} sur {path} : {body}") from None
 
     out = {"daily": {}, "pages": [], "refs": []}
-    try:
-        tot = api("stats/total")
+    err = None
+    for wait in (0, 3, 8):  # GoatCounter répond parfois « introuvable » alors que le compte existe
+        time.sleep(wait)
+        try:
+            tot = api("stats/total")
+            err = None
+            break
+        except Exception as e:
+            err = e
+    if err is None:
         for s in tot.get("stats", []):
             out["daily"][s.get("day", "")[:10]] = int(s.get("daily", 0))
         out["total_30d"] = max(0, int(tot.get("total", 0)) - int(tot.get("total_events", 0)))  # sans les clics
-    except Exception as e:
-        print(f"  ! GoatCounter total : {e}"[:400], file=sys.stderr)
-        if "HTTP 404" not in str(e):
+    else:
+        print(f"  ! GoatCounter total : {err}"[:400], file=sys.stderr)
+        old = last_total()
+        if old:  # dernier relevé connu plutôt qu'un faux zéro
+            out["daily"], out["total_30d"], out["stale"] = old["daily"], old["total_30d"], True
+        elif "HTTP 404" in str(err):
+            out["total_30d"] = 0  # compte branché, aucune visite enregistrée pour l'instant
+        else:
             return None
-        out["total_30d"] = 0  # compte branché, aucune visite enregistrée pour l'instant
     try:
         hits = [{"path": h.get("path", ""), "title": h.get("title", ""), "count": int(h.get("count", 0)), "event": bool(h.get("event"))}
                 for h in api("stats/hits", limit=100).get("hits", [])]
@@ -328,7 +349,7 @@ def page(snap: dict, hist: list[dict]) -> str:
         daily = t["daily"]
         y = daily.get((today - dt.timedelta(days=1)).isoformat())
         w7 = sum(daily.get((today - dt.timedelta(days=i)).isoformat(), 0) for i in range(7))
-        tiles = (tile("Visites hier", fmt(y)), tile("Visites, 7 jours", fmt(w7)), tile("Visites, 30 jours", fmt(t.get("total_30d"))))
+        tiles = (tile("Visites hier", fmt(y)), tile("Visites, 7 jours", fmt(w7)), tile("Visites, 30 jours" + (" (dernier relevé)" if t.get("stale") else ""), fmt(t.get("total_30d"))))
         visit_series = [(d, daily.get(d, 0)) for d in days]
     else:
         tiles = (tile("Visites, 30 jours", "—", "mesure non branchée"),)

@@ -52,5 +52,14 @@
   "indicateur": "pages vues par visite",
   "resultat": null,
   "commit": "textes allégés"
+ },
+ {
+  "date": "2026-12-23",
+  "constat": "GoatCounter a répondu « introuvable » au relevé du matin : le tableau de bord affichait 0 visite à tort.",
+  "changement": "Trois essais, puis affichage du dernier relevé connu, signalé comme tel. Relevé du jour rétabli avec les chiffres de la veille.",
+  "hypothese": "Plus de faux zéro dans les chiffres.",
+  "indicateur": "visites sur 30 jours affichées chaque matin",
+  "resultat": null,
+  "commit": "faux zéro GoatCounter"
  }
 ]
