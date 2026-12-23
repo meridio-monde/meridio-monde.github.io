@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-23T11:39+00:00",
- "generated_fr": "23 déc. 2026 · 12 h 39",
+ "generated": "2026-12-23T12:10+00:00",
+ "generated_fr": "23 déc. 2026 · 13 h 10",
  "items": 200,
  "rubrics": [
   {
@@ -12,7 +12,7 @@
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 22
+   "n": 21
   },
   {
    "id": "marches",
@@ -42,15 +42,15 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 11
+   "n": 12
   }
  ],
  "sources": {
-  "RFI": 45,
   "Le Monde · International": 47,
+  "RFI": 46,
   "France 24": 54,
   "Le Monde · Sciences": 6,
-  "Le Monde · Économie": 23,
+  "Le Monde · Économie": 22,
   "Le Monde · Planète": 11,
   "Le Monde · Pixels": 11,
   "ONU Info": 2,
@@ -65,7 +65,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 24
+   "n": 23
   },
   {
    "name": "ONU Info",
@@ -308,12 +308,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-23T11:39+00:00",
+   "at": "2026-12-23T12:10+00:00",
    "followers": 2
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-23T06:42+00:00",
+   "at": "2026-12-23T11:40+00:00",
    "note": "à jour"
   },
   "post": {

@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T11:39+00:00",
+ "updated": "2026-12-23T12:10+00:00",
  "items": [
+  {
+   "t": "Ebola : le Kenya déclare la fin de la première épidémie du virus sur son sol",
+   "u": "https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html",
+   "s": "Le Monde · International",
+   "r": "sciences",
+   "d": "2026-12-23T12:05+00:00"
+  },
+  {
+   "t": "Gaza: 43 Palestiniens évacués lors de la visite de Jean-Noël Barrot à Kerem Shalom",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261223-gaza-43-palestiniens-%C3%A9vacu%C3%A9s-lors-de-la-visite-de-jean-no%C3%ABl-barrot-%C3%A0-kerem-shalom",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T11:53+00:00"
+  },
   {
    "t": "Liban: la mobilisation du Hezbollah s'intensifie, de nombreuses routes bloquées à Beyrouth",
    "u": "https://www.rfi.fr/fr/moyen-orient/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-de-nombreuses-routes-bloqu%C3%A9es-%C3%A0-beyrouth",
@@ -1386,20 +1400,6 @@
    "s": "Le Monde · International",
    "r": "geopolitique",
    "d": "2026-12-21T18:00+00:00"
-  },
-  {
-   "t": "La juge kényane Njoki Ndungu élue à la Cour pénale internationale, dix ans après l’abandon des poursuites contre le président William Ruto",
-   "u": "https://www.lemonde.fr/afrique/article/2026/12/21/la-juge-kenyane-njoki-ndungu-elue-a-la-cour-penale-internationale-dix-ans-apres-l-abandon-des-poursuites-contre-le-president-william-ruto_6824122_3212.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T18:00+00:00"
-  },
-  {
-   "t": "Intercités Paris-Toulouse : reprise du trafic prévue pour le 24 décembre",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/21/intercites-paris-toulouse-reprise-du-trafic-prevue-pour-le-24-decembre_6824120_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-21T17:59+00:00"
   }
  ],
  "fx": {
