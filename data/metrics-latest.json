@@ -1,23 +1,23 @@
 {
- "date": "2026-12-22",
- "generated": "2026-12-22T14:44+00:00",
- "generated_fr": "22 déc. 2026 · 15 h 44",
+ "date": "2026-12-23",
+ "generated": "2026-12-23T06:41+00:00",
+ "generated_fr": "23 déc. 2026 · 7 h 41",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 131
+   "n": 116
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 15
+   "n": 24
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 4
+   "n": 2
   },
   {
    "id": "entreprises",
@@ -27,35 +27,34 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 16
+   "n": 25
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 13
+   "n": 15
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 7
+   "n": 6
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 11
+   "n": 9
   }
  ],
  "sources": {
-  "France 24": 63,
-  "Le Monde · International": 46,
-  "Le Monde · Économie": 16,
-  "RFI": 45,
-  "Le Monde · Pixels": 5,
-  "ONU Info": 5,
-  "Le Monde · Planète": 10,
-  "Le Monde · Sciences": 7,
-  "Réserve fédérale": 1,
-  "BCE": 2
+  "RFI": 47,
+  "France 24": 55,
+  "Le Monde · International": 45,
+  "Le Monde · Économie": 23,
+  "Le Monde · Planète": 13,
+  "Le Monde · Pixels": 10,
+  "Le Monde · Sciences": 4,
+  "ONU Info": 2,
+  "Réserve fédérale": 1
  },
  "feeds": [
   {
@@ -66,7 +65,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 23
+   "n": 24
   },
   {
    "name": "ONU Info",
@@ -115,45 +114,12 @@
   }
  ],
  "traffic": {
-  "daily": {
-   "2026-11-22": 0,
-   "2026-11-23": 0,
-   "2026-11-24": 0,
-   "2026-11-25": 0,
-   "2026-11-26": 0,
-   "2026-11-27": 0,
-   "2026-11-28": 0,
-   "2026-11-29": 0,
-   "2026-11-30": 0,
-   "2026-12-01": 0,
-   "2026-12-02": 0,
-   "2026-12-03": 0,
-   "2026-12-04": 0,
-   "2026-12-05": 0,
-   "2026-12-06": 0,
-   "2026-12-07": 0,
-   "2026-12-08": 0,
-   "2026-12-09": 0,
-   "2026-12-10": 0,
-   "2026-12-11": 0,
-   "2026-12-12": 0,
-   "2026-12-13": 0,
-   "2026-12-14": 0,
-   "2026-12-15": 0,
-   "2026-12-16": 0,
-   "2026-12-17": 0,
-   "2026-12-18": 0,
-   "2026-12-19": 0,
-   "2026-12-20": 17,
-   "2026-12-21": 26,
-   "2026-12-22": 9,
-   "2026-12-23": 0
-  },
+  "daily": {},
   "pages": [
    {
     "path": "/",
     "title": "Meridio · Le monde, en clair",
-    "count": 8,
+    "count": 9,
     "event": false
    },
    {
@@ -193,6 +159,12 @@
     "event": false
    },
    {
+    "path": "/#fil",
+    "title": "Le fil du jour · Meridio",
+    "count": 2,
+    "event": false
+   },
+   {
     "path": "/#indicateurs",
     "title": "Indicateurs et marchés · Meridio",
     "count": 2,
@@ -203,18 +175,12 @@
     "title": "Meridio · Le monde, en clair",
     "count": 2,
     "event": false
-   },
-   {
-    "path": "/#a-ukraine-treves",
-    "title": "Ukraine : Moscou annonce trois trêves de 48 heures pour les fêtes · Meridio",
-    "count": 2,
-    "event": false
    }
   ],
   "refs": [
    {
     "name": "(direct)",
-    "count": 40
+    "count": 43
    },
    {
     "name": "github.com",
@@ -225,7 +191,7 @@
     "count": 1
    }
   ],
-  "total_30d": 52,
+  "total_30d": 0,
   "soutenir_views": 1,
   "kofi_clicks": 0,
   "bluesky_30d": 1,
@@ -271,7 +237,8 @@
   ],
   "followers": {
    "2026-12-21": 0,
-   "2026-12-22": 2
+   "2026-12-22": 2,
+   "2026-12-23": 2
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
@@ -286,7 +253,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-22T14:44+00:00",
+   "at": "2026-12-23T06:41+00:00",
    "followers": 2
   },
   "profil": {
