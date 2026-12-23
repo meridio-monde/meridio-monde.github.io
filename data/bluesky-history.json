@@ -53,7 +53,8 @@
    "reposts": 0,
    "replies": 0,
    "quotes": 0,
-   "visits": null
+   "visits": 0,
+   "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreib32mimqfibmylks5zjt4wf27pdjwf2bnak5peb5ts63tch2ju7bq"
   }
  ],
  "followers": {
@@ -64,7 +65,7 @@
  "profile": {
   "handle": "meridio-world.bsky.social",
   "followers": 2,
-  "posts": 2,
+  "posts": 3,
   "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
   "displayName": "Meridio",
   "pinned": true,

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-23T06:41+00:00",
- "generated_fr": "23 déc. 2026 · 7 h 41",
+ "generated": "2026-12-23T06:43+00:00",
+ "generated_fr": "23 déc. 2026 · 7 h 43",
  "items": 200,
  "rubrics": [
   {
@@ -115,7 +115,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-11-22": 0,
    "2026-11-23": 0,
    "2026-11-24": 0,
    "2026-11-25": 0,
@@ -145,8 +144,9 @@
    "2026-12-19": 0,
    "2026-12-20": 17,
    "2026-12-21": 26,
-   "2026-12-22": 9,
-   "2026-12-23": 0
+   "2026-12-22": 12,
+   "2026-12-23": 0,
+   "2026-12-24": 0
   },
   "pages": [
    {
@@ -224,12 +224,11 @@
     "count": 1
    }
   ],
-  "total_30d": 52,
+  "total_30d": 55,
   "soutenir_views": 1,
   "kofi_clicks": 0,
   "bluesky_30d": 1,
-  "bluesky_by_day": {},
-  "stale": true
+  "bluesky_by_day": {}
  },
  "bluesky_handle": "did:plc:wneprvamu5wq5uez2b4zv2ov",
  "bluesky": {
@@ -267,6 +266,28 @@
     "quotes": 0,
     "visits": 0,
     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreib3ddqcxewi2fvpppk3qjmryaqlv6sumahpbn7jorw6lzzv3gyfte"
+   },
+   {
+    "date": "2026-12-23",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5cxmnjw7q2f",
+    "cid": "bafyreiccr7kyujzgktr5suijsin7ovumgk4cmvfwgy6dnzftv5rcm7mtza",
+    "format": "essentiel",
+    "rubric": "geopolitique",
+    "link": "https://meridio-monde.github.io/fil.html?utm_source=bluesky&utm_campaign=2026-12-23",
+    "page": "fil.html",
+    "image": true,
+    "text": "L'essentiel du monde, 23 déc. :\n\n• \"La musique guérit, les explosions tuent\" : Stan, soldat et… (France 24)\n• Prêt de 2 milliards de dollars du FMI au Sénégal: «Une étape… (RFI)\n• Epargne-retraite : le PER, une protection en cas d’accident de… (Le Monde)\n\n→ meridio-monde.github.io\n#géopolitique",
+    "sources": [
+     "https://www.france24.com/fr/europe/20261223-ukraine-guerre-russie-stan-soldat-barman-raves-kiev",
+     "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261223-pr%C3%AAt-de-2-milliards-de-dollars-du-fmi-au-s%C3%A9n%C3%A9gal-une-%C3%A9tape-importante-pour-le-pays",
+     "https://www.lemonde.fr/argent/article/2026/12/22/epargne-retraite-le-per-une-protection-en-cas-d-accident-de-la-vie_6824408_1657007.html"
+    ],
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": 0,
+    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreib32mimqfibmylks5zjt4wf27pdjwf2bnak5peb5ts63tch2ju7bq"
    }
   ],
   "followers": {
@@ -277,7 +298,7 @@
   "profile": {
    "handle": "meridio-world.bsky.social",
    "followers": 2,
-   "posts": 2,
+   "posts": 3,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
    "pinned": true,
@@ -287,19 +308,19 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-23T06:41+00:00",
+   "at": "2026-12-23T06:43+00:00",
    "followers": 2
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-22T11:51+00:00",
+   "at": "2026-12-23T06:42+00:00",
    "note": "à jour"
   },
   "post": {
    "ok": true,
-   "at": "2026-12-22T06:42+00:00",
-   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5ah5obhbd2s",
-   "format": "presentation",
+   "at": "2026-12-23T06:42+00:00",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5cxmnjw7q2f",
+   "format": "essentiel",
    "image": true
   }
  },
@@ -357,6 +378,15 @@
    "indicateur": "pages vues par visite",
    "resultat": null,
    "commit": "textes allégés"
+  },
+  {
+   "date": "2026-12-23",
+   "constat": "GoatCounter a répondu « introuvable » au relevé du matin : le tableau de bord affichait 0 visite à tort.",
+   "changement": "Trois essais, puis affichage du dernier relevé connu, signalé comme tel. Relevé du jour rétabli avec les chiffres de la veille.",
+   "hypothese": "Plus de faux zéro dans les chiffres.",
+   "indicateur": "visites sur 30 jours affichées chaque matin",
+   "resultat": null,
+   "commit": "faux zéro GoatCounter"
   }
  ],
  "agent_actif": true,
