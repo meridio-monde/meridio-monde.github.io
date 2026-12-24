@@ -61,5 +61,14 @@
   "indicateur": "visites sur 30 jours affichées chaque matin",
   "resultat": null,
   "commit": "faux zéro GoatCounter"
+ },
+ {
+  "date": "2026-12-24",
+  "constat": "L'agenda annonçait la fin de la trêve commerciale États-Unis-Chine au 10 janvier, alors qu'elle vient d'être prolongée.",
+  "changement": "Date corrigée au 10 juillet 2027 dans l'agenda et la page Géopolitique, avec la source.",
+  "hypothese": "Aucune échéance périmée affichée.",
+  "indicateur": "aucun",
+  "resultat": "corrigé",
+  "commit": "trêve prolongée"
  }
 ]
