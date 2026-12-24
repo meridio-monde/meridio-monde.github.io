@@ -55,6 +55,23 @@
    "quotes": 0,
    "visits": 0,
    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreib32mimqfibmylks5zjt4wf27pdjwf2bnak5peb5ts63tch2ju7bq"
+  },
+  {
+   "date": "2026-12-24",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5fi3ezzsw2p",
+   "cid": "bafyreihtjfn6fjwiaygb432ddjyrlqa6chs76bi7sbqkfqzm3umefwjazy",
+   "format": "chiffre",
+   "rubric": "marches",
+   "link": "https://meridio-monde.github.io/fil.html?utm_source=bluesky&utm_campaign=2026-12-24",
+   "page": "fil.html",
+   "image": true,
+   "text": "Le chiffre du jour : 1 € = 1,0678 $\n\n1 euro vaut 1,0678 dollar selon le taux de référence publié par la BCE le 23 déc. (BCE)\n\n→ meridio-monde.github.io\n#bourse #finance",
+   "sources": [],
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "visits": null
   }
  ],
  "followers": {
