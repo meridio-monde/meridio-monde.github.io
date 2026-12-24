@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T11:44+00:00",
- "generated_fr": "24 déc. 2026 · 12 h 44",
+ "generated": "2026-12-24T12:18+00:00",
+ "generated_fr": "24 déc. 2026 · 13 h 18",
  "items": 200,
  "rubrics": [
   {
@@ -46,14 +46,14 @@
   }
  ],
  "sources": {
-  "RFI": 45,
+  "RFI": 47,
+  "France 24": 50,
   "Le Monde · International": 42,
   "Le Monde · Pixels": 13,
-  "France 24": 51,
   "Le Monde · Économie": 21,
   "Le Monde · Planète": 15,
   "BCE": 1,
-  "Le Monde · Sciences": 6,
+  "Le Monde · Sciences": 5,
   "ONU Info": 6
  },
  "feeds": [
@@ -328,12 +328,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-24T11:44+00:00",
+   "at": "2026-12-24T12:19+00:00",
    "followers": 2
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-24T06:42+00:00",
+   "at": "2026-12-24T11:45+00:00",
    "note": "à jour"
   },
   "post": {
