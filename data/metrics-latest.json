@@ -1,60 +1,59 @@
 {
- "date": "2026-12-23",
- "generated": "2026-12-23T12:10+00:00",
- "generated_fr": "23 déc. 2026 · 13 h 10",
+ "date": "2026-12-24",
+ "generated": "2026-12-24T06:41+00:00",
+ "generated_fr": "24 déc. 2026 · 7 h 41",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 120
+   "n": 121
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 21
+   "n": 23
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 3
+   "n": 1
   },
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 2
+   "n": 3
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 23
+   "n": 20
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 14
+   "n": 15
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 5
+   "n": 4
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 12
+   "n": 13
   }
  ],
  "sources": {
-  "Le Monde · International": 47,
-  "RFI": 46,
-  "France 24": 54,
-  "Le Monde · Sciences": 6,
-  "Le Monde · Économie": 22,
-  "Le Monde · Planète": 11,
-  "Le Monde · Pixels": 11,
-  "ONU Info": 2,
-  "Réserve fédérale": 1
+  "RFI": 47,
+  "Le Monde · International": 44,
+  "Le Monde · Économie": 19,
+  "Le Monde · Planète": 15,
+  "Le Monde · Sciences": 7,
+  "Le Monde · Pixels": 14,
+  "France 24": 52,
+  "ONU Info": 2
  },
  "feeds": [
   {
@@ -65,12 +64,12 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 23
+   "n": 24
   },
   {
    "name": "ONU Info",
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "n": 0
   },
   {
    "name": "Le Monde · International",
@@ -115,7 +114,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-11-23": 0,
    "2026-11-24": 0,
    "2026-11-25": 0,
    "2026-11-26": 0,
@@ -146,7 +144,8 @@
    "2026-12-21": 26,
    "2026-12-22": 12,
    "2026-12-23": 0,
-   "2026-12-24": 0
+   "2026-12-24": 0,
+   "2026-12-25": 0
   },
   "pages": [
    {
@@ -293,7 +292,8 @@
   "followers": {
    "2026-12-21": 0,
    "2026-12-22": 2,
-   "2026-12-23": 2
+   "2026-12-23": 2,
+   "2026-12-24": 2
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
@@ -308,12 +308,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-23T12:10+00:00",
+   "at": "2026-12-24T06:41+00:00",
    "followers": 2
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-23T11:40+00:00",
+   "at": "2026-12-23T12:11+00:00",
    "note": "à jour"
   },
   "post": {
@@ -406,6 +406,11 @@
    "p": 2,
    "k": "légal",
    "t": "Compléter l'identité de l'éditeur (nom, adresse) dans config.json : obligatoire dès le premier don reçu sur Ko-fi."
+  },
+  {
+   "p": 2,
+   "k": "contenu",
+   "t": "Flux en panne : ONU Info. Vérifier l'adresse ou le remplacer."
   },
   {
    "p": 2,

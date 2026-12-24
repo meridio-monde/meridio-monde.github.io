@@ -1,6 +1,461 @@
 {
- "updated": "2026-12-23T12:10+00:00",
+ "updated": "2026-12-24T06:41+00:00",
  "items": [
+  {
+   "t": "Liban: le Hezbollah intensifie les blocages à Beyrouth et promet de poursuivre la mobilisation",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261224-liban-le-hezbollah-intensifie-les-blocages-%C3%A0-beyrouth-et-promet-de-poursuivre-la-mobilisation",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-24T06:22+00:00"
+  },
+  {
+   "t": "EN DIRECT, guerre en Ukraine : une première nuit de trêve de Noël saluée par Donald Trump comme « une étape importante vers la paix »",
+   "u": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-une-premiere-nuit-de-treve-de-noel-saluee-par-donald-trump-comme-une-etape-importante-vers-la-paix_6823647_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-24T05:02+00:00"
+  },
+  {
+   "t": "Mélange des genres, conflit d’intérêts, enrichissement personnel : les bonnes affaires de la famille Trump sous surveillance à la veille de Noël",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-24T05:00+00:00"
+  },
+  {
+   "t": "Quand le transporteur de lingots d’or censé livrer en main propre dépose le colis dans la boîte aux lettres",
+   "u": "https://www.lemonde.fr/argent/article/2026/12/24/quand-le-transporteur-de-lingots-d-or-cense-livrer-en-main-propre-depose-le-colis-dans-la-boite-aux-lettres_6825042_1657007.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-24T05:00+00:00"
+  },
+  {
+   "t": "Episode El Niño : « On va vers un état de fusion permanent entre la crise climatique et toutes les autres crises »",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/24/episode-el-nino-on-va-vers-un-etat-de-fusion-permanent-entre-la-crise-climatique-et-toutes-les-autres-crises_6825041_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-24T05:00+00:00"
+  },
+  {
+   "t": "L’appétit des puissances spatiales menace la Lune, pourtant un bien commun de l’humanité",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/24/l-appetit-des-puissances-spatiales-menace-la-lune-pourtant-un-bien-commun-de-l-humanite_6825047_3232.html",
+   "s": "Le Monde · Sciences",
+   "r": "sciences",
+   "d": "2026-12-24T05:00+00:00"
+  },
+  {
+   "t": "« La première chose que j’ai voulu faire, c’est partir en courant. Mais on s’est endettés, on ne peut pas partir. Et puis, qui voudrait d’un jardin pollué ? » : à Toulouse, le plomb empoisonne la vie d’un quartier",
+   "u": "https://www.lemonde.fr/m-le-mag/article/2026/12/24/la-premiere-chose-que-j-ai-voulu-faire-c-est-partir-en-courant-mais-on-s-est-endettes-on-ne-peut-pas-partir-et-puis-qui-voudrait-d-un-jardin-pollue-a-toulouse-le-plomb-empoisonne-la-vie-d-un-quartier_6825040_4500055.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-24T04:45+00:00"
+  },
+  {
+   "t": "En Ukraine, sous couvert de « trêve de Noël », la Russie intensifie son pilonnage de Zaporijia",
+   "u": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-24T04:30+00:00"
+  },
+  {
+   "t": "Au Venezuela, six mois après les séismes, des bénévoles toujours à la recherche des corps perdus de La Guaira : « Je laisserai de la place à la douleur après ma mission »",
+   "u": "https://www.lemonde.fr/international/article/2026/12/24/au-venezuela-six-mois-apres-les-seismes-des-benevoles-toujours-a-la-recherche-des-corps-perdus-de-la-guaira-je-laisserai-de-la-place-a-la-douleur-apres-ma-mission_6825035_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-24T04:00+00:00"
+  },
+  {
+   "t": "« Trump, le début de la fin » (4/7) : les seigneurs de la tech, une oligarchie au pouvoir",
+   "u": "https://www.lemonde.fr/podcasts/article/2026/12/24/trump-le-debut-de-la-fin-4-7-les-seigneurs-de-la-tech-une-oligarchie-au-pouvoir_6825034_5463015.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-24T04:00+00:00"
+  },
+  {
+   "t": "Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-24T04:00+00:00"
+  },
+  {
+   "t": "IA : un audit évoque des dérapages de plus en plus difficiles à détecter des modèles de pointe d’Anthropic",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/24/ia-un-audit-evoque-des-derapages-de-plus-en-plus-difficiles-a-detecter-des-modeles-de-pointe-d-anthropic_6825032_4408996.html",
+   "s": "Le Monde · Pixels",
+   "r": "technologie",
+   "d": "2026-12-24T03:51+00:00"
+  },
+  {
+   "t": "Chine: une explosion dans une usine chimique entraîne l'évacuation de plusieurs localités",
+   "u": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-une-explosion-dans-une-usine-chimique-entra%C3%AEne-l-%C3%A9vacuation-de-plusieurs-localit%C3%A9s",
+   "s": "RFI",
+   "r": "entreprises",
+   "d": "2026-12-24T03:43+00:00"
+  },
+  {
+   "t": "Sénégal: l'accord avec le FMI rassure Abidjan, mais les défis économiques restent nombreux",
+   "u": "https://www.rfi.fr/fr/afrique/20261224-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-rassure-abidjan-mais-les-d%C3%A9fis-%C3%A9conomiques-restent-nombreux",
+   "s": "RFI",
+   "r": "macroeconomie",
+   "d": "2026-12-24T03:39+00:00"
+  },
+  {
+   "t": "L'Irak dépêche une commission à Téhéran après de nouvelles attaques contre des pétroliers",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261224-l-irak-d%C3%A9p%C3%AAche-une-commission-%C3%A0-t%C3%A9h%C3%A9ran-apr%C3%A8s-de-nouvelles-attaques-contre-des-p%C3%A9troliers",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-24T03:39+00:00"
+  },
+  {
+   "t": "Chine: un rapport dénonce le transfert forcé de centaines de milliers d'agriculteurs tibétains",
+   "u": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-un-rapport-d%C3%A9nonce-le-transfert-forc%C3%A9-de-centaines-de-milliers-d-agriculteurs-tib%C3%A9tains",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-24T03:39+00:00"
+  },
+  {
+   "t": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
+   "u": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-24T01:26+00:00"
+  },
+  {
+   "t": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
+   "u": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-un-troisi%C3%A8me-sommet-de-l-aes-entre-renforcement-de-la-coop%C3%A9ration-et-bronca-pour-l-europe",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-24T00:24+00:00"
+  },
+  {
+   "t": "RER B : le trafic restera partiellement interrompu jusqu’à la fin de la semaine après l’incendie à Massy-Palaiseau",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/24/rer-b-le-trafic-restera-partiellement-interrompu-jusqu-a-la-fin-de-la-semaine-apres-l-incendie-a-massy-palaiseau_6824932_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-23T23:33+00:00"
+  },
+  {
+   "t": "Cisjordanie occupée: à Taybeh, les chrétiens dans la peur d'une nouvelle attaque de colons",
+   "u": "https://www.rfi.fr/fr/podcasts/reportage-international/20261223-cisjordanie-occup%C3%A9e-%C3%A0-taybeh-les-chr%C3%A9tiens-dans-la-peur-d-une-nouvelle-attaque-de-colons",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T23:10+00:00"
+  },
+  {
+   "t": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+   "u": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-23T22:42+00:00"
+  },
+  {
+   "t": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+   "u": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+   "s": "Le Monde · International",
+   "r": "macroeconomie",
+   "d": "2026-12-23T22:29+00:00"
+  },
+  {
+   "t": "Des produits incontournables des repas de Noël menacés par le changement climatique",
+   "u": "https://www.rfi.fr/fr/environnement/20261223-des-produits-incontournables-des-repas-de-no%C3%ABl-menac%C3%A9s-par-le-changement-climatique",
+   "s": "RFI",
+   "r": "energie-climat",
+   "d": "2026-12-23T22:21+00:00"
+  },
+  {
+   "t": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+   "u": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+   "s": "France 24",
+   "r": "macroeconomie",
+   "d": "2026-12-23T22:07+00:00"
+  },
+  {
+   "t": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+   "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+   "s": "France 24",
+   "r": "sciences",
+   "d": "2026-12-23T21:44+00:00"
+  },
+  {
+   "t": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
+   "u": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
+   "s": "RFI",
+   "r": "macroeconomie",
+   "d": "2026-12-23T21:13+00:00"
+  },
+  {
+   "t": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+   "u": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-23T21:09+00:00"
+  },
+  {
+   "t": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+   "u": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-23T21:04+00:00"
+  },
+  {
+   "t": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
+   "u": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T20:38+00:00"
+  },
+  {
+   "t": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-23T20:29+00:00"
+  },
+  {
+   "t": "Bangladesh: l'ex-Première ministre Sheikh Hasina annonce prévoir son retour dans le pays samedi",
+   "u": "https://www.rfi.fr/fr/asie-pacifique/20261223-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-annonce-pr%C3%A9voir-son-retour-dans-le-pays-samedi",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T19:02+00:00"
+  },
+  {
+   "t": "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
+   "u": "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html",
+   "s": "Le Monde · Pixels",
+   "r": "societe",
+   "d": "2026-12-23T19:00+00:00"
+  },
+  {
+   "t": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
+   "u": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-23T18:58+00:00"
+  },
+  {
+   "t": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
+   "u": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-23T18:50+00:00"
+  },
+  {
+   "t": "Le projet d’avis portant dérogation d’usage d’un insecticide « tueur d’abeilles » suscite la controverse",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-23T18:29+00:00"
+  },
+  {
+   "t": "Ce qu’il faut retenir de la première rencontre entre Donald Trump et Gadi Eisenkot, le nouveau premier ministre israélien",
+   "u": "https://www.lemonde.fr/international/video/2026/12/23/ce-qu-il-faut-retenir-de-la-premiere-rencontre-entre-donald-trump-et-gadi-eisenkot-le-nouveau-premier-ministre-israelien_6824915_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-23T18:26+00:00"
+  },
+  {
+   "t": "Malawi : les mines artisanales, nouvel espoir de l'économie",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-les-mines-artisanales-nouvel-espoir-de-l-%C3%A9conomie",
+   "s": "France 24",
+   "r": "macroeconomie",
+   "d": "2026-12-23T18:23+00:00"
+  },
+  {
+   "t": "En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
+   "u": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-23T18:23+00:00"
+  },
+  {
+   "t": "Au Bangladesh, Sheikh Hasina, ex-première ministre condamnée à mort par contumace, prévoit de faire son retour samedi",
+   "u": "https://www.lemonde.fr/international/article/2026/12/23/bangladesh-sheikh-hasina-ex-premiere-ministre-condamnee-a-mort-par-contumace-prevoit-de-faire-son-retour-samedi-dans-le-pays-en-proie-a-des-violentes-tensions_6824913_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-23T18:09+00:00"
+  },
+  {
+   "t": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
+   "u": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+   "s": "Le Monde · Économie",
+   "r": "geopolitique",
+   "d": "2026-12-23T18:00+00:00"
+  },
+  {
+   "t": "En Grèce, le procès du « Predatorgate » se poursuit et fragilise encore le gouvernement",
+   "u": "https://www.lemonde.fr/international/article/2026/12/23/en-grece-le-proces-du-predatorgate-se-poursuit-et-fragilise-encore-le-gouvernement_6824910_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-23T17:55+00:00"
+  },
+  {
+   "t": "Serbie: le mouvement étudiant désigne l'économiste Dejan Soskic comme Premier ministre",
+   "u": "https://www.rfi.fr/fr/europe/20261223-serbie-le-mouvement-%C3%A9tudiant-d%C3%A9signe-l-%C3%A9conomiste-dejan-soskic-comme-premier-ministre",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T17:44+00:00"
+  },
+  {
+   "t": "RD Congo : des centaines de personnes exposées à la radioactivité des mines",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261223-rd-congo-des-centaines-de-personnes-expos%C3%A9es-%C3%A0-la-radioactivit%C3%A9-des-mines",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-23T17:39+00:00"
+  },
+  {
+   "t": "Dans le nord de la Grèce, découverte d'une mosaïque majeure datant du IVe siècle avant J.-C.",
+   "u": "https://www.rfi.fr/fr/europe/20261223-dans-le-nord-de-la-gr%C3%A8ce-d%C3%A9couverte-d-une-mosa%C3%AFque-majeure-datant-du-ive-si%C3%A8cle-avant-j-c",
+   "s": "RFI",
+   "r": "sciences",
+   "d": "2026-12-23T17:29+00:00"
+  },
+  {
+   "t": "En Inde, les mineurs paient le prix fort de l'essor du charbon",
+   "u": "https://www.france24.com/fr/asie-pacifique/20261223-inde-mineurs-paient-prix-fort-essor-charbon-chinakuri-catastrophe-explosion-travail",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-23T17:22+00:00"
+  },
+  {
+   "t": "Après la rencontre Trump-Eisenkot, Washington optimiste sur la relance du dialogue entre la Syrie et Israël",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261223-apr%C3%A8s-la-rencontre-trump-eisenkot-washington-optimiste-sur-la-relance-du-dialogue-entre-la-syrie-et-isra%C3%ABl",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T17:18+00:00"
+  },
+  {
+   "t": "Sud Liban : pourquoi le retrait de la Finul inquiète-t-il autant ?",
+   "u": "https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-23T17:05+00:00"
+  },
+  {
+   "t": "Juge qui se récuse, avocats poursuivis pour corruption : l’affaire Kemi Seba s’enlise en Afrique du Sud",
+   "u": "https://www.lemonde.fr/afrique/article/2026/12/23/juge-qui-se-recuse-avocats-poursuivis-pour-corruption-l-affaire-kemi-seba-s-enlise-en-afrique-du-sud_6824906_3212.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-23T17:00+00:00"
+  },
+  {
+   "t": "Au Paraguay, 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/23/paraguay-24-morts-et-160-000-personnes-touchees-par-les-intemperies-liees-a-el-nino_6824904_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-23T16:54+00:00"
+  },
+  {
+   "t": "L’UE et Israël s’accordent sur une feuille de route pour relancer leur coopération",
+   "u": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/23/l-ue-et-israel-s-accordent-sur-une-feuille-de-route-pour-relancer-leur-cooperation_6824901_6325529.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-23T16:34+00:00"
+  },
+  {
+   "t": "Piratage de la Commission de la carte de presse : un homme de 19 ans interpellé à Tours",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html",
+   "s": "Le Monde · Pixels",
+   "r": "technologie",
+   "d": "2026-12-23T16:21+00:00"
+  },
+  {
+   "t": "Finlande: l'armée de l'air annonce avoir abattu un «objet volant» en provenance de Russie",
+   "u": "https://www.rfi.fr/fr/europe/20261223-finlande-l-arm%C3%A9e-de-l-air-annonce-avoir-abattu-un-objet-volant-en-provenance-de-russie",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T16:00+00:00"
+  },
+  {
+   "t": "Une superlune sera visible cette nuit en France : nos explications sur les différents « types » de lune qui existent",
+   "u": "https://www.lemonde.fr/sciences/article/2026/12/23/superlune-lune-bleue-lune-de-sang-quelles-sont-les-differences-entre-tous-ces-types-de-pleine-lune_6655920_1650685.html",
+   "s": "Le Monde · Sciences",
+   "r": "sciences",
+   "d": "2026-12-23T16:00+00:00"
+  },
+  {
+   "t": "La Russie pilonne l'Ukraine juste avant la trêve de Noël",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261223-la-russie-pilonne-l-ukraine-juste-avant-la-tr%C3%AAve-de-no%C3%ABl",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-23T15:55+00:00"
+  },
+  {
+   "t": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-des-ukrainiens-se-r%C3%A9fugient-dans-le-m%C3%A9tro-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-23T15:52+00:00"
+  },
+  {
+   "t": "Le nord-ouest des États-Unis sous la neige",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261223-le-nord-ouest-des-%C3%A9tats-unis-sous-la-neige",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-23T15:33+00:00"
+  },
+  {
+   "t": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+   "u": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T15:09+00:00"
+  },
+  {
+   "t": "Ouigo Train classique, l’arme ultra-low cost de la SNCF pour arracher des clients à la voiture et aux voyages en bus",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-23T15:00+00:00"
+  },
+  {
+   "t": "\"Ils veulent effacer notre mémoire\" : la Russie détruit des navires du XVIIIe siècle en Ukraine",
+   "u": "https://www.france24.com/fr/europe/20261223-effacer-m%C3%A9moire-russie-d%C3%A9truit-navires-xviiie-siecle-ukraine-unesco-patrimoine",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-23T14:56+00:00"
+  },
+  {
+   "t": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-23T14:51+00:00"
+  },
+  {
+   "t": "France: Laurent Nuñez demande aux préfets de renforcer la sécurité pendant les fêtes",
+   "u": "https://www.rfi.fr/fr/france/20261223-france-laurent-nu%C3%B1ez-demande-aux-pr%C3%A9fets-de-renforcer-la-s%C3%A9curit%C3%A9-pendant-les-f%C3%AAtes",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T14:44+00:00"
+  },
+  {
+   "t": "Philippines: l'ancien humoriste Vicente Sotto confirmé vice-président après la destitution de Sara Duterte",
+   "u": "https://www.rfi.fr/fr/asie-pacifique/20261223-philippines-l-ancien-humoriste-vicente-sotto-confirm%C3%A9-vice-pr%C3%A9sident-apr%C3%A8s-la-destitution-de-sara-duterte",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T13:51+00:00"
+  },
+  {
+   "t": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "geopolitique",
+   "d": "2026-12-23T13:00+00:00"
+  },
+  {
+   "t": "Pourquoi le Bangladesh plonge-t-il de nouveau dans une spirale de violences politiques?",
+   "u": "https://www.rfi.fr/fr/asie-pacifique/20261223-pourquoi-le-bangladesh-plonge-t-il-de-nouveau-dans-une-spirale-de-violences-politiques",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-23T12:51+00:00"
+  },
+  {
+   "t": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+   "s": "Le Monde · Économie",
+   "r": "technologie",
+   "d": "2026-12-23T12:30+00:00"
+  },
   {
    "t": "Ebola : le Kenya déclare la fin de la première épidémie du virus sur son sol",
    "u": "https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html",
@@ -114,10 +569,10 @@
    "d": "2026-12-23T09:41+00:00"
   },
   {
-   "t": "Ukraine: frappes russes meurtrières et Kiev privée d'électricité à la veille de la trêve de Noël",
+   "t": "Ukraine: à Kiev, des bombardements meurtriers avant l'entrée en vigueur de la trêve",
    "u": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
    "s": "RFI",
-   "r": "energie-climat",
+   "r": "geopolitique",
    "d": "2026-12-23T09:22+00:00"
   },
   {
@@ -275,17 +730,17 @@
    "d": "2026-12-23T05:00+00:00"
   },
   {
-   "t": "Entre Gadi Eisenkot, le chef du gouvernement israélien, et Donald Trump, un premier terrain d’entente",
-   "u": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-23T04:30+00:00"
-  },
-  {
    "t": "Noël et Nouvel An : anticiper ses virements pour éviter les mauvaises surprises",
    "u": "https://www.lemonde.fr/argent/article/2026/12/23/noel-et-nouvel-an-anticiper-ses-virements-pour-eviter-les-mauvaises-surprises_6824833_1657007.html",
    "s": "Le Monde · Économie",
    "r": "macroeconomie",
+   "d": "2026-12-23T04:30+00:00"
+  },
+  {
+   "t": "Entre Gadi Eisenkot, le chef du gouvernement israélien, et Donald Trump, un premier terrain d’entente",
+   "u": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
    "d": "2026-12-23T04:30+00:00"
   },
   {
@@ -669,7 +1124,7 @@
   {
    "t": "Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge",
    "u": "https://www.lemonde.fr/economie/article/2026/12/22/dans-les-data-centers-d-ovhcloud-la-greve-pour-les-salaires-s-etend-a-la-contestation-des-conditions-de-travail-degradees_6824522_3234.html",
-   "s": "Le Monde · Économie",
+   "s": "Le Monde · Pixels",
    "r": "macroeconomie",
    "d": "2026-12-22T15:25+00:00"
   },
@@ -709,17 +1164,17 @@
    "d": "2026-12-22T14:06+00:00"
   },
   {
+   "t": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+   "s": "Le Monde · Pixels",
+   "r": "technologie",
+   "d": "2026-12-22T14:00+00:00"
+  },
+  {
    "t": "Les vélos anglais Brompton ciblés par les contrefaçons asiatiques",
    "u": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html",
    "s": "Le Monde · Économie",
    "r": "macroeconomie",
-   "d": "2026-12-22T14:00+00:00"
-  },
-  {
-   "t": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "technologie",
    "d": "2026-12-22T14:00+00:00"
   },
   {
@@ -858,7 +1313,7 @@
   {
    "t": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa souveraineté",
    "u": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
-   "s": "Le Monde · Économie",
+   "s": "Le Monde · Pixels",
    "r": "technologie",
    "d": "2026-12-22T11:38+00:00"
   },
@@ -877,10 +1332,10 @@
    "d": "2026-12-22T11:30+00:00"
   },
   {
-   "t": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
+   "t": "El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
    "u": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
    "s": "Le Monde · Planète",
-   "r": "energie-climat",
+   "r": "geopolitique",
    "d": "2026-12-22T11:24+00:00"
   },
   {
@@ -942,513 +1397,58 @@
   {
    "t": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
    "u": "https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html",
-   "s": "Le Monde · Économie",
+   "s": "Le Monde · Pixels",
    "r": "technologie",
    "d": "2026-12-22T09:55+00:00"
-  },
-  {
-   "t": "L’Ukraine doit gagner la guerre avec le soutien de l’Europe",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/22/l-ukraine-doit-gagner-la-guerre-avec-le-soutien-de-l-europe_6824483_3232.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T09:45+00:00"
-  },
-  {
-   "t": "Guerre en Ukraine : dans les ateliers où l’armée ukrainienne transforme ses blindés en « hérissons » antidrones",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/guerre-en-ukraine-dans-les-ateliers-ou-l-armee-ukrainienne-transforme-ses-blindes-en-herissons-antidrones_6824482_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T09:30+00:00"
-  },
-  {
-   "t": "Gadi Eisenkot face à Donald Trump: reconstruire la relation spéciale entre Israël et Washington",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-22T09:13+00:00"
-  },
-  {
-   "t": "Après l'explosion en Serbie, l'Europe face à un déficit de production d'explosifs",
-   "u": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261222-explosion-serbie-dependance-europe-explosifs-tnt",
-   "s": "RFI",
-   "r": "macroeconomie",
-   "d": "2026-12-22T09:00+00:00"
-  },
-  {
-   "t": "EN DIRECT, guerre en Ukraine : la Russie a lancé plus de 750 frappes sur la région de Zaporijia lundi, selon les autorités ukrainiennes",
-   "u": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-a-lance-plus-de-750-frappes-sur-la-region-de-zaporijia-lundi-selon-les-autorites-ukrainiennes_6823647_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T08:41+00:00"
-  },
-  {
-   "t": "Égypte: découverte d'une tombe liée à la famille de Ramsès II",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261222-%C3%A9gypte-d%C3%A9couverte-d-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii",
-   "s": "RFI",
-   "r": "sciences",
-   "d": "2026-12-22T08:39+00:00"
-  },
-  {
-   "t": "Chute des recettes pétrolières, pénuries de gaz : l'impasse budgétaire de l'Iran",
-   "u": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261222-chute-des-recettes-p%C3%A9troli%C3%A8res-p%C3%A9nuries-de-gaz-l-impasse-budg%C3%A9taire-de-l-iran",
-   "s": "France 24",
-   "r": "energie-climat",
-   "d": "2026-12-22T08:19+00:00"
-  },
-  {
-   "t": "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-22T08:00+00:00"
-  },
-  {
-   "t": "VIDEO Liban : le dernier Noël des troupes d’Emmanuel Macron avec les soldats de la Finul",
-   "u": "https://www.lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T08:00+00:00"
-  },
-  {
-   "t": "Liban : Emmanuel Macron à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T07:52+00:00"
-  },
-  {
-   "t": "De Kant au code : que font des philosophes dans les entreprises d’IA ?",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/22/de-kant-au-code-que-font-des-philosophes-dans-les-entreprises-d-ia_6824473_3232.html",
-   "s": "Le Monde · Économie",
-   "r": "technologie",
-   "d": "2026-12-22T07:00+00:00"
-  },
-  {
-   "t": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-22T07:00+00:00"
-  },
-  {
-   "t": "Davide Faranda, climatologue: «On ne fait pas le lien entre le climat et les colères sociales»",
-   "u": "https://www.rfi.fr/fr/environnement/20261222-davide-faranda-climatologue-on-ne-fait-pas-le-lien-entre-le-climat-et-les-col%C3%A8res-sociales",
-   "s": "RFI",
-   "r": "energie-climat",
-   "d": "2026-12-22T06:58+00:00"
-  },
-  {
-   "t": "Expulsés par Trump vers la Centrafrique : le \"cauchemar\" sans fin des Latino-Américains",
-   "u": "https://www.france24.com/fr/afrique/20261222-expuls%C3%A9s-par-trump-vers-la-centrafrique-le-cauchemar-sans-fin-des-latino-am%C3%A9ricains",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T06:55+00:00"
-  },
-  {
-   "t": "États-Unis: à l'AmericaFest, John McEntee se pose en relève du trumpisme",
-   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-%C3%A9tats-unis-%C3%A0-l-americafest-john-mcentee-se-pose-en-rel%C3%A8ve-du-trumpisme",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-22T06:27+00:00"
-  },
-  {
-   "t": "Côte d'Ivoire: avec l'annulation de l'élection de Tidjane Thiam, le PDCI «traverse une zone de turbulences»",
-   "u": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261222-c%C3%B4te-d-ivoire-avec-l-annulation-de-l-%C3%A9lection-de-tidjane-thiam-le-pdci-traverse-une-zone-de-turbulences",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-22T06:19+00:00"
-  },
-  {
-   "t": "\"On plaisante sur le fait de mourir en dansant\" : à Kiev, la techno aide Daryna à vivre avec la guerre",
-   "u": "https://www.france24.com/fr/europe/20261222-ukraine-guerre-russie-techno-kiev-mourir-dansant-daryna-rave",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T06:19+00:00"
-  },
-  {
-   "t": "SpaceX récupère le premier étage de Starship, et attend le retour du vaisseau",
-   "u": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-franchit-une-etape-historique-en-recuperant-le-premier-etage-de-sa-fusee-dont-elle-attend-a-present-le-retour_6824470_1650684.html",
-   "s": "Le Monde · Sciences",
-   "r": "sciences",
-   "d": "2026-12-22T06:06+00:00"
-  },
-  {
-   "t": "Moyen-Orient et Afrique du Nord: en 2026, les conflits servent-ils de prétexte pour faire taire les critiques?",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261222-moyen-orient-et-afrique-du-nord-en-2026-les-conflits-servent-ils-de-pr%C3%A9texte-pour-faire-taire-les-critiques",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-22T06:05+00:00"
-  },
-  {
-   "t": "Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T05:27+00:00"
-  },
-  {
-   "t": "Procès Maradona : la justice rend son verdict sur les responsabilités dans la mort du \"Pibe de oro\"",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261222-proc%C3%A8s-maradona-la-justice-rend-son-verdict-sur-les-responsabilit%C3%A9s-dans-la-mort-du-pibe-de-oro",
-   "s": "France 24",
-   "r": "societe",
-   "d": "2026-12-22T05:13+00:00"
-  },
-  {
-   "t": "« Des chefs qui ne savent ni écouter leur équipe ni donner envie de travailler » : la désillusion des jeunes actifs devant l’incompétence de leur manageur",
-   "u": "https://www.lemonde.fr/campus/article/2026/12/22/des-chefs-qui-ne-savent-ni-ecouter-leur-equipe-ni-donner-envie-de-travailler-la-desillusion-des-jeunes-actifs-devant-l-incompetence-de-leur-manageur_6824410_4401467.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-22T05:00+00:00"
-  },
-  {
-   "t": "Epargne-retraite : le PER, une protection en cas d’accident de la vie",
-   "u": "https://www.lemonde.fr/argent/article/2026/12/22/epargne-retraite-le-per-une-protection-en-cas-d-accident-de-la-vie_6824408_1657007.html",
-   "s": "Le Monde · Économie",
-   "r": "marches",
-   "d": "2026-12-22T05:00+00:00"
-  },
-  {
-   "t": "Cuba, exsangue économiquement, vit sous la menace d’une intervention militaire américaine",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T05:00+00:00"
-  },
-  {
-   "t": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T05:00+00:00"
-  },
-  {
-   "t": "\"Dune\" en Chine : \"pourquoi flatter un dirigeant qui a peur d'un moine ?\"",
-   "u": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261222-dune-en-chine-pourquoi-flatter-un-dirigeant-qui-a-peur-d-un-moine",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T04:53+00:00"
-  },
-  {
-   "t": "Course à la Maison Blanche : Marco Rubio laisse planer le doute sur sa candidature à l’investiture républicaine pour 2028",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/course-a-la-maison-blanche-marco-rubio-laisse-planer-le-doute-sur-sa-candidature-a-l-investiture-republicaine-pour-2028_6824338_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T04:31+00:00"
-  },
-  {
-   "t": "En Indonésie, une saison d’incendies hors norme, amplifiés par El Niño, aux lourdes conséquences sanitaires",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "geopolitique",
-   "d": "2026-12-22T04:00+00:00"
-  },
-  {
-   "t": "Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie",
-   "u": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-22T04:00+00:00"
-  },
-  {
-   "t": "SkinnyTok : derrière la panique autour du hashtag, « un effet de loupe médiatique » et politique",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/22/skinnytok-derriere-la-panique-autour-du-hashtag-un-effet-de-loupe-mediatique-et-politique_6824307_4408996.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-22T04:00+00:00"
-  },
-  {
-   "t": "« Trump, le début de la fin » (2/7) : le grotesque au pouvoir",
-   "u": "https://www.lemonde.fr/podcasts/article/2026/12/22/trump-le-debut-de-la-fin-2-7-le-grotesque-au-pouvoir_6824309_5463015.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T04:00+00:00"
-  },
-  {
-   "t": "Grand âge : les départements bénéficiaires de trois réformes, dont l’une sur le financement des Ehpad",
-   "u": "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-22T04:00+00:00"
-  },
-  {
-   "t": "Emmanuel Macron attendu à Beyrouth pour soutenir le président libanais",
-   "u": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T03:15+00:00"
-  },
-  {
-   "t": "Le « chèque éducation », vanté par David Lisnard, en partie responsable de la ségrégation scolaire en Suède",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/le-cheque-education-vante-par-david-lisnard-en-partie-responsable-de-la-segregation-scolaire-en-suede_6824239_3210.html",
-   "s": "Le Monde · International",
-   "r": "societe",
-   "d": "2026-12-22T02:30+00:00"
-  },
-  {
-   "t": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
-   "u": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
-   "s": "RFI",
-   "r": "macroeconomie",
-   "d": "2026-12-22T02:20+00:00"
-  },
-  {
-   "t": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-22T01:00+00:00"
-  },
-  {
-   "t": "Kim Jong-un promet de renforcer les forces nucléaires de la Corée du Nord",
-   "u": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T00:39+00:00"
-  },
-  {
-   "t": "Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
-   "u": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T00:00+00:00"
-  },
-  {
-   "t": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
-   "u": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure",
-   "s": "RFI",
-   "r": "technologie",
-   "d": "2026-12-21T23:29+00:00"
-  },
-  {
-   "t": "EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre le territoire ukrainien, selon Volodymyr Zelensky",
-   "u": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T23:28+00:00"
-  },
-  {
-   "t": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-21T23:09+00:00"
-  },
-  {
-   "t": "Dans le sud du Liban, la Finul s'apprête à se retirer malgré la poursuite des bombardements israéliens",
-   "u": "https://www.rfi.fr/fr/podcasts/reportage-international/20261221-dans-le-sud-du-liban-la-finul-s-appr%C3%AAte-%C3%A0-se-retirer-malgr%C3%A9-la-poursuite-des-bombardements-isra%C3%A9liens",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-21T23:00+00:00"
-  },
-  {
-   "t": "Pour ses 30 ans, la Bourse ouest-africaine veut s'ouvrir davantage au privé",
-   "u": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261221-pour-ses-30-ans-la-bourse-ouest-africaine-veut-s-ouvrir-davantage-au-priv%C3%A9",
-   "s": "RFI",
-   "r": "marches",
-   "d": "2026-12-21T23:00+00:00"
-  },
-  {
-   "t": "Pologne: quatre hommes soupçonnés d'actes de sabotage pour le compte de la Russie arrêtés",
-   "u": "https://www.rfi.fr/fr/europe/20261221-pologne-quatre-hommes-soup%C3%A7onn%C3%A9s-d-actes-de-sabotage-pour-le-compte-de-la-russie-arr%C3%AAt%C3%A9s",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-21T22:57+00:00"
-  },
-  {
-   "t": "Le fils du maréchal Haftar, nouveau chef militaire de l'est de la Libye",
-   "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-21T22:04+00:00"
-  },
-  {
-   "t": "ONU : Catherine Pollard proposée pour assurer l’intérim d’Antonio Guterres",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T21:58+00:00"
-  },
-  {
-   "t": "Nigeria: 27 morts dans une fusillade entre des «bandits» et une milice d'autodéfense",
-   "u": "https://www.rfi.fr/fr/afrique/20261221-nigeria-27-morts-dans-une-fusillade-entre-des-bandits-et-une-milice-d-autod%C3%A9fense",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-21T21:51+00:00"
-  },
-  {
-   "t": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
-   "u": "https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-21T21:48+00:00"
-  },
-  {
-   "t": "La fusée Starship de SpaceX décolle pour tenter de rattraper ses deux étages",
-   "u": "https://www.france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages",
-   "s": "France 24",
-   "r": "sciences",
-   "d": "2026-12-21T21:37+00:00"
-  },
-  {
-   "t": "ONU : la Guyanienne Catherine Pollard désignée pour assurer la présidence par intérim",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-21T21:19+00:00"
-  },
-  {
-   "t": "Irak: un chef des Kataëb Hezbollah et trois Iraniens tués dans une frappe dans le sud du pays",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261221-irak-un-chef-des-kata%C3%ABb-hezbollah-et-trois-iraniens-tu%C3%A9s-dans-une-frappe-dans-le-sud-du-pays",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-21T21:15+00:00"
-  },
-  {
-   "t": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
-   "u": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-   "s": "Réserve fédérale",
-   "r": "macroeconomie",
-   "d": "2026-12-21T21:00+00:00"
-  },
-  {
-   "t": "Groenland: «préparé à tous les scénarios», le Premier ministre a anticipé son éventuelle capture par les États-Unis",
-   "u": "https://www.rfi.fr/fr/europe/20261221-groenland-pr%C3%A9par%C3%A9-%C3%A0-tous-les-sc%C3%A9narios-le-premier-ministre-a-anticip%C3%A9-son-%C3%A9ventuelle-capture-par-les-%C3%A9tats-unis",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-21T20:29+00:00"
-  },
-  {
-   "t": "Explosion en Serbie : une enquête internationale pour redonner confiance dans la justice et en l'UE",
-   "u": "https://www.france24.com/fr/europe/20261221-explosion-serbie-enqu%C3%AAte-internationale-pour-redonner-confiance-justice-et-union-europeenne-ue-russie",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-21T20:02+00:00"
-  },
-  {
-   "t": "Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T19:47+00:00"
-  },
-  {
-   "t": "Un marché de Noël a-t-il été attaqué en France lors des manifestations du 19 décembre ?",
-   "u": "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-21T19:34+00:00"
-  },
-  {
-   "t": "Etats-Unis : J. D. Vance copieusement hué lors d’une convention de la jeunesse MAGA",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/etats-unis-j-d-vance-copieusement-hue-lors-d-une-convention-de-la-jeunesse-maga_6824132_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T19:30+00:00"
-  },
-  {
-   "t": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky annonce avoir approuvé de nouvelles opérations en territoire russe",
-   "u": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-volodymyr-zelensky-annonce-avoir-approuve-de-nouvelles-operations-en-territoire-russe_6823647_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T19:27+00:00"
-  },
-  {
-   "t": "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/21/l-ia-a-t-elle-une-influence-sur-les-campagnes-electorales-ce-que-nous-apprennent-les-elections-passees_6824129_4408996.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-21T19:00+00:00"
-  },
-  {
-   "t": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T18:50+00:00"
-  },
-  {
-   "t": "Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-21T18:35+00:00"
-  },
-  {
-   "t": "J.D. Vance hué en Arizona: qui sont les «groypers», ces ultra-radicaux qui parasitent le parti républicain?",
-   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261221-j-d-vance-hu%C3%A9-en-arizona-qui-sont-les-groypers-ces-ultra-radicaux-qui-parasitent-le-parti-r%C3%A9publicain",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-21T18:23+00:00"
-  },
-  {
-   "t": "Pénuries d'énergie en Iran: un troisième jour férié annoncé, la vie quotidienne des habitants perturbée",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261221-p%C3%A9nuries-d-%C3%A9nergie-en-iran-un-troisi%C3%A8me-jour-f%C3%A9ri%C3%A9-annonc%C3%A9-la-vie-quotidienne-des-habitants-perturb%C3%A9e",
-   "s": "RFI",
-   "r": "energie-climat",
-   "d": "2026-12-21T18:10+00:00"
-  },
-  {
-   "t": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-21T18:05+00:00"
-  },
-  {
-   "t": "Au Danemark, la réforme du service militaire, désormais obligatoire pour les femmes, n’a pas fait ses preuves",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-21T18:00+00:00"
   }
  ],
  "fx": {
   "CHF": {
-   "v": 0.9247,
-   "d": "2026-12-22"
+   "v": 0.9249,
+   "d": "2026-12-23"
   },
   "CNY": {
-   "v": 7.1692,
-   "d": "2026-12-22"
+   "v": 7.1575,
+   "d": "2026-12-23"
   },
   "GBP": {
-   "v": 0.83609,
-   "d": "2026-12-22"
+   "v": 0.8367,
+   "d": "2026-12-23"
   },
   "JPY": {
-   "v": 172.84,
-   "d": "2026-12-22"
+   "v": 172.73,
+   "d": "2026-12-23"
   },
   "USD": {
-   "v": 1.069,
-   "d": "2026-12-22"
+   "v": 1.0678,
+   "d": "2026-12-23"
   }
  },
  "rates": {
   "fed_haut": {
    "v": 4.25,
-   "d": "2026-12-22",
+   "d": "2026-12-23",
    "since": "2026-12-10"
   },
   "fed_bas": {
    "v": 4.0,
-   "d": "2026-12-22",
+   "d": "2026-12-23",
    "since": "2026-12-10"
   },
   "brent": {
-   "v": 83.33,
-   "d": "2026-12-15",
-   "since": "2026-12-15"
+   "v": 93.05,
+   "d": "2026-12-22",
+   "since": "2026-12-22"
   },
   "us10": {
    "v": 5.02,
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "since": "2026-12-21"
   },
   "bce": {
-   "v": 2.5,
-   "d": "2026-12-22",
-   "since": "2026-09-16"
+   "v": 2.75,
+   "d": "2026-12-23",
+   "since": "2026-12-23"
   }
  }
 }

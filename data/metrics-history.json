@@ -70,5 +70,23 @@
   },
   "visits_yesterday": 12,
   "visits_30d": 55
+ },
+ {
+  "date": "2026-12-24",
+  "items": 200,
+  "feeds_ok": 10,
+  "feeds": 11,
+  "rub": {
+   "geopolitique": 121,
+   "macroeconomie": 23,
+   "marches": 1,
+   "entreprises": 3,
+   "technologie": 20,
+   "energie-climat": 15,
+   "societe": 4,
+   "sciences": 13
+  },
+  "visits_yesterday": 0,
+  "visits_30d": 55
  }
 ]
