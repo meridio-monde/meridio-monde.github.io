@@ -344,6 +344,25 @@ def fmt_quiz(items, strat, ctx):
             "alts": [f"Quiz : {q['q']} " + " ; ".join(f"{'ABCD'[i]}, {o}" for i, o in enumerate(q["options"][:4]))]}
 
 
+def fmt_outil(items, strat, ctx):
+    """Un outil gratuit du site, avec un résultat calculé. Le moins récemment montré passe d'abord."""
+    import outils as o
+    fx = ctx["fil"].get("fx", {})
+    e = lambda v: o.eur(v).replace(o.NB, " ")
+    txt = {"quiz-economie": "Inflation, PIB, Bourse, dollar : 18 questions pour savoir où vous en êtes.\n\nLa réponse s'affiche tout de suite. Combien sur 18 ?",
+           "calcul-credit-immobilier": f"Emprunter 200 000 € sur 20 ans à 3,5 %, c'est {e(o.mensualite(200000, 20, 3.5))} par mois, hors assurance.\n\nEt pour votre projet ? Le calcul est gratuit et sans inscription.",
+           "pouvoir-achat": f"Avec 2 % d'inflation par an, 1 000 € n'achètent plus que l'équivalent de {e(1000 / 1.02 ** 10)} au bout de 10 ans.\n\nFaites le calcul avec votre somme ou votre salaire.",
+           "interets-composes": f"100 € par mois pendant 10 ans à 3 % par an donnent {e(o.epargne(0, 100, 3, 10))}, pour 12 000 € versés.\n\nChangez les chiffres pour voir votre cas.",
+           "combien-emprunter": f"Avec 1 000 € par mois pendant 20 ans à 3,5 %, on peut emprunter environ {e(round(o.capital(1000, 20, 3.5), -2))}, hors assurance.\n\nEt vous, combien ?"}
+    if "USD" in fx:
+        txt["convertisseur-euro"] = f"100 euros valent {dec(100 * fx['USD']['v'], 2)} dollars, au taux de la BCE du {date_fr(dt.date.fromisoformat(fx['USD']['d']))}.\n\nLe convertisseur fait aussi la livre, le franc suisse, le yen et le yuan."
+    seen = ctx["seen_pages"]
+    pid = min(txt, key=lambda k: max((i for i, p in enumerate(seen) if p == k + ".html"), default=-1))
+    return {"format": "outil", "rubric": "macroeconomie", "items": [], "link": f"{pid}.html", "cta": "Essayer", "bodies": [txt[pid], txt[pid].split("\n\n")[0]],
+            "card": {"title": o.OUTILS[pid][2].rsplit(" · ", 1)[0], "description": o.OUTILS[pid][3], "kicker": "Outil gratuit", "file": f"img/og/{pid}.jpg"},
+            "alt": f"Aperçu de l'outil : {o.OUTILS[pid][0]}"}
+
+
 def fmt_soutien(items, strat, ctx):
     if not ctx["cfg"].get("support", {}).get("kofi"):
         return None
@@ -362,7 +381,7 @@ def fmt_presentation(items, strat, ctx):
             "alts": ["Visuel de présentation Meridio : l'actualité du monde, en clair, chaque matin."]}
 
 
-FORMATS = {"essentiel": fmt_essentiel, "chiffre": fmt_chiffre, "explique": fmt_explique, "quiz": fmt_quiz,
+FORMATS = {"essentiel": fmt_essentiel, "chiffre": fmt_chiffre, "explique": fmt_explique, "quiz": fmt_quiz, "outil": fmt_outil,
            "article": fmt_article, "soutien": fmt_soutien, "presentation": fmt_presentation}
 
 
@@ -433,7 +452,7 @@ def make_plan(cfg, strat, history, day, forced=None, now=None):
     used = {u for p in recent for u in p.get("sources", [])}  # jamais deux fois le même article en 7 jours
     items = [it for it in fresh_items(fil, now) if it.get("u") not in used]
     articles_ok = {f"a-{p.stem}.html" for p in (ROOT / "content" / "articles").glob("*.json")}
-    ctx = {"day": day, "now": now, "cfg": cfg, "all_pages": all_pages, "series": load_json(DATA / "series.json", {}),
+    ctx = {"fil": fil, "seen_pages": [p.get("page") for p in history], "day": day, "now": now, "cfg": cfg, "all_pages": all_pages, "series": load_json(DATA / "series.json", {}),
            "pages": {k: v for k, v in all_pages.items() if f"{k}.html" not in {p.get("page") for p in recent}},
            "site_files": {f"{k}.html" for k in all_pages} | articles_ok, "posted_pages": {p.get("page") for p in history},
            "recent_series": {p.get("serie") for p in history if p.get("date") and ago(p) <= 9},

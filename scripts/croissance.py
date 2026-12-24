@@ -141,6 +141,8 @@ def breadcrumb(pid: str, title: str, h_rubric: tuple | None, base: str) -> str:
     trail = [("Accueil", base)]
     if pid.startswith("comprendre-"):
         trail.append(("Comprendre", base + "comprendre.html"))
+    elif h_rubric == "outil":
+        trail.append(("Outils", base + "outils.html"))
     elif h_rubric:
         trail.append((h_rubric[1], base + h_rubric[0] + ".html"))
     trail.append((title.rsplit(" · ", 1)[0], base + pid + ".html"))
@@ -158,8 +160,8 @@ def apply(P: dict, cfg: dict, base: str, rubrics: dict) -> None:
             p["rub"] = [rub, rubrics[rub][0]]
         if pid in QUIZ:
             h = _quiz(pid, h).replace(' style="opacity:0;transform:translateY(8px)"', "")  # schémas restés invisibles
-        if pid.startswith(("a-", "comprendre-")):
-            don = pid.startswith("comprendre-") or (rub in rubrics and rub not in NO_DON and pid not in NO_DON_PAGES)
+        if pid.startswith(("a-", "comprendre-")) or p.get("outil"):
+            don = pid.startswith("comprendre-") or (p.get("outil") and pid != "prix-petrole") or (rub in rubrics and rub not in NO_DON and pid not in NO_DON_PAGES)
             h += share_box(pid, title, base, cfg, don)
         if pid in SEO:
             p["t"], d = SEO[pid]

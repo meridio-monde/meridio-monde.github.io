@@ -34,6 +34,7 @@ from zoneinfo import ZoneInfo
 
 import articles
 import croissance
+import outils
 import fraicheur
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -298,6 +299,7 @@ def page_soutenir() -> str:
     def card(url, titre, texte, label):  # une formule n'apparaît que si son lien existe
         return (f'<div><h3>{titre}</h3><p>{texte}</p><a class="btn kofi" href="{esc(url)}" rel="noopener" target="_blank">{label}</a></div>') if url else ""
     cards = (card(s.get("kofi"), "Offrir un café", "Un don du montant de votre choix, sur Ko-fi. Pas de compte Meridio à créer.", "Donner sur Ko-fi")
+             + card(s.get("guide") if CFG.get("editor", {}).get("name") else "", "Le guide en PDF", "L\'économie, enfin claire : 11 fiches illustrées, un quiz corrigé et un lexique.", "Voir le guide")
              + card(s.get("liberapay") or s.get("stripe_payment_link"), "Soutien mensuel", "Un petit montant chaque mois, résiliable à tout moment.", "Soutenir chaque mois")
              + card(s.get("premium_newsletter"), "Meridio+", "Une lettre approfondie chaque semaine.", "S\'abonner")
              + '<div><h3>Partager</h3><p>C\'est gratuit et c\'est ce qui aide le plus un jeune site. Envoyez Meridio à une personne que cela peut intéresser.</p>'
@@ -510,7 +512,7 @@ def render(shell: str, pid: str, page: dict, edition: str, base: str) -> str:
         if base:
             data["url"] = base
         jsonld = '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
-    jsonld += croissance.breadcrumb(pid, title, page.get("rub"), base)
+    jsonld += croissance.breadcrumb(pid, title, page.get("rub") or ("outil" if page.get("outil") else None), base)
     analytics = ""
     if gc:
         analytics = (f'<script src="gc-init.js"></script>\n<script data-goatcounter="https://{esc(gc)}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
@@ -583,6 +585,8 @@ def main():
     P["cgu"] = {"t": "Conditions d'utilisation · Meridio", "h": page_cgu()}
     P["introuvable"] = {"t": "Page introuvable · Meridio", "h": PAGE_404}
     base = base_url()
+    ser_p = DATA / "series.json"
+    outils.apply(P, rates, fx, json.loads(ser_p.read_text(encoding="utf-8")) if ser_p.exists() else {}, base)
     croissance.apply(P, CFG, base, RUBRICS)
 
     if DIST.exists():
@@ -612,7 +616,7 @@ def main():
         "}, true);\n", encoding="utf-8")
     today = NOW.date().isoformat()
     urls = [pid for pid in P if pid != "introuvable"]
-    daily = {"une", "fil", "indicateurs", *RUBRICS}
+    daily = {"une", "fil", "indicateurs", "convertisseur-euro", "prix-petrole", *RUBRICS}
     if base:
         sm = "".join(f"<url><loc>{esc(base + ('' if p == 'une' else file_of(p)))}</loc><lastmod>{today if p in daily else max('2026-12-15', (article_date(P[p]['h']) or NOW).date().isoformat()) if p.startswith('a-') else '2026-12-24'}</lastmod>"
                      f"<changefreq>{'daily' if p in daily else 'monthly'}</changefreq></url>" for p in urls)

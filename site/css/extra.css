@@ -58,3 +58,53 @@ fieldset[data-quiz] button:disabled{cursor:default;opacity:.65}
 fieldset[data-quiz] button.good{opacity:1;border-color:#6fd39a;background:rgba(111,211,154,.14)}
 fieldset[data-quiz] button.bad{opacity:1;border-color:#ff7a5c;background:rgba(255,122,92,.12)}
 .qz{margin:14px 0 0;font-weight:600}
+
+/* outils et quiz */
+.outil .eyebrow a{color:inherit}
+.calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:24px;background:rgba(255,255,255,.03)}
+.calc .ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;align-content:start}
+.calc label>span:first-child{display:block;font-size:14px;color:#a9b6cb;margin:0 0 6px}
+.calc .in{position:relative;display:block}
+.calc input,.calc select{width:100%;height:50px;border:1px solid rgba(255,255,255,.22);border-radius:12px;background:#0a1220;color:#edf2f8;padding:0 14px;font:600 18px/1.2 inherit;font-family:inherit;font-size:18px;color-scheme:dark}
+.calc input{padding-right:46px;-moz-appearance:textfield;appearance:textfield}
+.calc input::-webkit-inner-spin-button{display:none}
+.calc input:focus-visible,.calc select:focus-visible{outline:2px solid #4fd8eb;outline-offset:2px}
+.calc .in i{position:absolute;right:14px;top:14px;font-style:normal;color:#a9b6cb}
+.calc [data-swap]{align-self:end;height:50px}
+.res{border-radius:16px;padding:18px 22px;background:rgba(79,216,235,.09);border:1px solid rgba(79,216,235,.28)}
+.outil>.wrap>.res{max-width:560px}
+.res p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;margin:0;padding:9px 0;color:#c6d0e0;font-size:15.5px}
+.res p+p{border-top:1px solid rgba(255,255,255,.1)}
+.res b{color:#edf2f8;font-variant-numeric:tabular-nums}
+.res .big b{flex-basis:100%;font-family:var(--h);font-size:clamp(32px,4.4vw,46px);line-height:1.15;color:#4fd8eb}
+.ct{font-family:var(--h);font-size:21px;margin:26px 0 12px}
+.outil .txt{padding-top:16px}
+.outil .txt section{max-width:760px;margin:34px 0 0}
+.outil .txt h2,.autres h2{font-family:var(--h);font-size:23px;line-height:1.25;margin:0 0 10px}
+.outil .txt p{color:#c6d0e0;line-height:1.65;margin:0 0 12px;max-width:70ch}
+.outil .txt p a,.ql a{color:#4fd8eb;text-decoration:underline;text-underline-offset:3px}
+.outil .txt p.small{font-size:14px;color:#a9b6cb}
+.tw{overflow-x:auto}
+.tw .fx{max-width:none}
+.tw td,.tw th{white-space:nowrap}
+.autres{padding-top:44px;padding-bottom:34px}
+.og{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.og a{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px 20px;background:rgba(255,255,255,.03);text-decoration:none;color:inherit}
+.og a:hover{border-color:#4fd8eb}
+.og b{display:block;font-family:var(--h);font-size:18px;margin:0 0 4px}
+.og span{color:#a9b6cb;font-size:14.5px}
+.quizz{display:grid;gap:16px;max-width:760px}
+.quizz fieldset{border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:20px 22px;background:rgba(255,255,255,.03);min-width:0}
+.quizz legend{float:left;width:100%;font-weight:600;font-size:18px;line-height:1.35;margin:0 0 14px;padding:0}
+.qo{clear:both;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.qo button{border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:12px 14px;text-align:left;font-size:15.5px;min-height:48px}
+.qo button:enabled:hover{border-color:#4fd8eb}
+.ql{display:none;margin:6px 0 0;font-size:14.5px}
+.qz:not([hidden])+.ql{display:block}
+.score{border:1px solid rgba(242,193,78,.5);border-radius:18px;padding:26px;text-align:center}
+.score b{font-family:var(--h);font-size:44px}
+.score p{margin:4px 0 16px;color:#c6d0e0}
+@media (max-width:820px){.calc{grid-template-columns:1fr;padding:18px}}
+@media (max-width:560px){.qo{grid-template-columns:1fr}.calc .ch{grid-template-columns:1fr 1fr}.calc .ch label:first-child{grid-column:1/-1}}
+.calc .ch{align-items:end}
+.outil .pgh{padding-top:clamp(28px,5vw,60px);padding-bottom:22px}

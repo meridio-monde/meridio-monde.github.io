@@ -34,7 +34,7 @@ function mountGlobe(root) {
 }
 
 // ---------- graphiques ----------
-const fmtN = (v) => v.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
+const fmtN = (v) => v.toLocaleString("fr-FR", { maximumFractionDigits: Math.abs(v) < 2 ? 4 : 2 });
 const unitS = (u) => (u === "%" ? " %" : u.startsWith("$") ? " $" : "");
 const fmtD = (s) => new Date(s.length === 10 ? s + "T12:00:00" : s).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" });
 function chart(fig) {
@@ -50,12 +50,12 @@ function chart(fig) {
     const X = (d) => L + ((w - L - R) * (+new Date(d) - t0)) / (t1 - t0 || 1);
     const Y = (v) => T + (h - T - B) * (1 - (v - lo) / (hi - lo));
     let g = "";
-    for (let k = 0; k <= 4; k++) { const v = lo + ((hi - lo) * k) / 4; g += `<line x1="${L}" x2="${w - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(142,156,180,.14)"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end" fill="#8e9cb4" font-size="11">${v.toLocaleString("fr-FR", { maximumFractionDigits: c.unit === "pts" ? 0 : 1 })}</text>`; }
+    for (let k = 0; k <= 4; k++) { const v = lo + ((hi - lo) * k) / 4; g += `<line x1="${L}" x2="${w - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(142,156,180,.14)"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end" fill="#8e9cb4" font-size="11">${v.toLocaleString("fr-FR", { maximumFractionDigits: c.unit === "pts" ? 0 : hi - lo < 0.5 ? 3 : 1 })}</text>`; }
     const sorted = [...all].sort((a, b) => +new Date(a.t) - +new Date(b.t));
     g += `<text x="${L}" y="${h - 8}" fill="#8e9cb4" font-size="11">${fmtD(sorted[0].t)}</text><text x="${w - R}" y="${h - 8}" text-anchor="end" fill="#8e9cb4" font-size="11">${fmtD(sorted[sorted.length - 1].t)}</text>`;
     if (c.ref != null) g += `<line x1="${L}" x2="${w - R}" y1="${Y(c.ref)}" y2="${Y(c.ref)}" stroke="#f2c14e" stroke-dasharray="4 4"/><text x="${w - R}" y="${Y(c.ref) - 6}" text-anchor="end" fill="#f2c14e" font-size="11">objectif ${c.ref} %</text>`;
     g += c.series.map((s) => { let d = ""; s.points.forEach((p, i) => { const x = X(p.t), y = Y(p.v); d += i === 0 ? `M${x},${y}` : c.step ? `H${x}V${y}` : `L${x},${y}`; });
-      return `<path class="ln" d="${d}" fill="none" stroke="${s.color}" stroke-width="2.4" stroke-linejoin="round"/>` + (c.step ? "" : s.points.map((p) => `<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="3.5" fill="${s.color}"/>`).join("")); }).join("");
+      return `<path class="ln" d="${d}" fill="none" stroke="${s.color}" stroke-width="2.4" stroke-linejoin="round"/>` + (c.step || s.points.length > 40 ? "" : s.points.map((p) => `<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="3.5" fill="${s.color}"/>`).join("")); }).join("");
     svg.innerHTML = g + `<line class="cur" y1="${T}" y2="${h - B}" stroke="rgba(237,242,248,.35)" opacity="0"/>`;
     svg.querySelectorAll(".ln").forEach((p) => p.style.setProperty("--len", String(Math.ceil(p.getTotalLength()))));
     const cur = svg.querySelector(".cur");
@@ -184,7 +184,7 @@ function route() {
   document.title = p ? p.t : "Meridio";
   document.querySelectorAll(".rubnav a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === fileOf(id)));
   main.querySelectorAll("form").forEach((f) => f.addEventListener("submit", (e) => e.preventDefault()));
-  motion(main); main.querySelectorAll("figure[data-chart]").forEach(chart); filters(main); quiz(main); credit(main); macro(main); focusArea(main); mountGlobe(main);
+  motion(main); main.querySelectorAll("figure[data-chart]").forEach(chart); filters(main); quiz(main); credit(main); tools(main); macro(main); focusArea(main); mountGlobe(main);
   const target = anchor && document.getElementById(anchor);
   anchor = null;
   if (target) target.scrollIntoView(); else scrollTo(0, 0);
@@ -193,7 +193,7 @@ function route() {
   if (!firstRoute && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: location.pathname + location.hash });
   firstRoute = false;
 }
-// Quiz des fiches « Comprendre ».
+// Quiz des fiches « Comprendre » et de la page « Quiz économie » (avec score).
 function quiz(root) {
   root.querySelectorAll("fieldset[data-quiz]").forEach((f) => {
     const bs = [...f.querySelectorAll("button")], good = Number(f.dataset.quiz), out = f.querySelector(".qz");
@@ -201,6 +201,17 @@ function quiz(root) {
       bs.forEach((x, j) => { x.disabled = true; x.classList.toggle("good", j === good); x.classList.toggle("bad", j === i && i !== good); });
       out.hidden = false;
       out.textContent = i === good ? "Bonne réponse !" : `Raté. La bonne réponse : ${bs[good].textContent}.`;
+      const box = f.closest("[data-score]");
+      if (!box) return;
+      const n = Number(box.dataset.score), done = box.querySelectorAll(".qz:not([hidden])").length, ok = [...box.querySelectorAll(".qz:not([hidden])")].filter((x) => x.textContent.startsWith("Bonne")).length;
+      if (done < n) return;
+      const s = box.querySelector(".score");
+      s.hidden = false;
+      s.querySelector("b").textContent = `${ok} sur ${n}`;
+      s.querySelector("p").textContent = ok >= n * 0.8 ? "Excellent score. À qui le tour ?" : ok >= n * 0.5 ? "Bien joué. Les fiches vous aideront pour le reste." : "Les fiches sont là pour ça : trois minutes chacune.";
+      const sh = s.querySelector("[data-share]");
+      sh.dataset.title = sh.dataset.text = `J'ai eu ${ok} sur ${n} au quiz économie de Meridio. Et vous ?`;
+      s.scrollIntoView({ block: "center", behavior: RM ? "auto" : "smooth" });
     }; });
   });
 }
@@ -219,13 +230,39 @@ function credit(root) {
   r.forEach((x) => { x.oninput = calc; });
   calc();
 }
+// Outils : convertisseur et calculateurs (mêmes formules que scripts/outils.py). Rien n'est envoyé ni enregistré.
+const CALC = {
+  devise: (v, r) => { const x = (v.m / r[v.a]) * r[v.b]; return { r: `${dec(x, 2)} ${v.b}`, u: `1 ${v.a} = ${dec(r[v.b] / r[v.a], 4)} ${v.b}` }; },
+  credit: (v) => { const m = mens(v.c, v.a, v.t), s = m * v.a * 12; return { m: euro(m), i: euro(s - v.c), s: euro(s) }; },
+  emprunt: (v) => { const n = v.a * 12, r = v.t / 1200, c = r ? (v.m * (1 - (1 + r) ** -n)) / r : v.m * n; return { c: euro(c), i: euro(v.m * n - c), s: euro(v.m * n) }; },
+  epargne: (v) => { const n = v.a * 12, r = v.t / 1200, k = (1 + r) ** n, f = v.c * k + (r ? (v.v * (k - 1)) / r : v.v * n), p = v.c + v.v * n; return { f: euro(f), p: euro(p), i: euro(f - p) }; },
+  inflation: (v) => { const k = (1 + v.i / 100) ** v.a; return { r: euro(v.s / k), p: euro(v.s - v.s / k), n: euro(v.s * k) }; },
+  salaire: (v) => { const k = (1 + v.h / 100) / (1 + v.i / 100) - 1, s = k > 0.00049 ? "+" : k < -0.00049 ? "−" : ""; return { d: `${s}${dec(Math.abs(k) * 100, 1)}\u00a0%`, m: s + euro(Math.abs(v.s * k)) }; },
+};
+const dec = (x, n) => x.toLocaleString("fr-FR", { minimumFractionDigits: n, maximumFractionDigits: n });
+const euro = (x) => dec(Math.round(x), 0) + "\u00a0€";
+const mens = (c, a, t) => (t ? (c * t) / 1200 / (1 - (1 + t / 1200) ** (-a * 12)) : c / (a * 12));
+function tools(root) {
+  root.querySelectorAll(".calc").forEach((box) => {
+    const f = [...box.querySelectorAll("[data-k]")], rates = box.dataset.rates ? JSON.parse(box.dataset.rates) : null;
+    const run = () => {
+      const v = {}; let ok = true;
+      f.forEach((x) => { v[x.dataset.k] = x.tagName === "SELECT" ? x.value : x.valueAsNumber; if (x.tagName !== "SELECT" && (!Number.isFinite(x.valueAsNumber) || !x.checkValidity() && (x.validity.rangeUnderflow || x.validity.rangeOverflow))) ok = false; });
+      const o = ok ? CALC[box.dataset.calc](v, rates) : {};
+      box.querySelectorAll("[data-o]").forEach((b) => { b.textContent = o[b.dataset.o] || "…"; });
+    };
+    f.forEach((x) => { x.oninput = run; });
+    const sw = box.querySelector("[data-swap]");
+    if (sw) sw.onclick = () => { const [a, b] = box.querySelectorAll("select"); [a.value, b.value] = [b.value, a.value]; run(); };
+  });
+}
 // Partage : menu du téléphone ou de la tablette, sinon copie du lien. Aucun traceur.
 document.addEventListener("click", async (e) => {
   const b = e.target.closest("[data-share]");
   if (!b) return;
   try {
-    if (navigator.share) await navigator.share({ title: b.dataset.title, url: b.dataset.share });
-    else { await navigator.clipboard.writeText(b.dataset.share); const t = b.textContent; b.textContent = "Lien copié"; setTimeout(() => { b.textContent = t; }, 2000); }
+    if (navigator.share) await navigator.share({ title: b.dataset.title, text: b.dataset.text || "", url: b.dataset.share });
+    else { await navigator.clipboard.writeText((b.dataset.text ? b.dataset.text + " " : "") + b.dataset.share); const t = b.textContent; b.textContent = "Lien copié"; setTimeout(() => { b.textContent = t; }, 2000); }
   } catch (err) { /* partage annulé */ }
 });
 // Compteur public (réglage GoatCounter « Allow adding visitor counts on your website »).

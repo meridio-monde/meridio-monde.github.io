@@ -115,5 +115,14 @@
   "indicateur": "vues des fiches « Comprendre »",
   "resultat": null,
   "commit": "fiches réparées"
+ },
+ {
+  "date": "2026-12-24",
+  "constat": "55 visites depuis le lancement, presque toutes sur l'accueil et les rubriques. Un site neuf ne peut pas être bien classé sur l'actualité chaude. Deux liens de l'accueil menaient à une page vide.",
+  "changement": "Sept outils (convertisseur, crédit, capacité d'emprunt, intérêts composés, pouvoir d'achat, pétrole, quiz avec score à partager) et une page Outils, reliés aux fiches et au menu. Nouveau post « outil » sur Bluesky.",
+  "hypothese": "Des pages qui répondent à une recherche précise amènent les premières visites de Google et des partages.",
+  "indicateur": "visites des pages d'outils et visites venues de Google et Bing",
+  "resultat": null,
+  "commit": "outils et quiz"
  }
 ]

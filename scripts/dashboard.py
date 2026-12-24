@@ -228,7 +228,7 @@ def tile(label: str, value: str, sub: str = "") -> str:
 
 # ---------- Bluesky, parcours, journal ----------
 FORMAT_LABELS = {"essentiel": "Carrousel du matin", "chiffre": "Le chiffre du jour", "explique": "Info expliquée",
-                 "quiz": "Quiz", "article": "Article de la semaine", "question": "Question ouverte", "soutien": "Soutien", "presentation": "Présentation", "carte": "Carte de lien (ancien format)"}
+                 "quiz": "Quiz", "outil": "Outil gratuit", "article": "Article de la semaine", "question": "Question ouverte", "soutien": "Soutien", "presentation": "Présentation", "carte": "Carte de lien (ancien format)"}
 
 
 def interactions(p: dict) -> int:

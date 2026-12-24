@@ -76,6 +76,10 @@ python3 -m http.server -d dist 8000
 
 `scripts/croissance.py` gère les titres et descriptions Google (`SEO`), les liens internes lisibles par les robots, les quiz (`QUIZ` donne la bonne réponse), les boutons de partage et l'encart Ko-fi. Aucun appel au don sur Géopolitique, Société ou un sujet lié à un conflit. Les images d'aperçu sont dans `site/img/og/`.
 
+`scripts/outils.py` crée les pages d'outils (convertisseur, crédit, épargne, pouvoir d'achat, pétrole, quiz). Elles visent des recherches précises, où un jeune site a plus de chances que sur l'actualité. Un nouvel outil : une entrée dans `OUTILS`, une fonction de page, la même formule dans `CALC` (site/app.js) et une image dans `site/img/og/`. Uniquement des formules sûres et des chiffres collectés par le site.
+
+Le lien vers le guide PDF (`support.guide`) ne s'affiche que lorsque `editor.name` est rempli : une vente demande un vendeur identifié.
+
 Étapes des revenus, à proposer au propriétaire et jamais activées seules : dons et guide PDF sur Ko-fi dès maintenant ; livres en lien partenaire signalé vers 1 000 visites par mois ; lettre payante ou publicité sans cookie vers 10 000.
 
 ## Article du lundi
