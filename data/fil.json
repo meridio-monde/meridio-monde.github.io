@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-24T08:51+00:00",
+ "updated": "2026-12-24T09:33+00:00",
  "items": [
+  {
+   "t": "En images : Mexique, États-Unis, Turquie... la Super Lune observée dans le monde",
+   "u": "https://www.france24.com/fr/sciences/20261224-en-images-mexique-%C3%A9tats-unis-turquie-ph%C3%A9nom%C3%A8ne-super-lune-observ%C3%A9e-monde",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-24T09:25+00:00"
+  },
+  {
+   "t": "Trump mène des exercices militaires près de Cuba sur fond de tensions accrues",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-trump-m%C3%A8ne-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions-accrues",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-24T09:21+00:00"
+  },
+  {
+   "t": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-24T09:11+00:00"
+  },
+  {
+   "t": "Ukraine : entrée en vigueur d'un cessez-le-feu de 48h pour Noël",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-24T09:05+00:00"
+  },
+  {
+   "t": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-24T09:00+00:00"
+  },
+  {
+   "t": "À Gaziantep, dans le sud-est de la Turquie, une usine veut révolutionner le recyclage du coton",
+   "u": "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261224-%C3%A0-gaziantep-dans-le-sud-est-de-la-turquie-une-usine-veut-r%C3%A9volutionner-le-recyclage-du-coton",
+   "s": "RFI",
+   "r": "entreprises",
+   "d": "2026-12-24T08:59+00:00"
+  },
+  {
+   "t": "« L’IA annonce une nouvelle ère dont elle sera la signature, mais l’année 2026 a été celle des avertissements »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/24/l-ia-annonce-une-nouvelle-ere-dont-elle-sera-la-signature-mais-l-annee-2026-a-ete-celle-des-avertissements_6825058_3232.html",
+   "s": "Le Monde · Économie",
+   "r": "technologie",
+   "d": "2026-12-24T08:59+00:00"
+  },
+  {
+   "t": "Ukraine en direct : cinq pays de l'UE, dont la France, appellent à un cessez-le-feu en continu jusqu'au 8 janvier",
+   "u": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-24T08:57+00:00"
+  },
   {
    "t": "À la Une: la trêve de Noël entre l’Ukraine et la Russie sera-t-elle respectée?",
    "u": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261224-%C3%A0-la-une-la-tr%C3%AAve-de-no%C3%ABl-entre-l-ukraine-et-la-russie-sera-t-elle-respect%C3%A9e",
@@ -42,13 +98,6 @@
    "s": "BCE",
    "r": "macroeconomie",
    "d": "2026-12-24T07:00+00:00"
-  },
-  {
-   "t": "Ukraine en direct : cinq pays de l'UE, dont la France, appellent à \"un cessez le feu total et continu\"",
-   "u": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-24T06:46+00:00"
   },
   {
    "t": "Liban: le Hezbollah intensifie les blocages à Beyrouth et promet de poursuivre la mobilisation",
@@ -1351,55 +1400,6 @@
    "s": "France 24",
    "r": "geopolitique",
    "d": "2026-12-22T12:11+00:00"
-  },
-  {
-   "t": "Au Yémen, au moins 17 morts dans une frappe attribuée à l’Arabie saoudite par les houthistes",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/au-yemen-13-civils-tues-dans-une-frappe-attribuee-a-l-arabie-saoudite-par-les-houthistes_6824504_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-22T12:05+00:00"
-  },
-  {
-   "t": "Égypte : Le chanteur Mohamed Mounir est mort à l'âge de 72 ans",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9gypte-le-chanteur-mohamed-mounir-est-mort-%C3%A0-l-%C3%A2ge-de-72-ans",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T12:04+00:00"
-  },
-  {
-   "t": "Pourquoi l’ONU peine à choisir un successeur à Antonio Guterres ?",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-pourquoi-l-onu-peine-%C3%A0-choisir-un-successeur-%C3%A0-antonio-guterres",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T12:01+00:00"
-  },
-  {
-   "t": "Mexique: un auteur de roman de vampires arrêté car soupçonné d'avoir inspiré un meurtre",
-   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-mexique-un-auteur-de-roman-de-vampires-arr%C3%AAt%C3%A9-car-soup%C3%A7onn%C3%A9-d-avoir-inspir%C3%A9-un-meurtre",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-22T12:01+00:00"
-  },
-  {
-   "t": "Ukraine : des centaines de milliers d’enfants contraints de vivre leur enfance sous terre",
-   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160052",
-   "s": "ONU Info",
-   "r": "geopolitique",
-   "d": "2026-12-22T12:00+00:00"
-  },
-  {
-   "t": "Gaza et Cisjordanie : l'ONU demande 4,6 milliards de dollars pour faire face à l'urgence humanitaire",
-   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160054",
-   "s": "ONU Info",
-   "r": "geopolitique",
-   "d": "2026-12-22T12:00+00:00"
-  },
-  {
-   "t": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée de l'Est",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e-de-l-est",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T11:50+00:00"
   }
  ],
  "fx": {
