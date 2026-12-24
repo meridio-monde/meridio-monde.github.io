@@ -142,5 +142,14 @@
   "indicateur": "pages vues par visite, visites des jeux",
   "resultat": null,
   "commit": "globe 3D partout"
+ },
+ {
+  "date": "2026-12-24",
+  "constat": "Sur l'ordinateur du propriétaire, le globe ne démarrait pas : le site restait sur l'image fixe, sans points lumineux.",
+  "changement": "Second moteur de globe qui fonctionne sans carte graphique. Il prend le relais tout seul quand la 3D matérielle est absente ou coupée.",
+  "hypothese": "Tous les visiteurs voient un globe qui tourne, même sur un appareil ancien ou bridé.",
+  "indicateur": "pages vues par visite",
+  "resultat": null,
+  "commit": "globe sans carte graphique"
  }
 ]

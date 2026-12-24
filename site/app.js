@@ -12,18 +12,22 @@ const INDISPO = `<div class="wrap pgh" style="min-height:50vh"><p class="eyebrow
 function engine() {
   if (gReady) return gReady;
   gReady = (async () => {
-    try {
-      const c = document.createElement("canvas");
-      if (!(c.getContext("webgl2") || c.getContext("webgl"))) return null;
-      const [{ createGlobe }, geo] = await Promise.all([import("./globe.js"), fetch("data/geo3d.json").then((r) => r.json())]);
-      G = createGlobe({ day: "tex/day.jpg", night: "tex/night.jpg", geo, onLost: relance, onPick: (p) => { if (p.id) go("a-" + p.id); } });
-      return G;
-    } catch (e) { console.warn("3D indisponible", e); gReady = null; if (essais++ < 3) setTimeout(() => { if (!G) mountGlobe(main); }, 3000); return null; } // un échec passager ne coupe plus la 3D
+    const opts = { day: "tex/day.jpg", night: "tex/night.jpg", onLost: relance, onPick: (p) => { if (p.id) go("a-" + p.id); } };
+    opts.geo = await fetch("data/geo3d.json").then((r) => r.json()).catch(() => null);
+    if (!simple) try { // 1. carte graphique (WebGL)
+      const c = document.createElement("canvas"), gl = c.getContext("webgl2") || c.getContext("webgl");
+      if (!gl) throw new Error("WebGL absent");
+      const ext = gl.getExtension("WEBGL_lose_context"); if (ext) ext.loseContext(); // libère l'essai
+      const m = await Promise.race([import("./globe.js"), new Promise((_, non) => setTimeout(() => non(new Error("trop long")), 12000))]);
+      return (G = m.createGlobe(opts));
+    } catch (e) { console.info("Globe sans carte graphique :", e.message); simple = true; }
+    try { return (G = (await import("./globe2d.js")).createGlobe(opts)); } // 2. calcul par le processeur
+    catch (e) { console.warn("Globe indisponible", e); gReady = null; return null; }
   })();
   return gReady;
 }
-let essais = 0;
-function relance() { if (G) G.dispose(); G = null; gReady = null; if (essais++ < 3) mountGlobe(main); }
+let simple = false, pertes = 0;
+function relance() { if (G) G.dispose(); G = null; gReady = null; if (++pertes > 1) simple = true; mountGlobe(main); }
 function mountGlobe(root) {
   const slot = root.querySelector(".gslot[data-state]");
   if (G) G.detach();
