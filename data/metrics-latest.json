@@ -1,13 +1,13 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T14:05+00:00",
- "generated_fr": "24 déc. 2026 · 15 h 05",
+ "generated": "2026-12-24T14:12+00:00",
+ "generated_fr": "24 déc. 2026 · 15 h 12",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 122
+   "n": 123
   },
   {
    "id": "macroeconomie",
@@ -27,7 +27,7 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 18
+   "n": 17
   },
   {
    "id": "energie-climat",
@@ -46,12 +46,12 @@
   }
  ],
  "sources": {
+  "France 24": 48,
+  "RFI": 50,
   "Le Monde · International": 47,
   "Le Monde · Économie": 18,
-  "RFI": 49,
-  "France 24": 47,
-  "Le Monde · Planète": 12,
-  "Le Monde · Pixels": 12,
+  "Le Monde · Planète": 11,
+  "Le Monde · Pixels": 11,
   "BCE": 1,
   "Le Monde · Sciences": 6,
   "ONU Info": 6,
@@ -146,7 +146,7 @@
    "2026-12-21": 26,
    "2026-12-22": 12,
    "2026-12-23": 0,
-   "2026-12-24": 14,
+   "2026-12-24": 15,
    "2026-12-25": 0
   },
   "pages": [
@@ -214,7 +214,7 @@
   "refs": [
    {
     "name": "(direct)",
-    "count": 57
+    "count": 58
    },
    {
     "name": "github.com",
@@ -225,7 +225,7 @@
     "count": 1
    }
   ],
-  "total_30d": 68,
+  "total_30d": 69,
   "partages": 0,
   "soutenir_views": 2,
   "kofi_clicks": 1,
@@ -329,7 +329,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-24T14:05+00:00",
+   "at": "2026-12-24T14:13+00:00",
    "followers": 1
   },
   "profil": {
@@ -489,6 +489,15 @@
    "indicateur": "pages vues par visite, visites des jeux",
    "resultat": null,
    "commit": "globe 3D partout"
+  },
+  {
+   "date": "2026-12-24",
+   "constat": "Sur l'ordinateur du propriétaire, le globe ne démarrait pas : le site restait sur l'image fixe, sans points lumineux.",
+   "changement": "Second moteur de globe qui fonctionne sans carte graphique. Il prend le relais tout seul quand la 3D matérielle est absente ou coupée.",
+   "hypothese": "Tous les visiteurs voient un globe qui tourne, même sur un appareil ancien ou bridé.",
+   "indicateur": "pages vues par visite",
+   "resultat": null,
+   "commit": "globe sans carte graphique"
   }
  ],
  "agent_actif": true,

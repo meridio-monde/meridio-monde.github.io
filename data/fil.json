@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-24T14:05+00:00",
+ "updated": "2026-12-24T14:12+00:00",
  "items": [
+  {
+   "t": "Le cessez-le-feu de Noël en place entre la Russie et l'Ukraine",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-cessez-le-feu-de-no%C3%ABl-en-place-entre-la-russie-et-l-ukraine",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-24T14:05+00:00"
+  },
+  {
+   "t": "Ukraine: Kiev et Moscou s'accusent mutuellement de violer la trêve de Noël malgré une situation «calme»",
+   "u": "https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-24T14:04+00:00"
+  },
   {
    "t": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
    "u": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
@@ -1386,20 +1400,6 @@
    "s": "Le Monde · Pixels",
    "r": "technologie",
    "d": "2026-12-22T18:12+00:00"
-  },
-  {
-   "t": "Après l’affaire Nvidia, les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-22T17:38+00:00"
-  },
-  {
-   "t": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
-   "u": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
-   "s": "Le Monde · Planète",
-   "r": "geopolitique",
-   "d": "2026-12-22T17:37+00:00"
   }
  ],
  "fx": {
