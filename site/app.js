@@ -184,7 +184,7 @@ function route() {
   document.title = p ? p.t : "Meridio";
   document.querySelectorAll(".rubnav a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === fileOf(id)));
   main.querySelectorAll("form").forEach((f) => f.addEventListener("submit", (e) => e.preventDefault()));
-  motion(main); main.querySelectorAll("figure[data-chart]").forEach(chart); filters(main); quiz(main); macro(main); focusArea(main); mountGlobe(main);
+  motion(main); main.querySelectorAll("figure[data-chart]").forEach(chart); filters(main); quiz(main); credit(main); macro(main); focusArea(main); mountGlobe(main);
   const target = anchor && document.getElementById(anchor);
   anchor = null;
   if (target) target.scrollIntoView(); else scrollTo(0, 0);
@@ -203,6 +203,21 @@ function quiz(root) {
       out.textContent = i === good ? "Bonne réponse !" : `Raté. La bonne réponse : ${bs[good].textContent}.`;
     }; });
   });
+}
+// Simulateur de crédit (fiche « taux d'intérêt »).
+function credit(root) {
+  const r = [...root.querySelectorAll('input[type="range"]')];
+  if (r.length !== 3) return;
+  const box = r[0].closest(".card"), out = [...box.querySelectorAll("p.font-mono")];
+  const eur = (v) => Math.round(v).toLocaleString("fr-FR") + " €";
+  const pay = (c, n, t) => (t ? (c * t) / 1200 / (1 - (1 + t / 1200) ** -n) : c / n);
+  const calc = () => {
+    const [c, y, t] = r.map((x) => Number(x.value)), n = y * 12, m = pay(c, n, t), d = Math.round(m - pay(c, n, 1));
+    [eur(c), `${y} ans`, `${t.toLocaleString("fr-FR")} %`].forEach((x, i) => { r[i].nextElementSibling.textContent = x; });
+    [eur(m), eur(m * n - c), `${d > 0 ? "+" : d < 0 ? "−" : ""}${eur(Math.abs(d))}/mois`].forEach((x, i) => { out[i].textContent = x; });
+  };
+  r.forEach((x) => { x.oninput = calc; });
+  calc();
 }
 // Partage : menu du téléphone ou de la tablette, sinon copie du lien. Aucun traceur.
 document.addEventListener("click", async (e) => {

@@ -43,7 +43,8 @@ SEO = {
                      "Le rôle des grandes institutions internationales, expliqué simplement."),
     "comprendre-pib": ("PIB : définition simple, calcul et exemple · Meridio", None),
     "comprendre-banque-centrale": ("Banque centrale : rôle et fonctionnement, expliqués simplement · Meridio", None),
-    "comprendre-taux-interet": ("Hausse des taux d'intérêt : quels effets sur l'économie ? · Meridio", None),
+    "comprendre-taux-interet": ("Taux d'intérêt : effets sur l'économie et simulateur de crédit · Meridio",
+                                "Pourquoi une hausse des taux ralentit l'économie, expliqué simplement. Avec un simulateur : mensualité et coût total de votre crédit."),
     "comprendre-dette-publique": ("Dette publique : définition simple, et pourquoi les États s'endettent · Meridio", None),
     "comprendre-inflation": ("Inflation : définition simple, causes et exemple · Meridio", None),
     "comprendre-dollar": ("Pourquoi le dollar domine-t-il le monde ? Explication simple · Meridio", None),
@@ -156,7 +157,7 @@ def apply(P: dict, cfg: dict, base: str, rubrics: dict) -> None:
         if rub in rubrics:
             p["rub"] = [rub, rubrics[rub][0]]
         if pid in QUIZ:
-            h = _quiz(pid, h)
+            h = _quiz(pid, h).replace(' style="opacity:0;transform:translateY(8px)"', "")  # schémas restés invisibles
         if pid.startswith(("a-", "comprendre-")):
             don = pid.startswith("comprendre-") or (rub in rubrics and rub not in NO_DON and pid not in NO_DON_PAGES)
             h += share_box(pid, title, base, cfg, don)
