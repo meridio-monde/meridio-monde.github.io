@@ -184,7 +184,7 @@ function route() {
   document.title = p ? p.t : "Meridio";
   document.querySelectorAll(".rubnav a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === fileOf(id)));
   main.querySelectorAll("form").forEach((f) => f.addEventListener("submit", (e) => e.preventDefault()));
-  motion(main); main.querySelectorAll("figure[data-chart]").forEach(chart); filters(main); quiz(main); credit(main); tools(main); macro(main); focusArea(main); mountGlobe(main);
+  motion(main); main.querySelectorAll("figure[data-chart]").forEach(chart); filters(main); quiz(main); credit(main); tools(main); jeu(main); macro(main); focusArea(main); mountGlobe(main);
   const target = anchor && document.getElementById(anchor);
   anchor = null;
   if (target) target.scrollIntoView(); else scrollTo(0, 0);
@@ -236,6 +236,10 @@ const CALC = {
   credit: (v) => { const m = mens(v.c, v.a, v.t), s = m * v.a * 12; return { m: euro(m), i: euro(s - v.c), s: euro(s) }; },
   emprunt: (v) => { const n = v.a * 12, r = v.t / 1200, c = r ? (v.m * (1 - (1 + r) ** -n)) / r : v.m * n; return { c: euro(c), i: euro(v.m * n - c), s: euro(v.m * n) }; },
   epargne: (v) => { const n = v.a * 12, r = v.t / 1200, k = (1 + r) ** n, f = v.c * k + (r ? (v.v * (k - 1)) / r : v.v * n), p = v.c + v.v * n; return { f: euro(f), p: euro(p), i: euro(f - p) }; },
+  objectif: (v) => { const n = v.a * 12, r = v.t / 1200, k = (1 + r) ** n, m = Math.max(0, r ? ((v.b - v.c * k) * r) / (k - 1) : (v.b - v.c) / n); return { m: euro(m), v: euro(m * n), i: euro(m ? v.b - v.c - m * n : v.c * k - v.c) }; },
+  part: (v) => ({ r: fmtN((v.n * v.p) / 100) }),
+  evolution: (v) => { if (!v.a) return {}; const e = ((v.b - v.a) / v.a) * 100, d = v.b - v.a, s = d > 0 ? "+" : d < 0 ? "−" : ""; return { r: `${s}${fmtN(Math.abs(e))}\u00a0%`, d: s + fmtN(Math.abs(d)) }; },
+  remise: (v) => { const e = (v.x * v.p) / 100; return { r: dec(v.x - e, 2) + "\u00a0€", e: dec(e, 2) + "\u00a0€" }; },
   inflation: (v) => { const k = (1 + v.i / 100) ** v.a; return { r: euro(v.s / k), p: euro(v.s - v.s / k), n: euro(v.s * k) }; },
   salaire: (v) => { const k = (1 + v.h / 100) / (1 + v.i / 100) - 1, s = k > 0.00049 ? "+" : k < -0.00049 ? "−" : ""; return { d: `${s}${dec(Math.abs(k) * 100, 1)}\u00a0%`, m: s + euro(Math.abs(v.s * k)) }; },
 };
@@ -255,6 +259,51 @@ function tools(root) {
     const sw = box.querySelector("[data-swap]");
     if (sw) sw.onclick = () => { const [a, b] = box.querySelectorAll("select"); [a.value, b.value] = [b.value, a.value]; run(); };
   });
+}
+// Jeux : défi du jour (même tirage pour tous, heure de Paris) et quiz des capitales. Aucun score n'est enregistré.
+function jeu(root) {
+  const box = root.querySelector("[data-jeu]");
+  if (!box) return;
+  const { c, e } = JSON.parse(box.dataset.pool), defi = box.dataset.jeu === "defi", zones = Object.values(c);
+  const jour = Math.round((Date.parse(new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" })) - Date.parse("2026-12-24")) / 864e5) + 1;
+  let seed = (jour * 2654435761) >>> 0;
+  const rnd = defi ? () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; } : Math.random;
+  const mix = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  const cap = (z, [pays, ville]) => { const o = mix([ville, ...mix(z.filter((x) => x[1] !== ville)).slice(0, 3).map((x) => x[1])]); return { k: "Quelle est la capitale ?", q: pays, o, g: o.indexOf(ville) }; };
+  const tirage = (zs, n) => mix(zs.flatMap((z) => z.map((x) => [z, x]))).slice(0, n).map(([z, x]) => cap(z, x));
+  const zone = { monde: () => zones, europe: () => zones.slice(0, 2), ue: () => zones.slice(0, 1) };
+  const vue = box.querySelector(".jq"), fin = box.querySelector(".score");
+  let z = "monde", qs, i, ok;
+  const start = () => {
+    qs = defi ? [...tirage(zones, 4), ((x) => ({ k: "Économie", q: x[0], o: x[1], g: x[2] }))(e[((jour % e.length) + e.length) % e.length])] : tirage(zone[z](), 10);
+    i = 0; ok = []; fin.hidden = true; vue.hidden = false; montre(false);
+  };
+  const montre = (focus) => {
+    const x = qs[i];
+    vue.innerHTML = `<p class="jp"><span>${esc(x.k)}</span><span>${i + 1} / ${qs.length}</span></p><h2>${esc(x.q)}</h2><div class="qo">${x.o.map((o) => `<button type="button">${esc(o)}</button>`).join("")}</div><p class="qz" aria-live="polite"></p><button class="btn kofi" type="button" data-suite hidden>${i + 1 < qs.length ? "Question suivante" : "Voir mon score"}</button>`;
+    const bs = [...vue.querySelectorAll(".qo button")], suite = vue.querySelector("[data-suite]");
+    bs.forEach((b, j) => { b.onclick = () => {
+      ok.push(j === x.g);
+      bs.forEach((y, k) => { y.disabled = true; y.classList.toggle("good", k === x.g); y.classList.toggle("bad", k === j && j !== x.g); });
+      vue.querySelector(".qz").textContent = j === x.g ? "Bonne réponse !" : `Raté. La bonne réponse : ${x.o[x.g]}.`;
+      suite.hidden = false; suite.focus({ preventScroll: true });
+    }; });
+    suite.onclick = () => { if (++i < qs.length) montre(true); else bilan(); };
+    if (focus) vue.focus({ preventScroll: true });
+  };
+  const bilan = () => {
+    const n = ok.filter(Boolean).length, gr = ok.map((x) => (x ? "🟩" : "🟥")).join(""), [g, t] = fin.querySelectorAll("p");
+    vue.hidden = true; fin.hidden = false;
+    fin.querySelector("b").textContent = `${n} sur ${ok.length}`;
+    g.textContent = gr;
+    t.textContent = defi ? "Prochain défi demain. Et vos proches, ils font combien ?" : n === ok.length ? "Sans faute. Bravo !" : "Une autre partie ? Les questions changent.";
+    fin.querySelector("[data-share]").dataset.text = defi ? `Défi Meridio n°${jour} : ${n}/${ok.length}\n${gr}\nEt vous ?` : `${n}/${ok.length} au quiz des capitales (${{ monde: "monde", europe: "Europe", ue: "Union européenne" }[z]})\n${gr}\nEt vous ?`;
+    fin.scrollIntoView({ block: "nearest" });
+  };
+  const re = box.querySelector("[data-rejouer]");
+  if (re) re.onclick = start;
+  box.querySelectorAll("[data-zone]").forEach((b) => { b.onclick = () => { z = b.dataset.zone; box.querySelectorAll("[data-zone]").forEach((y) => y.setAttribute("aria-pressed", String(y === b))); start(); }; });
+  start();
 }
 // Partage : menu du téléphone ou de la tablette, sinon copie du lien. Aucun traceur.
 document.addEventListener("click", async (e) => {

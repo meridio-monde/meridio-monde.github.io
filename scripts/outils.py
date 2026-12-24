@@ -11,6 +11,7 @@ import json
 import re
 from html import escape
 
+import capitales
 import croissance
 
 NB = "\u00a0"
@@ -19,6 +20,15 @@ NAMES = {"USD": ("dollar américain", "dollars"), "GBP": ("livre sterling", "liv
          "JPY": ("yen japonais", "yens"), "CNY": ("yuan chinois", "yuans")}
 # page -> (nom court, phrase, titre Google, description Google)
 OUTILS = {
+    "defi-du-jour": ("Défi du jour", "5 questions, les mêmes pour tout le monde. Nouveau chaque jour.",
+                     "Défi du jour : 5 questions de culture générale, nouvelles chaque jour · Meridio",
+                     "Chaque jour, 5 questions sur les capitales et l'économie, les mêmes pour tous. Une minute pour jouer, un score à partager. Gratuit, sans inscription."),
+    "quiz-capitales": ("Quiz des capitales", "10 questions, Europe ou monde entier.",
+                       "Quiz des capitales du monde et d'Europe, avec la liste · Meridio",
+                       "Testez-vous sur les capitales de l'Union européenne, d'Europe ou du monde : 10 questions au hasard, puis la liste des pays et de leurs capitales."),
+    "quiz-economie": ("Quiz économie", "18 questions, la réponse tout de suite.",
+                      "Quiz économie : 18 questions de culture générale avec réponses · Meridio",
+                      "Inflation, PIB, Bourse, dollar, Union européenne : testez-vous en 18 questions, avec la réponse et l'explication. Gratuit, sans inscription."),
     "convertisseur-euro": ("Convertisseur euro", "Euro, dollar, livre, franc suisse, yen, yuan.",
                            "Convertisseur euro dollar, livre, franc suisse : taux BCE du jour · Meridio",
                            "Convertissez des euros en dollars, livres, francs suisses, yens ou yuans, et l'inverse. Taux de référence de la BCE, avec leur date et la courbe."),
@@ -31,21 +41,25 @@ OUTILS = {
     "interets-composes": ("Intérêts composés", "Ce que devient une épargne avec le temps.",
                           "Calculateur d'intérêts composés avec versements mensuels · Meridio",
                           "Capital de départ, versement par mois, taux et durée : voyez ce que devient votre épargne, année après année. Formule expliquée."),
+    "objectif-epargne": ("Objectif d'épargne", "Combien mettre de côté chaque mois.",
+                         "Combien épargner par mois pour atteindre son objectif ? Calcul · Meridio",
+                         "10 000 € dans cinq ans ? Indiquez votre but, la durée et le taux : le calculateur donne la somme à mettre de côté chaque mois."),
+    "calcul-pourcentage": ("Calcul de pourcentage", "Une part, une hausse, une remise.",
+                           "Calculer un pourcentage : part, augmentation, remise · Meridio",
+                           "20 % de 150, la hausse entre deux prix, le prix après remise : trois calculs tout de suite, avec la formule et des exemples."),
     "pouvoir-achat": ("Pouvoir d'achat", "Ce que l'inflation enlève à une somme ou à un salaire.",
                       "Calcul de perte de pouvoir d'achat avec l'inflation · Meridio",
                       "Combien vaudront 1 000 € dans dix ans ? Votre salaire suit-il les prix ? Deux calculs simples pour mesurer l'effet de l'inflation."),
     "prix-petrole": ("Prix du pétrole", "Le baril de Brent, sa courbe et le prix du litre.",
                      "Prix du baril de pétrole Brent : cours et courbe sur six mois · Meridio",
                      "Le dernier prix connu du baril de Brent, sa courbe sur six mois et sa valeur en euros par litre, avec la date et la source."),
-    "quiz-economie": ("Quiz économie", "18 questions, la réponse tout de suite.",
-                      "Quiz économie : 18 questions de culture générale avec réponses · Meridio",
-                      "Inflation, PIB, Bourse, dollar, Union européenne : testez-vous en 18 questions, avec la réponse et l'explication. Gratuit, sans inscription."),
 }
 # fiche -> outils à proposer en bas de page
 LIENS = {"comprendre-inflation": ["pouvoir-achat"], "comprendre-taux-interet": ["calcul-credit-immobilier", "combien-emprunter"],
          "comprendre-banque-centrale": ["calcul-credit-immobilier"], "comprendre-dollar": ["convertisseur-euro"],
          "comprendre-bourse": ["interets-composes"], "comprendre-commerce-international": ["convertisseur-euro"],
-         "comprendre-dette-publique": ["interets-composes"], "comprendre-recession": ["pouvoir-achat"],
+         "comprendre-dette-publique": ["interets-composes"], "comprendre-union-europeenne": ["quiz-capitales"], "comprendre-mondialisation": ["quiz-capitales"],
+         "comprendre-pib": ["calcul-pourcentage"], "geopolitique": ["quiz-capitales"], "institutions": ["quiz-capitales"], "comprendre-recession": ["pouvoir-achat"],
          "indicateurs": ["convertisseur-euro", "prix-petrole"], "marches": ["prix-petrole", "convertisseur-euro"],
          "macroeconomie": ["pouvoir-achat", "calcul-credit-immobilier"], "fil": ["convertisseur-euro"]}
 
@@ -123,7 +137,7 @@ def cartes(ids, titre="D'autres outils gratuits") -> str:
 
 def page(pid: str, h1: str, lede: str, outil: str, corps: str) -> str:
     return (f'<div class="view pg outil"><div class="wrap pgh"><p class="eyebrow"><a href="#outils">Outils</a></p><h1>{h1}</h1><p class="lede">{lede}</p></div>'
-            f'<div class="wrap">{outil}</div><div class="wrap txt">{corps}</div>{cartes([i for i in OUTILS if i != pid][:6])}</div>')
+            f'<div class="wrap">{outil}</div><div class="wrap txt">{corps}</div>{cartes([i for i in OUTILS if i != pid][:8])}</div>')
 
 
 # ---------- pages ----------
@@ -251,14 +265,78 @@ def p_quiz(P: dict, base: str) -> str:
                 '<p>Vous avez raté une question ? Le lien sous chaque réponse mène à la fiche qui l\'explique. Toutes les fiches sont dans <a href="#comprendre">Comprendre</a>.</p>')
 
 
+def _jeu(mode: str, data: dict, avant: str, base: str) -> str:
+    url = f"{base}{'defi-du-jour' if mode == 'defi' else 'quiz-capitales'}.html"
+    return (f'<div class="jeu" data-jeu="{mode}" data-pool="{esc(json.dumps(data, ensure_ascii=False, separators=(",", ":")))}">{avant}<div class="jq" tabindex="-1"></div>'
+            f'<div class="score" hidden><b></b><p class="gr"></p><p></p><button class="btn kofi" data-share="{esc(url)}" data-title="Meridio" type="button">Partager mon score</button>'
+            + ('<button class="btn" data-rejouer type="button">Rejouer</button>' if mode != "defi" else "") + "</div></div>")
+
+
+def _zones() -> dict:
+    return {z: [x for x in v if x[0] not in capitales.FACILES] for z, v in capitales.ZONES.items()}
+
+
+def p_defi(P: dict, base: str) -> str:
+    eco = [[q["q"], q["options"], q["good"]] for q in croissance.quizzes(P)]
+    outil = _jeu("defi", {"c": _zones(), "e": eco}, "", base)
+    corps = section("Comment ça marche", "<p>Cinq questions par jour : quatre capitales et une question d'économie. Tout le monde a les mêmes. Le défi change à minuit, heure de Paris.</p>"
+                    "<p>À la fin, partagez votre score : il montre vos réussites sans donner les réponses.</p>")
+    corps += section("Pour s'entraîner", '<p>Le <a href="#quiz-capitales">quiz des capitales</a> et sa liste de pays, ou le <a href="#quiz-economie">quiz économie</a> en 18 questions.</p>')
+    return page("defi-du-jour", "Le défi du jour", "Cinq questions, une minute. Combien aurez-vous de bonnes réponses ?", outil, corps)
+
+
+def p_capitales(base: str) -> str:
+    ch = ('<div aria-label="Choisir la zone" class="zones" role="group">' + "".join(
+        f'<button aria-pressed="{"true" if i == 0 else "false"}" class="btn" data-zone="{k}" type="button">{l}</button>'
+        for i, (k, l) in enumerate((("monde", "Monde entier"), ("europe", "Toute l'Europe"), ("ue", "Union européenne")))) + "</div>")
+    corps = ""
+    for z, v in capitales.ZONES.items():
+        titre = {"Union européenne": "Les 27 capitales de l'Union européenne", "Reste de l'Europe": "Autres capitales d'Europe", "Afrique": "Capitales d'Afrique", "Amériques": "Capitales des Amériques",
+                 "Asie et Moyen-Orient": "Capitales d'Asie et du Moyen-Orient", "Océanie": "Capitales d'Océanie"}[z]
+        corps += section(titre, '<ul class="caps">' + "".join(f"<li><span>{esc(a)}</span><b>{esc(b)}</b></li>" for a, b in v) + "</ul>")
+    corps += ('<p class="small">Cette liste n\'est pas complète. Nous avons laissé de côté les pays dont la capitale est contestée, double ou en train de changer.</p>')
+    n = sum(map(len, capitales.ZONES.values()))
+    return page("quiz-capitales", "Quiz des capitales", f"Dix questions au hasard parmi {n} pays. La liste est plus bas, mais essayez d'abord sans regarder.", _jeu("capitales", {"c": _zones()}, ch, base), corps)
+
+
+def p_objectif() -> str:
+    def mois(b, c, t, a):
+        r, n = t / 1200, a * 12
+        k = (1 + r) ** n
+        return max(0, (b - c * k) * r / (k - 1) if r else (b - c) / n)
+    b, c, t, a = 10000, 0, 2, 5
+    m = mois(b, c, t, a)
+    outil = calc("objectif", champ("b", "Votre objectif", b, "€", 100) + champ("c", "Déjà de côté", c, "€", 100) + champ("a", "Dans", a, "ans", 1, 1, 60) + champ("t", "Taux par an", t, "%", 0.1, 0, 30),
+                 res(("m", "À épargner par mois", eur(m)), ("v", "Total de vos versements", eur(m * a * 12)), ("i", "Apporté par les intérêts", eur(b - c - m * a * 12))))
+    corps = "<p class=\"small\">Taux supposé fixe, intérêts ajoutés chaque mois, avant impôts et frais. Ceci n'est pas un conseil en investissement.</p>"
+    corps += section(f"Combien par mois, avec un taux de 2{NB}% ?", table(["Objectif"] + [f"En {y} ans" for y in (2, 5, 10)], [[eur(v)] + [eur(mois(v, 0, 2, y)) for y in (2, 5, 10)] for v in (1000, 3000, 5000, 10000, 20000, 50000)]))
+    corps += section("Commencer tôt change beaucoup", f"<p>Pour avoir 10 000 €, il faut {eur(mois(b, 0, 2, 5))} par mois pendant cinq ans, ou {eur(mois(b, 0, 2, 10))} pendant dix ans. Plus la durée est longue, plus l'effort est léger, et plus les intérêts aident.</p>"
+                     '<p>À l\'inverse, vous connaissez votre versement ? <a href="#interets-composes">Voyez ce qu\'il devient</a>.</p>')
+    return page("objectif-epargne", "Combien épargner par mois ?", f"Pour avoir 10 000 € dans 5 ans à 2{NB}%, il faut mettre {eur(m)} de côté chaque mois.", outil, corps)
+
+
+def p_pourcent() -> str:
+    outil = ('<h2 class="ct">Prendre un pourcentage</h2>' + calc("part", champ("p", "Pourcentage", 20, "%") + champ("n", "Du nombre", 150, ""), res(("r", "Résultat", "30")))
+             + '<h2 class="ct">Mesurer une hausse ou une baisse</h2>' + calc("evolution", champ("a", "Avant", 80, "") + champ("b", "Après", 100, ""), res(("r", "Évolution", f"+25{NB}%"), ("d", "Différence", "+20")))
+             + '<h2 class="ct">Prix après une remise</h2>' + calc("remise", champ("x", "Prix de départ", 60, "€") + champ("p", "Remise", 30, "%", "any", 0, 100), res(("r", "Vous payez", eur(42, 2)), ("e", "Vous économisez", eur(18, 2)))))
+    corps = section("Les formules", f"<p>Une part : nombre × pourcentage ÷ 100. Ainsi, 20{NB}% de 150 font 150 × 20 ÷ 100 = 30.</p>"
+                    f"<p>Une évolution : (après − avant) ÷ avant × 100. De 80 à 100, la hausse est de 25{NB}%.</p><p>Une remise : prix × (1 − pourcentage ÷ 100). 60 € avec 30{NB}% de remise font 42 €.</p>")
+    corps += section("Prix après remise", table(["Prix"] + [f"−{r}{NB}%" for r in (10, 20, 30, 50, 70)], [[eur(x)] + [eur(x * (100 - r) / 100, 2) for r in (10, 20, 30, 50, 70)] for x in (10, 20, 50, 100, 200)]))
+    corps += section(f"Pourquoi −50{NB}% puis +50{NB}% ne ramènent pas au départ", f"<p>100 € moins 50{NB}% font 50 €. Mais 50 € plus 50{NB}% font 75 €. Le second pourcentage s'applique à une somme plus petite. Pour revenir à 100 €, il faut une hausse de 100{NB}%.</p>"
+                     "<p>C'est aussi pour cela que deux remises ne s'additionnent pas : 20 % puis 10 % font 28 % de remise, pas 30 %.</p>")
+    corps += section("Pourcentage ou point ?", '<p>Un taux qui passe de 2 % à 3 % gagne un point. Mais il a augmenté de 50 %. Dans l\'actualité, les deux mots sont souvent confondus. Voir aussi <a href="#dictionnaire">le dictionnaire</a>.</p>')
+    return page("calcul-pourcentage", "Calculer un pourcentage", "Une part, une évolution ou une remise : tapez vos chiffres, le résultat s'affiche.", outil, corps)
+
+
 def hub() -> str:
     return ('<div class="view pg outil"><div class="wrap pgh"><p class="eyebrow">Gratuit, sans inscription</p><h1>Outils et quiz</h1>'
-            '<p class="lede">Des calculs simples pour votre argent, et un quiz pour vous tester. Rien de ce que vous tapez n\'est enregistré.</p></div>' + cartes(OUTILS, "Choisissez un outil") + "</div>")
+            '<p class="lede">Des jeux rapides et des calculs simples pour votre argent. Rien de ce que vous tapez n\'est enregistré.</p></div>' + cartes(OUTILS, "Choisissez un outil") + "</div>")
 
 
 def apply(P: dict, rates: dict, fx: dict, series: dict, base: str) -> None:
     pages = {"calcul-credit-immobilier": p_credit(), "combien-emprunter": p_emprunter(), "interets-composes": p_interets(),
-             "pouvoir-achat": p_pouvoir(), "quiz-economie": p_quiz(P, base)}
+             "pouvoir-achat": p_pouvoir(), "quiz-economie": p_quiz(P, base),
+             "defi-du-jour": p_defi(P, base), "quiz-capitales": p_capitales(base), "objectif-epargne": p_objectif(), "calcul-pourcentage": p_pourcent()}
     if "USD" in fx:
         pages["convertisseur-euro"] = p_devise(fx, series)
         if "brent" in rates and series.get("brent"):
@@ -268,9 +346,9 @@ def apply(P: dict, rates: dict, fx: dict, series: dict, base: str) -> None:
     for pid, h in pages.items():
         h = re.sub(r">[^<]+<", lambda m: re.sub(r"(?<=\d) (?=\d{3}\b|[€%])| (?=[?!:;»])|(?<=«) ", NB, m.group(0)), h)  # jamais « 100 / 000 € » sur deux lignes
         P[pid] = {"t": OUTILS[pid][2], "d": OUTILS[pid][3], "h": h, "outil": True}
-    P["outils"] = {"t": "Outils gratuits : convertisseur, crédit, épargne, inflation, quiz · Meridio", "h": hub(),
-                   "d": "Convertisseur de monnaies, mensualité de crédit, intérêts composés, pouvoir d'achat, prix du pétrole et quiz. Gratuit, sans inscription."}
+    P["outils"] = {"t": "Outils et quiz gratuits : défi du jour, convertisseur, crédit, épargne · Meridio", "h": hub(),
+                   "d": "Défi du jour, quiz des capitales, convertisseur de monnaies, crédit, épargne, pourcentages et pouvoir d'achat. Gratuit, sans inscription."}
     for pid, ids in LIENS.items():
         ids = [i for i in ids if i in OUTILS]
         if pid in P and ids:
-            P[pid]["h"] += cartes(ids + ["quiz-economie"], "À essayer")
+            P[pid]["h"] += cartes(ids + ["quiz-economie", "defi-du-jour"], "À essayer")

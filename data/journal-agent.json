@@ -124,5 +124,14 @@
   "indicateur": "visites des pages d'outils et visites venues de Google et Bing",
   "resultat": null,
   "commit": "outils et quiz"
+ },
+ {
+  "date": "2026-12-24",
+  "constat": "Rien sur le site ne donnait envie de revenir chaque jour ni d'envoyer un lien à un proche.",
+  "changement": "Défi du jour (5 questions identiques pour tous, score à partager), quiz des capitales avec la liste, objectif d'épargne et calcul de pourcentage.",
+  "hypothese": "Un rendez-vous quotidien fait revenir, et un score fait partager.",
+  "indicateur": "visites de defi-du-jour et quiz-capitales, clics de partage",
+  "resultat": null,
+  "commit": "défi du jour"
  }
 ]

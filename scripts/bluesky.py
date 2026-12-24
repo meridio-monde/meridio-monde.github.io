@@ -349,7 +349,9 @@ def fmt_outil(items, strat, ctx):
     import outils as o
     fx = ctx["fil"].get("fx", {})
     e = lambda v: o.eur(v).replace(o.NB, " ")
-    txt = {"quiz-economie": "Inflation, PIB, Bourse, dollar : 18 questions pour savoir où vous en êtes.\n\nLa réponse s'affiche tout de suite. Combien sur 18 ?",
+    txt = {"defi-du-jour": "Le défi du jour : quatre capitales et une question d'économie, les mêmes pour tout le monde.\n\nUne minute pour jouer. Combien sur 5 ?",
+           "quiz-capitales": "Kazakhstan, Australie, Côte d'Ivoire : vous connaissez leurs capitales ?\n\nDix questions au hasard, sur l'Europe ou le monde entier.",
+           "quiz-economie": "Inflation, PIB, Bourse, dollar : 18 questions pour savoir où vous en êtes.\n\nLa réponse s'affiche tout de suite. Combien sur 18 ?",
            "calcul-credit-immobilier": f"Emprunter 200 000 € sur 20 ans à 3,5 %, c'est {e(o.mensualite(200000, 20, 3.5))} par mois, hors assurance.\n\nEt pour votre projet ? Le calcul est gratuit et sans inscription.",
            "pouvoir-achat": f"Avec 2 % d'inflation par an, 1 000 € n'achètent plus que l'équivalent de {e(1000 / 1.02 ** 10)} au bout de 10 ans.\n\nFaites le calcul avec votre somme ou votre salaire.",
            "interets-composes": f"100 € par mois pendant 10 ans à 3 % par an donnent {e(o.epargne(0, 100, 3, 10))}, pour 12 000 € versés.\n\nChangez les chiffres pour voir votre cas.",
@@ -359,7 +361,7 @@ def fmt_outil(items, strat, ctx):
     seen = ctx["seen_pages"]
     pid = min(txt, key=lambda k: max((i for i, p in enumerate(seen) if p == k + ".html"), default=-1))
     return {"format": "outil", "rubric": "macroeconomie", "items": [], "link": f"{pid}.html", "cta": "Essayer", "bodies": [txt[pid], txt[pid].split("\n\n")[0]],
-            "card": {"title": o.OUTILS[pid][2].rsplit(" · ", 1)[0], "description": o.OUTILS[pid][3], "kicker": "Outil gratuit", "file": f"img/og/{pid}.jpg"},
+            "card": {"title": o.OUTILS[pid][2].rsplit(" · ", 1)[0], "description": o.OUTILS[pid][3], "kicker": "Jeu gratuit" if pid.startswith(("quiz", "defi")) else "Outil gratuit", "file": f"img/og/{pid}.jpg"},
             "alt": f"Aperçu de l'outil : {o.OUTILS[pid][0]}"}
 
 
