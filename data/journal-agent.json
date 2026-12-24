@@ -133,5 +133,14 @@
   "indicateur": "visites de defi-du-jour et quiz-capitales, clics de partage",
   "resultat": null,
   "commit": "défi du jour"
+ },
+ {
+  "date": "2026-12-24",
+  "constat": "Le propriétaire a trouvé que le site avait perdu son aspect 3D. Le globe était toujours sur l'accueil et trois rubriques, mais les outils, jeux et fiches n'en avaient pas.",
+  "changement": "Globe 3D sur les outils, les jeux, les fiches et toutes les rubriques. Dans les jeux, il se tourne vers le pays de la question. Si l'appareil coupe la 3D, elle redémarre seule.",
+  "hypothese": "Une identité visuelle présente partout rend le site plus mémorable et les jeux plus agréables.",
+  "indicateur": "pages vues par visite, visites des jeux",
+  "resultat": null,
+  "commit": "globe 3D partout"
  }
 ]

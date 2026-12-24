@@ -67,7 +67,7 @@ export function createGlobe(opts = {}) {
   const earthMesh = new T.Mesh(new T.SphereGeometry(1, mobile ? 96 : 160, mobile ? 48 : 80), new T.ShaderMaterial({ uniforms: uni, vertexShader: VS, fragmentShader: FS }));
   earth.add(earthMesh);
   const loader = new T.TextureLoader();
-  const load = (u) => new Promise((ok) => loader.load(u, (t) => { t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); ok(t); }, undefined, () => ok(null)));
+  const load = (u, again = 2) => new Promise((ok) => loader.load(u, (t) => { t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); ok(t); }, undefined, () => (again ? setTimeout(() => load(u, again - 1).then(ok), 1500) : ok(null))));
   const ready = Promise.all([load(opts.day), load(opts.night)]).then(([d, n]) => { if (d) uni.dayT.value = d; if (n) uni.nightT.value = n; uni.ready.value = d ? 1 : 0; requestRender(); return !!d; });
 
   // Atmosphère
@@ -169,12 +169,12 @@ export function createGlobe(opts = {}) {
     const hit = ray.intersectObjects([earthMesh, ...hits])[0]; setHover(hit && hit.object !== earthMesh ? hit.object : null);
   }, { passive: true });
   function setHover(o) { if (o === hover) return; hover = o; canvas.style.cursor = o ? "pointer" : "grab";
-    if (o) { tip.innerHTML = `<div class="gtip"><b style="color:${o.userData.c}">${esc(o.userData.k || "")}</b>${esc(o.userData.title)}<span class="gk">Cliquer pour lire</span></div>`; tip.classList.add("on"); } else tip.classList.remove("on"); requestRender(); }
+    if (o) { tip.innerHTML = `<div class="gtip"><b style="color:${o.userData.c}">${esc(o.userData.k || "")}</b>${esc(o.userData.title)}${o.userData.id ? `<span class="gk">Cliquer pour lire</span>` : ""}</div>`; tip.classList.add("on"); } else tip.classList.remove("on"); requestRender(); }
 
   function requestRender() { dirty = true; if (!running && slot) frame(); }
-  const sunLocal = new T.Vector3();
-  function updateSun() { const s = subsolar(opts.date || new Date()); sunLocal.copy(ll(s.lat, s.lon)).normalize(); }
-  updateSun(); setInterval(updateSun, 60000);
+  const sunLocal = new T.Vector3(), sunT = new T.Vector3(); let jour = null; // jour : longitude à éclairer (jeux, en-têtes) ; sinon, le vrai soleil
+  function updateSun() { const s = jour == null ? subsolar(opts.date || new Date()) : { lat: 18, lon: jour - 25 }; sunT.copy(ll(s.lat, s.lon)).normalize(); }
+  updateSun(); sunLocal.copy(sunT); setInterval(updateSun, 60000);
   const v3 = new T.Vector3(), camDir = new T.Vector3();
   function project() {
     if (!slot) return; const w = slot.clientWidth, h = slot.clientHeight; camDir.copy(cam.position).normalize();
@@ -195,6 +195,7 @@ export function createGlobe(opts = {}) {
     const k = RM ? 1 : 1 - Math.pow(.015, dt);
     rot.x += (tgt.x - rot.x) * k; rot.y += (tgt.y - rot.y) * k; dist += (distT - dist) * k;
     earth.rotation.set(rot.x, rot.y, 0); cam.position.set(0, 0, dist);
+    if (opts.still || RM) sunLocal.copy(sunT); else { sunLocal.lerp(sunT, k); if (sunLocal.lengthSq() < .01) sunLocal.copy(sunT); sunLocal.normalize(); }
     uni.sun.value.copy(sunLocal).applyQuaternion(earth.quaternion); atmo.material.uniforms.sun.value.copy(uni.sun.value);
     arcMats.forEach((m) => (m.uniforms.t.value = RM ? .5 : t));
     pulses.forEach((p) => { const f = RM ? .5 : (t * .7 + p.o) % 1; p.s.scale.setScalar(p.b * (1 + f * 1.1)); p.s.material.opacity = 1 - f * .8; });
@@ -207,12 +208,17 @@ export function createGlobe(opts = {}) {
   const ro = new ResizeObserver(() => size());
   function size() { if (!slot) return; const w = slot.clientWidth, h = slot.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); cam.aspect = w / h; cam.fov = w / h < 1 ? 30 / Math.max(.62, w / h) : 30; cam.updateProjectionMatrix(); frame(); }
 
+  // La tablette ou le téléphone peut couper la 3D pour économiser la mémoire : l'image fixe prend le relais, puis le globe revient.
+  let lost = 0;
+  canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); if (slot) slot.classList.remove("live"); canvas.classList.remove("on"); lost = setTimeout(() => opts.onLost && opts.onLost(), 2500); });
+  canvas.addEventListener("webglcontextrestored", () => { clearTimeout(lost); if (slot) slot.classList.add("live"); canvas.classList.add("on"); size(); requestRender(); });
+
   const api = {
     canvas, ready, focus,
     attach(s) { if (slot) api.detach(); slot = s; s.appendChild(canvas); s.appendChild(overlay); io.observe(s); ro.observe(s); size(); ready.then((ok) => { if (ok && slot === s) { canvas.classList.add("on"); s.classList.add("live"); } }); loop(); },
     detach() { if (!slot) return; io.unobserve(slot); ro.unobserve(slot); slot = null; visible = false; setHover(null); loop(); },
     set(state = {}) {
-      clearLayer(); grow.length = 0;
+      clearLayer(); grow.length = 0; jour = state.jour ?? null; updateSun();
       (state.countries || []).forEach((c) => addCountry(c.iso, c.c));
       (state.pins || []).forEach(addPin);
       (state.arcs || []).forEach((a, i) => { const M = addArc(a.a, a.b, a.c, a.k || 1, i * .17 % 1); if (a.label) { const mid = M.clone().normalize(); const lat = Math.asin(mid.y) / D2R, lon = -Math.atan2(mid.z, mid.x) / D2R; addLabel(lat, lon, a.label, "arc", M.length() * .98); } });
@@ -224,6 +230,7 @@ export function createGlobe(opts = {}) {
     render() { frame(); },
     setDate(d) { opts.date = d; updateSun(); requestRender(); },
     snap(lat, lon, d) { rot.x = tgt.x = faceAngles(lat, lon).x; rot.y = tgt.y = faceAngles(lat, lon).y; dist = distT = d || dist; frame(); },
+    dispose() { clearTimeout(lost); api.detach(); renderer.setAnimationLoop(null); canvas.remove(); overlay.remove(); renderer.dispose(); },
     renderer, scene, cam, earth
   };
   return api;

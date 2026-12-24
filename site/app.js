@@ -16,20 +16,21 @@ function engine() {
       const c = document.createElement("canvas");
       if (!(c.getContext("webgl2") || c.getContext("webgl"))) return null;
       const [{ createGlobe }, geo] = await Promise.all([import("./globe.js"), fetch("data/geo3d.json").then((r) => r.json())]);
-      G = createGlobe({ day: "tex/day.jpg", night: "tex/night.jpg", geo, onPick: (p) => { if (p.id) go("a-" + p.id); } });
+      G = createGlobe({ day: "tex/day.jpg", night: "tex/night.jpg", geo, onLost: relance, onPick: (p) => { if (p.id) go("a-" + p.id); } });
       return G;
-    } catch (e) { console.warn("3D indisponible", e); return null; }
+    } catch (e) { console.warn("3D indisponible", e); gReady = null; if (essais++ < 3) setTimeout(() => { if (!G) mountGlobe(main); }, 3000); return null; } // un échec passager ne coupe plus la 3D
   })();
   return gReady;
 }
+let essais = 0;
+function relance() { if (G) G.dispose(); G = null; gReady = null; if (essais++ < 3) mountGlobe(main); }
 function mountGlobe(root) {
   const slot = root.querySelector(".gslot[data-state]");
   if (G) G.detach();
   if (!slot) return;
-  const st = JSON.parse(slot.dataset.state);
   (window.requestIdleCallback || ((f) => setTimeout(f, 120)))(() => engine().then((g) => {
     if (!g || !slot.isConnected) return;
-    g.attach(slot); g.set(st);
+    g.attach(slot); g.set(JSON.parse(slot.dataset.state));
   }));
 }
 
@@ -243,6 +244,7 @@ const CALC = {
   inflation: (v) => { const k = (1 + v.i / 100) ** v.a; return { r: euro(v.s / k), p: euro(v.s - v.s / k), n: euro(v.s * k) }; },
   salaire: (v) => { const k = (1 + v.h / 100) / (1 + v.i / 100) - 1, s = k > 0.00049 ? "+" : k < -0.00049 ? "−" : ""; return { d: `${s}${dec(Math.abs(k) * 100, 1)}\u00a0%`, m: s + euro(Math.abs(v.s * k)) }; },
 };
+const PLACE = { EUR: [46, 8], USD: [38, -90], GBP: [51, -1], CHF: [46, 7], JPY: [35, 138], CNY: [35, 110] }; // le globe se tourne vers la monnaie choisie
 const dec = (x, n) => x.toLocaleString("fr-FR", { minimumFractionDigits: n, maximumFractionDigits: n });
 const euro = (x) => dec(Math.round(x), 0) + "\u00a0€";
 const mens = (c, a, t) => (t ? (c * t) / 1200 / (1 - (1 + t / 1200) ** (-a * 12)) : c / (a * 12));
@@ -255,7 +257,7 @@ function tools(root) {
       const o = ok ? CALC[box.dataset.calc](v, rates) : {};
       box.querySelectorAll("[data-o]").forEach((b) => { b.textContent = o[b.dataset.o] || "…"; });
     };
-    f.forEach((x) => { x.oninput = run; });
+    f.forEach((x) => { x.oninput = run; if (x.tagName === "SELECT") x.addEventListener("change", () => { const p = PLACE[x.value]; if (G && p) G.focus(p[0], p[1], 4.3); }); });
     const sw = box.querySelector("[data-swap]");
     if (sw) sw.onclick = () => { const [a, b] = box.querySelectorAll("select"); [a.value, b.value] = [b.value, a.value]; run(); };
   });
@@ -269,21 +271,31 @@ function jeu(root) {
   let seed = (jour * 2654435761) >>> 0;
   const rnd = defi ? () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; } : Math.random;
   const mix = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
-  const cap = (z, [pays, ville]) => { const o = mix([ville, ...mix(z.filter((x) => x[1] !== ville)).slice(0, 3).map((x) => x[1])]); return { k: "Quelle est la capitale ?", q: pays, o, g: o.indexOf(ville) }; };
+  const cap = (z, [pays, ville, la, lo]) => { const o = mix([ville, ...mix(z.filter((x) => x[1] !== ville)).slice(0, 3).map((x) => x[1])]); return { k: "Quelle est la capitale ?", q: pays, o, g: o.indexOf(ville), xy: [la, lo] }; };
   const tirage = (zs, n) => mix(zs.flatMap((z) => z.map((x) => [z, x]))).slice(0, n).map(([z, x]) => cap(z, x));
   const zone = { monde: () => zones, europe: () => zones.slice(0, 2), ue: () => zones.slice(0, 1) };
   const vue = box.querySelector(".jq"), fin = box.querySelector(".score");
   let z = "monde", qs, i, ok;
+  const slot = box.querySelector(".gslot");
+  const terre = (x, fini, juste) => { // le globe vole vers le pays ; la ville ne s'affiche qu'après la réponse
+    if (!slot) return;
+    const c = !fini ? "#4fd8eb" : juste ? "#6fd39a" : "#ff7a5c";
+    const st = x.xy ? { pins: [{ lat: x.xy[0], lon: x.xy[1], c, lead: true, title: x.q, k: "" }], labels: [{ lat: x.xy[0], lon: x.xy[1], html: `<span>${esc(fini ? x.o[x.g] : x.q)}</span>` }], focus: [x.xy[0], x.xy[1], 4.3], jour: x.xy[1] } : { focus: [30, 10, 4.3], jour: 10 };
+    slot.dataset.state = JSON.stringify(st);
+    if (G) G.set(st);
+  };
   const start = () => {
     qs = defi ? [...tirage(zones, 4), ((x) => ({ k: "Économie", q: x[0], o: x[1], g: x[2] }))(e[((jour % e.length) + e.length) % e.length])] : tirage(zone[z](), 10);
     i = 0; ok = []; fin.hidden = true; vue.hidden = false; montre(false);
   };
   const montre = (focus) => {
     const x = qs[i];
+    terre(x);
     vue.innerHTML = `<p class="jp"><span>${esc(x.k)}</span><span>${i + 1} / ${qs.length}</span></p><h2>${esc(x.q)}</h2><div class="qo">${x.o.map((o) => `<button type="button">${esc(o)}</button>`).join("")}</div><p class="qz" aria-live="polite"></p><button class="btn kofi" type="button" data-suite hidden>${i + 1 < qs.length ? "Question suivante" : "Voir mon score"}</button>`;
     const bs = [...vue.querySelectorAll(".qo button")], suite = vue.querySelector("[data-suite]");
     bs.forEach((b, j) => { b.onclick = () => {
       ok.push(j === x.g);
+      terre(x, true, j === x.g);
       bs.forEach((y, k) => { y.disabled = true; y.classList.toggle("good", k === x.g); y.classList.toggle("bad", k === j && j !== x.g); });
       vue.querySelector(".qz").textContent = j === x.g ? "Bonne réponse !" : `Raté. La bonne réponse : ${x.o[x.g]}.`;
       suite.hidden = false; suite.focus({ preventScroll: true });

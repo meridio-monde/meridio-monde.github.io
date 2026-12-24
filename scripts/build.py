@@ -35,6 +35,7 @@ from zoneinfo import ZoneInfo
 import articles
 import croissance
 import outils
+import relief
 import fraicheur
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -587,6 +588,7 @@ def main():
     base = base_url()
     ser_p = DATA / "series.json"
     outils.apply(P, rates, fx, json.loads(ser_p.read_text(encoding="utf-8")) if ser_p.exists() else {}, base)
+    relief.apply(P)
     croissance.apply(P, CFG, base, RUBRICS)
 
     if DIST.exists():

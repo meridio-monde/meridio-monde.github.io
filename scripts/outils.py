@@ -13,6 +13,7 @@ from html import escape
 
 import capitales
 import croissance
+import relief
 
 NB = "\u00a0"
 MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
@@ -267,13 +268,13 @@ def p_quiz(P: dict, base: str) -> str:
 
 def _jeu(mode: str, data: dict, avant: str, base: str) -> str:
     url = f"{base}{'defi-du-jour' if mode == 'defi' else 'quiz-capitales'}.html"
-    return (f'<div class="jeu" data-jeu="{mode}" data-pool="{esc(json.dumps(data, ensure_ascii=False, separators=(",", ":")))}">{avant}<div class="jq" tabindex="-1"></div>'
+    return (f'<div class="jeu" data-jeu="{mode}" data-pool="{esc(json.dumps(data, ensure_ascii=False, separators=(",", ":")))}">{avant}<div class="j2"><div class="jg3">{relief.globe({"focus": [30, 10, 4.3], "jour": 10}, "Globe 3D : il se tourne vers le pays de la question")}</div><div class="jc"><div class="jq" tabindex="-1"></div>'
             f'<div class="score" hidden><b></b><p class="gr"></p><p></p><button class="btn kofi" data-share="{esc(url)}" data-title="Meridio" type="button">Partager mon score</button>'
-            + ('<button class="btn" data-rejouer type="button">Rejouer</button>' if mode != "defi" else "") + "</div></div>")
+            + ('<button class="btn" data-rejouer type="button">Rejouer</button>' if mode != "defi" else "") + "</div></div></div></div>")
 
 
 def _zones() -> dict:
-    return {z: [x for x in v if x[0] not in capitales.FACILES] for z, v in capitales.ZONES.items()}
+    return {z: [[*x, *capitales.XY[x[0]]] for x in v if x[0] not in capitales.FACILES] for z, v in capitales.ZONES.items()}
 
 
 def p_defi(P: dict, base: str) -> str:

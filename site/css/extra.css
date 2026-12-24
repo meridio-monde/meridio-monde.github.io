@@ -131,4 +131,28 @@ fieldset[data-quiz] button.bad{opacity:1;border-color:#ff7a5c;background:rgba(25
 .outil .wrap.pgh{padding-top:clamp(26px,4vw,48px);padding-bottom:20px;margin-top:0}
 @media (max-width:560px){.outil .wrap.pgh h1{margin-top:6px}.jq{padding:18px}.jq h2{margin:6px 0 14px}.jq .qo{gap:8px}.outil .pgh .lede{margin-bottom:0}}
 .caps span,.caps b{min-width:0;overflow-wrap:anywhere}
-.jeu,.outil .txt{overflow-x:clip}
+.outil .txt{overflow-x:clip}
+
+/* globe 3D en tête de page et dans les jeux */
+.h3d{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:10px 30px;align-items:center}
+.h3d .gslot{height:clamp(250px,30vw,390px)}
+.outil .wrap.pgh.h3d{padding-top:14px;padding-bottom:14px}
+header.h3d.container-m{padding-top:14px;padding-bottom:26px;max-width:1240px}
+.gslot canvas{cursor:grab}
+.jeu{max-width:none;overflow:visible}
+.j2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:center}
+.j2 .jg3{order:2}
+.j2 .gslot{height:min(56vh,480px)}
+@media (max-width:760px){
+.h3d{display:flex;flex-direction:column-reverse;align-items:stretch;gap:0}
+.h3d .gslot{height:190px;margin:0 -10px}
+.outil .wrap.pgh.h3d{padding-top:4px}
+.j2{grid-template-columns:1fr;gap:4px}
+.j2 .jg3{order:0}
+.j2 .gslot{height:200px}
+.jeuP .pgh .eyebrow{display:none}
+.rh.g3 .gslot{height:70vw}
+}
+.view.pg:has(.h3d){padding-top:0}
+.wrap.pgh.h3d{padding-top:14px;padding-bottom:14px}
+@media (max-width:760px){.outil:has(.jeu) .pgh .lede,.outil:has(.jeu) .pgh .eyebrow{display:none}.outil:has(.jeu) .wrap.pgh{padding-top:14px;padding-bottom:10px}.j2 .gslot{height:170px}.zones{gap:6px;margin:0 0 6px}.zones .btn{padding:7px 12px;font-size:14px}}
