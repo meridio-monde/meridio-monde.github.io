@@ -1,38 +1,38 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T12:18+00:00",
- "generated_fr": "24 déc. 2026 · 13 h 18",
+ "generated": "2026-12-24T14:05+00:00",
+ "generated_fr": "24 déc. 2026 · 15 h 05",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 117
+   "n": 122
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 26
+   "n": 23
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 1
+   "n": 4
   },
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 3
+   "n": 2
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 19
+   "n": 18
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 16
+   "n": 14
   },
   {
    "id": "societe",
@@ -42,19 +42,20 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 14
+   "n": 13
   }
  ],
  "sources": {
-  "RFI": 47,
-  "France 24": 50,
-  "Le Monde · International": 42,
-  "Le Monde · Pixels": 13,
-  "Le Monde · Économie": 21,
-  "Le Monde · Planète": 15,
+  "Le Monde · International": 47,
+  "Le Monde · Économie": 18,
+  "RFI": 49,
+  "France 24": 47,
+  "Le Monde · Planète": 12,
+  "Le Monde · Pixels": 12,
   "BCE": 1,
-  "Le Monde · Sciences": 5,
-  "ONU Info": 6
+  "Le Monde · Sciences": 6,
+  "ONU Info": 6,
+  "Le Monde · Argent": 2
  },
  "feeds": [
   {
@@ -65,7 +66,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 23
+   "n": 24
   },
   {
    "name": "ONU Info",
@@ -145,7 +146,7 @@
    "2026-12-21": 26,
    "2026-12-22": 12,
    "2026-12-23": 0,
-   "2026-12-24": 4,
+   "2026-12-24": 14,
    "2026-12-25": 0
   },
   "pages": [
@@ -158,37 +159,37 @@
    {
     "path": "/geopolitique.html",
     "title": "Géopolitique · Meridio",
-    "count": 5,
+    "count": 6,
     "event": false
    },
    {
     "path": "/technologie.html",
     "title": "Technologie & IA · Meridio",
-    "count": 5,
+    "count": 6,
     "event": false
    },
    {
     "path": "/entreprises.html",
     "title": "Entreprises · Meridio",
-    "count": 5,
+    "count": 6,
     "event": false
    },
    {
     "path": "/marches.html",
     "title": "Marchés & Finance · Meridio",
-    "count": 5,
+    "count": 6,
     "event": false
    },
    {
     "path": "/macroeconomie.html",
     "title": "Macroéconomie · Meridio",
-    "count": 5,
+    "count": 6,
     "event": false
    },
    {
     "path": "/energie-climat.html",
     "title": "Énergie & Climat · Meridio",
-    "count": 3,
+    "count": 4,
     "event": false
    },
    {
@@ -198,14 +199,14 @@
     "event": false
    },
    {
-    "path": "/indicateurs.html",
-    "title": "Indicateurs et marchés · Meridio",
+    "path": "/soutenir.html",
+    "title": "Soutenir Meridio · Meridio",
     "count": 2,
     "event": false
    },
    {
-    "path": "/a-ukraine-treves.html",
-    "title": "Ukraine : Moscou annonce trois trêves de 48 heures pour les fêtes · Meridio",
+    "path": "/indicateurs.html",
+    "title": "Indicateurs et marchés · Meridio",
     "count": 2,
     "event": false
    }
@@ -213,7 +214,7 @@
   "refs": [
    {
     "name": "(direct)",
-    "count": 47
+    "count": 57
    },
    {
     "name": "github.com",
@@ -224,9 +225,9 @@
     "count": 1
    }
   ],
-  "total_30d": 58,
+  "total_30d": 68,
   "partages": 0,
-  "soutenir_views": 1,
+  "soutenir_views": 2,
   "kofi_clicks": 1,
   "bluesky_30d": 1,
   "bluesky_by_day": {}
@@ -313,11 +314,11 @@
    "2026-12-21": 0,
    "2026-12-22": 2,
    "2026-12-23": 2,
-   "2026-12-24": 2
+   "2026-12-24": 1
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
-   "followers": 2,
+   "followers": 1,
    "posts": 4,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
@@ -328,12 +329,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-24T12:19+00:00",
-   "followers": 2
+   "at": "2026-12-24T14:05+00:00",
+   "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-24T11:45+00:00",
+   "at": "2026-12-24T12:20+00:00",
    "note": "à jour"
   },
   "post": {
@@ -479,6 +480,15 @@
    "indicateur": "visites de defi-du-jour et quiz-capitales, clics de partage",
    "resultat": null,
    "commit": "défi du jour"
+  },
+  {
+   "date": "2026-12-24",
+   "constat": "Le propriétaire a trouvé que le site avait perdu son aspect 3D. Le globe était toujours sur l'accueil et trois rubriques, mais les outils, jeux et fiches n'en avaient pas.",
+   "changement": "Globe 3D sur les outils, les jeux, les fiches et toutes les rubriques. Dans les jeux, il se tourne vers le pays de la question. Si l'appareil coupe la 3D, elle redémarre seule.",
+   "hypothese": "Une identité visuelle présente partout rend le site plus mémorable et les jeux plus agréables.",
+   "indicateur": "pages vues par visite, visites des jeux",
+   "resultat": null,
+   "commit": "globe 3D partout"
   }
  ],
  "agent_actif": true,
