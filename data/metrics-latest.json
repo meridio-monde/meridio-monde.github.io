@@ -1,13 +1,13 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T09:33+00:00",
- "generated_fr": "24 déc. 2026 · 10 h 33",
+ "generated": "2026-12-24T09:56+00:00",
+ "generated_fr": "24 déc. 2026 · 10 h 56",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 119
+   "n": 117
   },
   {
    "id": "macroeconomie",
@@ -32,7 +32,7 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 15
+   "n": 17
   },
   {
    "id": "societe",
@@ -46,13 +46,13 @@
   }
  ],
  "sources": {
-  "France 24": 49,
+  "France 24": 48,
+  "Le Monde · Planète": 15,
   "Le Monde · Économie": 21,
   "RFI": 47,
   "Le Monde · International": 43,
   "Le Monde · Pixels": 13,
   "BCE": 1,
-  "Le Monde · Planète": 14,
   "Le Monde · Sciences": 6,
   "ONU Info": 6
  },
@@ -65,7 +65,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 23
+   "n": 24
   },
   {
    "name": "ONU Info",
@@ -328,7 +328,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-24T09:33+00:00",
+   "at": "2026-12-24T09:56+00:00",
    "followers": 2
   },
   "profil": {
@@ -470,6 +470,15 @@
    "indicateur": "visites des pages d'outils et visites venues de Google et Bing",
    "resultat": null,
    "commit": "outils et quiz"
+  },
+  {
+   "date": "2026-12-24",
+   "constat": "Rien sur le site ne donnait envie de revenir chaque jour ni d'envoyer un lien à un proche.",
+   "changement": "Défi du jour (5 questions identiques pour tous, score à partager), quiz des capitales avec la liste, objectif d'épargne et calcul de pourcentage.",
+   "hypothese": "Un rendez-vous quotidien fait revenir, et un score fait partager.",
+   "indicateur": "visites de defi-du-jour et quiz-capitales, clics de partage",
+   "resultat": null,
+   "commit": "défi du jour"
   }
  ],
  "agent_actif": true,
