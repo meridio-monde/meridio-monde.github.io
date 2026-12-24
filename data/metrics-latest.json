@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T08:48+00:00",
- "generated_fr": "24 déc. 2026 · 9 h 48",
+ "generated": "2026-12-24T08:51+00:00",
+ "generated_fr": "24 déc. 2026 · 9 h 51",
  "items": 200,
  "rubrics": [
   {
@@ -328,7 +328,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-24T08:49+00:00",
+   "at": "2026-12-24T08:51+00:00",
    "followers": 2
   },
   "profil": {
@@ -452,6 +452,15 @@
    "indicateur": "partages et clics Ko-fi",
    "resultat": null,
    "commit": "partage et soutien"
+  },
+  {
+   "date": "2026-12-24",
+   "constat": "Schémas des 11 fiches « Comprendre » invisibles et simulateur de crédit inactif.",
+   "changement": "Schémas affichés, simulateur branché et annoncé dans le titre Google de la fiche.",
+   "hypothese": "Des fiches complètes retiennent mieux les lecteurs venus de Google.",
+   "indicateur": "vues des fiches « Comprendre »",
+   "resultat": null,
+   "commit": "fiches réparées"
   }
  ],
  "agent_actif": true,
