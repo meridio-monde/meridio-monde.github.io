@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T06:41+00:00",
- "generated_fr": "24 déc. 2026 · 7 h 41",
+ "generated": "2026-12-24T06:43+00:00",
+ "generated_fr": "24 déc. 2026 · 7 h 43",
  "items": 200,
  "rubrics": [
   {
@@ -287,6 +287,24 @@
     "quotes": 0,
     "visits": 0,
     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreib32mimqfibmylks5zjt4wf27pdjwf2bnak5peb5ts63tch2ju7bq"
+   },
+   {
+    "date": "2026-12-24",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5fi3ezzsw2p",
+    "cid": "bafyreihtjfn6fjwiaygb432ddjyrlqa6chs76bi7sbqkfqzm3umefwjazy",
+    "format": "chiffre",
+    "rubric": "marches",
+    "link": "https://meridio-monde.github.io/fil.html?utm_source=bluesky&utm_campaign=2026-12-24",
+    "page": "fil.html",
+    "image": true,
+    "text": "Le chiffre du jour : 1 € = 1,0678 $\n\n1 euro vaut 1,0678 dollar selon le taux de référence publié par la BCE le 23 déc. (BCE)\n\n→ meridio-monde.github.io\n#bourse #finance",
+    "sources": [],
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": 0,
+    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreicvog7t4oxxabw26klj6qfi6hwpth2o5bydifemcpfrnarfw63azi"
    }
   ],
   "followers": {
@@ -298,7 +316,7 @@
   "profile": {
    "handle": "meridio-world.bsky.social",
    "followers": 2,
-   "posts": 3,
+   "posts": 4,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
    "pinned": true,
@@ -308,19 +326,19 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-24T06:41+00:00",
+   "at": "2026-12-24T06:43+00:00",
    "followers": 2
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-23T12:11+00:00",
+   "at": "2026-12-24T06:42+00:00",
    "note": "à jour"
   },
   "post": {
    "ok": true,
-   "at": "2026-12-23T06:42+00:00",
-   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5cxmnjw7q2f",
-   "format": "essentiel",
+   "at": "2026-12-24T06:42+00:00",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5fi3ezzsw2p",
+   "format": "chiffre",
    "image": true
   }
  },
@@ -387,6 +405,15 @@
    "indicateur": "visites sur 30 jours affichées chaque matin",
    "resultat": null,
    "commit": "faux zéro GoatCounter"
+  },
+  {
+   "date": "2026-12-24",
+   "constat": "L'agenda annonçait la fin de la trêve commerciale États-Unis-Chine au 10 janvier, alors qu'elle vient d'être prolongée.",
+   "changement": "Date corrigée au 10 juillet 2027 dans l'agenda et la page Géopolitique, avec la source.",
+   "hypothese": "Aucune échéance périmée affichée.",
+   "indicateur": "aucun",
+   "resultat": "corrigé",
+   "commit": "trêve prolongée"
   }
  ],
  "agent_actif": true,
