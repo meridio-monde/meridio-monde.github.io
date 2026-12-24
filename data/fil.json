@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:43+00:00",
+ "updated": "2026-12-24T06:45+00:00",
  "items": [
   {
    "t": "Liban: le Hezbollah intensifie les blocages à Beyrouth et promet de poursuivre la mobilisation",
@@ -462,6 +462,48 @@
    "s": "Le Monde · International",
    "r": "sciences",
    "d": "2026-12-23T12:05+00:00"
+  },
+  {
+   "t": "Catherine Pollard nommée Secrétaire générale par intérim de l'ONU",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160062",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-23T12:00+00:00"
+  },
+  {
+   "t": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160061",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-23T12:00+00:00"
+  },
+  {
+   "t": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160059",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-23T12:00+00:00"
+  },
+  {
+   "t": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-23T12:00+00:00"
+  },
+  {
+   "t": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
+   "s": "ONU Info",
+   "r": "sciences",
+   "d": "2026-12-23T12:00+00:00"
+  },
+  {
+   "t": "Soudan : dans l’État du Nil Bleu, près de 380 000 personnes contraintes de fuir",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160057",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-23T12:00+00:00"
   },
   {
    "t": "Gaza: 43 Palestiniens évacués lors de la visite de Jean-Noël Barrot à Kerem Shalom",
@@ -1358,48 +1400,6 @@
    "s": "Le Monde · International",
    "r": "geopolitique",
    "d": "2026-12-22T10:30+00:00"
-  },
-  {
-   "t": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard pour prendre la direction par intérim",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T10:23+00:00"
-  },
-  {
-   "t": "Egypte : une tombe liée à la famille de Ramsès II découverte au sud du Caire",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-egypte-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii-d%C3%A9couverte-au-sud-du-caire",
-   "s": "France 24",
-   "r": "sciences",
-   "d": "2026-12-22T10:14+00:00"
-  },
-  {
-   "t": "Procès Bolloré: l'opposant togolais Jean-Pierre Fabre demande des comptes à Faure Gnassingbé",
-   "u": "https://www.rfi.fr/fr/afrique/20261222-proc%C3%A8s-bollor%C3%A9-l-opposant-togolais-jean-pierre-fabre-demande-des-comptes-%C3%A0-faure-gnassingb%C3%A9",
-   "s": "RFI",
-   "r": "societe",
-   "d": "2026-12-22T10:11+00:00"
-  },
-  {
-   "t": "Au Liban, Macron plaide pour le déploiement d'une nouvelle \"mission multinationale\" après la Finul",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261222-au-liban-macron-plaide-pour-le-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-22T10:05+00:00"
-  },
-  {
-   "t": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges",
-   "u": "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
-   "s": "Le Monde · Sciences",
-   "r": "technologie",
-   "d": "2026-12-22T10:00+00:00"
-  },
-  {
-   "t": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-22T09:55+00:00"
   }
  ],
  "fx": {

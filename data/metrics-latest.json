@@ -1,13 +1,13 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T06:43+00:00",
- "generated_fr": "24 déc. 2026 · 7 h 43",
+ "generated": "2026-12-24T06:45+00:00",
+ "generated_fr": "24 déc. 2026 · 7 h 45",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 121
+   "n": 124
   },
   {
    "id": "macroeconomie",
@@ -27,7 +27,7 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 20
+   "n": 18
   },
   {
    "id": "energie-climat",
@@ -37,7 +37,7 @@
   {
    "id": "societe",
    "label": "Société",
-   "n": 4
+   "n": 3
   },
   {
    "id": "sciences",
@@ -46,14 +46,14 @@
   }
  ],
  "sources": {
-  "RFI": 47,
+  "RFI": 46,
   "Le Monde · International": 44,
   "Le Monde · Économie": 19,
   "Le Monde · Planète": 15,
-  "Le Monde · Sciences": 7,
-  "Le Monde · Pixels": 14,
-  "France 24": 52,
-  "ONU Info": 2
+  "Le Monde · Sciences": 6,
+  "Le Monde · Pixels": 13,
+  "France 24": 49,
+  "ONU Info": 8
  },
  "feeds": [
   {
@@ -68,8 +68,8 @@
   },
   {
    "name": "ONU Info",
-   "ok": false,
-   "n": 0
+   "ok": true,
+   "n": 30
   },
   {
    "name": "Le Monde · International",
@@ -326,7 +326,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-24T06:43+00:00",
+   "at": "2026-12-24T06:45+00:00",
    "followers": 2
   },
   "profil": {
@@ -414,6 +414,15 @@
    "indicateur": "aucun",
    "resultat": "corrigé",
    "commit": "trêve prolongée"
+  },
+  {
+   "date": "2026-12-24",
+   "constat": "Flux ONU Info illisible depuis ce matin.",
+   "changement": "Lecture des réponses compressées par le serveur source.",
+   "hypothese": "Le flux redevient lisible.",
+   "indicateur": "sources en service",
+   "resultat": null,
+   "commit": "flux ONU Info"
   }
  ],
  "agent_actif": true,
@@ -433,11 +442,6 @@
    "p": 2,
    "k": "légal",
    "t": "Compléter l'identité de l'éditeur (nom, adresse) dans config.json : obligatoire dès le premier don reçu sur Ko-fi."
-  },
-  {
-   "p": 2,
-   "k": "contenu",
-   "t": "Flux en panne : ONU Info. Vérifier l'adresse ou le remplacer."
   },
   {
    "p": 2,

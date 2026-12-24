@@ -74,16 +74,16 @@
  {
   "date": "2026-12-24",
   "items": 200,
-  "feeds_ok": 10,
+  "feeds_ok": 11,
   "feeds": 11,
   "rub": {
-   "geopolitique": 121,
+   "geopolitique": 124,
    "macroeconomie": 23,
    "marches": 1,
    "entreprises": 3,
-   "technologie": 20,
+   "technologie": 18,
    "energie-climat": 15,
-   "societe": 4,
+   "societe": 3,
    "sciences": 13
   },
   "visits_yesterday": 0,
