@@ -27,6 +27,7 @@ import shutil
 import sys
 import unicodedata
 import urllib.request
+import zlib
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -118,7 +119,12 @@ def get(url: str, timeout=20) -> bytes:
     ua = "MeridioBot/1.0 (agregateur de titres; " + (base_url() or "site en construction") + ")"
     req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/rss+xml, application/xml, text/xml, text/csv, */*"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read(3_000_000)
+        raw = r.read(3_000_000)
+    if raw[:2] == b"\x1f\x8b":  # certains serveurs compressent sans qu'on le demande
+        raw = zlib.decompressobj(31).decompress(raw, 20_000_000)
+    elif raw[:1] not in (b"<", b"\xef") and b"<" not in raw[:200]:
+        print(f"  ? réponse inattendue de {url} : {raw[:12]!r}", file=sys.stderr)
+    return raw
 
 
 # ---------- collecte du fil ----------

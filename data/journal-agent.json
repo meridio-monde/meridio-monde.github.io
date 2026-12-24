@@ -70,5 +70,14 @@
   "indicateur": "aucun",
   "resultat": "corrigé",
   "commit": "trêve prolongée"
+ },
+ {
+  "date": "2026-12-24",
+  "constat": "Flux ONU Info illisible depuis ce matin.",
+  "changement": "Lecture des réponses compressées par le serveur source.",
+  "hypothese": "Le flux redevient lisible.",
+  "indicateur": "sources en service",
+  "resultat": null,
+  "commit": "flux ONU Info"
  }
 ]
