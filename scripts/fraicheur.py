@@ -127,7 +127,7 @@ def section_rubrique(items, rid, rubrics, fr_date, now) -> str:
 
 
 # ---------- repères chiffrés ----------
-def fetch_rates(get, old: dict) -> dict:
+def fetch_rates(get, old: dict, series: dict | None = None) -> dict:
     """Séries publiques sans clé. Une série en panne garde sa dernière valeur connue, toujours datée."""
     out = dict(old or {})
     for key, sid in (("bce", "ECBDFR"), ("fed_haut", "DFEDTARU"), ("fed_bas", "DFEDTARL"), ("brent", "DCOILBRENTEU"), ("us10", "DGS10")):
@@ -136,8 +136,18 @@ def fetch_rates(get, old: dict) -> dict:
             raw = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={start}").decode("utf-8")
             rows = [(r[0], float(r[1])) for r in list(csv.reader(io.StringIO(raw)))[1:] if len(r) > 1 and r[1] not in ("", ".")]
             out[key] = _last_change(rows)
+            if series is not None and key in ("brent", "us10"):
+                series[key] = [list(r) for r in sorted(rows)[-130:]]
         except Exception as e:
             print(f"  ! {sid} : {e}"[:200], file=sys.stderr)
+    if series is not None:
+        try:
+            url = "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=130&format=csvdata"
+            rows = [(r["TIME_PERIOD"], float(r["OBS_VALUE"])) for r in csv.DictReader(io.StringIO(get(url).decode("utf-8"))) if r.get("OBS_VALUE")]
+            if rows:
+                series["usd"] = [list(r) for r in sorted(rows)]
+        except Exception as e:
+            print(f"  ! série euro/dollar : {e}"[:200], file=sys.stderr)
     print("  Repères : " + ", ".join(f"{k} {v['v']} ({v['d']})" for k, v in out.items()))
     return out
 

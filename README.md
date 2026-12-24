@@ -69,7 +69,14 @@ python3 -m http.server -d dist 8000
 - **Bouton d'arrêt** : `"agent_actif": false` dans `config.json` stoppe les posts et l'agent.
 - **Essais sans publier** : `python scripts/bluesky.py exemples --out exemples` ou `python scripts/bluesky.py post --dry-run --out essai` (nécessite Pillow).
 - **Relancer à la main** : Actions > Publier Meridio > Run workflow, choix Bluesky « rien », « profil » ou « tout » (un post par jour au maximum).
-- Polices DejaVu : voir `scripts/fonts/LICENSE-DejaVu.txt`.
+- **Formats** : `essentiel` (carrousel sur vue satellite), `explique` (carte cliquable vers une fiche), `chiffre` (courbe, données dans `data/series.json`), `quiz` (question tirée des fiches), `article` (article du lundi, une fois), `soutien`. Un format sans matière laisse la place au suivant.
+- Polices (Space Grotesk, Inter, DejaVu) : licences dans `scripts/fonts/`.
+
+## Visibilité et revenus
+
+`scripts/croissance.py` gère les titres et descriptions Google (`SEO`), les liens internes lisibles par les robots, les quiz (`QUIZ` donne la bonne réponse), les boutons de partage et l'encart Ko-fi. Aucun appel au don sur Géopolitique, Société ou un sujet lié à un conflit. Les images d'aperçu sont dans `site/img/og/`.
+
+Étapes des revenus, à proposer au propriétaire et jamais activées seules : dons et guide PDF sur Ko-fi dès maintenant ; livres en lien partenaire signalé vers 1 000 visites par mois ; lettre payante ou publicité sans cookie vers 10 000.
 
 ## Article du lundi
 

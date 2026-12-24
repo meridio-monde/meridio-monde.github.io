@@ -79,5 +79,32 @@
   "indicateur": "sources en service",
   "resultat": null,
   "commit": "flux ONU Info"
+ },
+ {
+  "date": "2026-12-24",
+  "constat": "Posts Bluesky trop semblables, titres coupés, aucune visite mesurée depuis les posts du 23 et du 24.",
+  "changement": "Quatre nouveaux formats : carrousel sur vue satellite, courbe, carte cliquable, quiz. Titres jamais coupés. L'article du lundi aura son post.",
+  "hypothese": "Des images variées et une carte cliquable amènent plus de visites.",
+  "indicateur": "visites et interactions par format",
+  "resultat": null,
+  "commit": "nouveaux posts"
+ },
+ {
+  "date": "2026-12-24",
+  "constat": "Google ne pouvait pas suivre les liens internes (« #page »), les descriptions étaient brouillonnes et l'image d'aperçu identique partout.",
+  "changement": "Vraies adresses pour chaque page, titres et descriptions réécrits, 22 images d'aperçu, fil d'Ariane pour Google.",
+  "hypothese": "Plus de pages indexées, puis des visites venues de Google.",
+  "indicateur": "visites venues de Google, pages indexées",
+  "resultat": null,
+  "commit": "liens et référencement"
+ },
+ {
+  "date": "2026-12-24",
+  "constat": "Quiz sans réponse, Ko-fi peu visible, aucun moyen de partager une page.",
+  "changement": "Quiz corrigés, bouton Soutenir en haut du site, encarts de partage et de don en fin de page, sauf sur les sujets graves.",
+  "hypothese": "Plus de partages et de premiers clics vers Ko-fi.",
+  "indicateur": "partages et clics Ko-fi",
+  "resultat": null,
+  "commit": "partage et soutien"
  }
 ]

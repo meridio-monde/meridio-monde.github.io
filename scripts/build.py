@@ -33,6 +33,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import articles
+import croissance
 import fraicheur
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -122,7 +123,7 @@ def get(url: str, timeout=20) -> bytes:
         raw = r.read(3_000_000)
     if raw[:2] == b"\x1f\x8b":  # certains serveurs compressent sans qu'on le demande
         raw = zlib.decompressobj(31).decompress(raw, 20_000_000)
-    elif raw[:1] not in (b"<", b"\xef") and b"<" not in raw[:200]:
+    elif raw[:1] not in (b"<", b"\xef") and b"<" not in raw[:200] and "csv" not in url:
         print(f"  ? réponse inattendue de {url} : {raw[:12]!r}", file=sys.stderr)
     return raw
 
@@ -292,15 +293,21 @@ def page_fil(items: list, fx: dict, updated: str) -> str:
 
 def page_soutenir() -> str:
     s = CFG.get("support", {})
-    def btn(url, label):
-        return f'<a class="btn" href="{esc(url)}" rel="noopener" target="_blank">{label}</a>' if url else '<span class="small">Bientôt disponible</span>'
+    who = CFG.get("bluesky_handle", "")
+
+    def card(url, titre, texte, label):  # une formule n'apparaît que si son lien existe
+        return (f'<div><h3>{titre}</h3><p>{texte}</p><a class="btn kofi" href="{esc(url)}" rel="noopener" target="_blank">{label}</a></div>') if url else ""
+    cards = (card(s.get("kofi"), "Offrir un café", "Un don du montant de votre choix, sur Ko-fi. Pas de compte Meridio à créer.", "Donner sur Ko-fi")
+             + card(s.get("liberapay") or s.get("stripe_payment_link"), "Soutien mensuel", "Un petit montant chaque mois, résiliable à tout moment.", "Soutenir chaque mois")
+             + card(s.get("premium_newsletter"), "Meridio+", "Une lettre approfondie chaque semaine.", "S\'abonner")
+             + '<div><h3>Partager</h3><p>C\'est gratuit et c\'est ce qui aide le plus un jeune site. Envoyez Meridio à une personne que cela peut intéresser.</p>'
+               f'<button class="btn" data-share="{esc(base_url())}" data-title="Meridio, l\'actualité du monde expliquée simplement" type="button">Partager Meridio</button></div>'
+             + (f'<div><h3>Suivre</h3><p>Un post chaque matin sur Bluesky, avec les titres du jour ou une notion expliquée.</p>'
+                f'<a class="btn" href="https://bsky.app/profile/{esc(who)}" rel="noopener" target="_blank">Suivre sur Bluesky</a></div>' if who else ""))
     return ('<div class="view pg legal"><div class="wrap pgh"><p class="eyebrow">Soutenir</p><h1>Soutenir Meridio</h1>'
             '<p class="lede">Meridio est gratuit, sans publicité et sans traceur. S\'il vous sert, un café aide à le faire vivre.</p></div>'
-            '<div class="wrap" style="padding-bottom:60px"><div class="cards3">'
-            f'<div><h3>Un café, une fois</h3><p>Un don ponctuel, du montant de votre choix.</p>{btn(s.get("kofi"), "Faire un don")}</div>'
-            f'<div><h3>Soutien mensuel</h3><p>Un petit montant chaque mois, résiliable à tout moment.</p>{btn(s.get("liberapay") or s.get("stripe_payment_link"), "Soutenir chaque mois")}</div>'
-            f'<div><h3>Meridio+</h3><p>La lettre approfondie : un dossier par semaine, les chiffres commentés, les questions des lecteurs.</p>{btn(s.get("premium_newsletter"), "S\'abonner")}</div>'
-            '</div><section><h2>Ce qui reste gratuit</h2><p>La une, les articles, le fil du jour, les indicateurs, le dictionnaire et les fiches « Comprendre » restent '
+            f'<div class="wrap" style="padding-bottom:60px"><div class="cards3">{cards}</div>'
+            '<section><h2>Ce qui reste gratuit</h2><p>La une, les articles, le fil du jour, les indicateurs, le dictionnaire et les fiches « Comprendre » restent '
             'gratuits. Vos dons aident à développer le site et à publier de nouveaux articles.</p></section>'
             '<section><h2>Paiements</h2><p>Les paiements sont traités directement par la plateforme choisie ; Meridio ne voit jamais vos données bancaires. '
             'Voir la page <a href="#confidentialite">Confidentialité</a>.</p></section></div></div>')
@@ -458,7 +465,7 @@ def og_image(pid: str) -> str:
     for p in (f"img/photos/{slug}.jpg", f"img/orb/{slug}.jpg"):
         if slug and (SITE / p).exists():
             return p
-    return "img/globe-poster.jpg"
+    return f"img/og/{pid}.jpg" if (SITE / f"img/og/{pid}.jpg").exists() else "img/og/une.jpg"
 
 
 def file_of(pid: str) -> str:
@@ -484,14 +491,15 @@ def render(shell: str, pid: str, page: dict, edition: str, base: str) -> str:
     gc = CFG.get("goatcounter_code", "").strip()
     importmap = re.search(r'<script type="importmap">(.*?)</script>', shell, re.S).group(1)
     title = page.get("t") or "Meridio"
-    desc = describe(pid, page["h"])
+    desc = page.get("d") or describe(pid, page["h"])
     canon = base + ("" if pid == "une" else file_of(pid)) if base else ""
     img = (base + og_image(pid)) if base else og_image(pid)
     jsonld = ""
     if pid.startswith("a-"):
         d = article_date(page["h"])
         data = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": title.split(" · ")[0][:110], "description": desc,
-                "image": [img], "inLanguage": "fr", "publisher": {"@type": "Organization", "name": "Meridio"}}
+                "image": [img], "inLanguage": "fr", "author": {"@type": "Organization", "name": "Meridio", "url": base},
+                "publisher": {"@type": "Organization", "name": "Meridio"}}
         if d:
             data["datePublished"] = d.isoformat()
         if canon:
@@ -502,6 +510,7 @@ def render(shell: str, pid: str, page: dict, edition: str, base: str) -> str:
         if base:
             data["url"] = base
         jsonld = '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
+    jsonld += croissance.breadcrumb(pid, title, page.get("rub"), base)
     analytics = ""
     if gc:
         analytics = (f'<script src="gc-init.js"></script>\n<script data-goatcounter="https://{esc(gc)}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
@@ -552,7 +561,10 @@ def main():
         print("Collecte des flux…")
         items, fresh = collect(old)
         fx = ecb_rates(old)
-        rates = fraicheur.fetch_rates(get, old.get("rates", {}))
+        ser_p = DATA / "series.json"  # courbes des posts « chiffre du jour »
+        series = json.loads(ser_p.read_text(encoding="utf-8")) if ser_p.exists() else {}
+        rates = fraicheur.fetch_rates(get, old.get("rates", {}), series)
+        ser_p.write_text(json.dumps(series, separators=(",", ":")), encoding="utf-8")
     updated_iso = NOW.isoformat(timespec="minutes") if fresh else old.get("updated")
     store_p.write_text(json.dumps({"updated": updated_iso, "items": items, "fx": fx, "rates": rates}, ensure_ascii=False, indent=1), encoding="utf-8")
     updated_dt = dt.datetime.fromisoformat(updated_iso) if updated_iso else NOW
@@ -570,13 +582,14 @@ def main():
     P["confidentialite"] = {"t": "Confidentialité et cookies · Meridio", "h": page_confidentialite(fr_date(NOW))}
     P["cgu"] = {"t": "Conditions d'utilisation · Meridio", "h": page_cgu()}
     P["introuvable"] = {"t": "Page introuvable · Meridio", "h": PAGE_404}
+    base = base_url()
+    croissance.apply(P, CFG, base, RUBRICS)
 
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(SITE, DIST, ignore=shutil.ignore_patterns("shell.html", "pages.json"))
-    base = base_url()
-    shell = fraicheur.patch_ticker((SITE / "shell.html").read_text(encoding="utf-8"), fraicheur.indicators(rates, fx))
-    (DIST / "pages.json").write_text(json.dumps(P, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    shell = croissance.links(fraicheur.patch_ticker((SITE / "shell.html").read_text(encoding="utf-8"), fraicheur.indicators(rates, fx)), set(P))
+    (DIST / "pages.json").write_text(json.dumps({k: {"t": v["t"], "h": v["h"]} for k, v in P.items()}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for pid, page in P.items():
         name = "404.html" if pid == "introuvable" else file_of(pid)
         out = render(shell, pid, page, edition, base)
@@ -592,12 +605,16 @@ def main():
         "  if (a && window.goatcounter && window.goatcounter.count) {\n"
         "    window.goatcounter.count({ path: 'clic-kofi', title: 'Clic vers Ko-fi', event: true });\n"
         "  }\n"
+        "  var s = e.target.closest && e.target.closest('[data-share],[data-sh]');\n"
+        "  if (s && window.goatcounter && window.goatcounter.count) {\n"
+        "    window.goatcounter.count({ path: 'clic-partage', title: 'Clic sur un bouton de partage', event: true });\n"
+        "  }\n"
         "}, true);\n", encoding="utf-8")
     today = NOW.date().isoformat()
     urls = [pid for pid in P if pid != "introuvable"]
     daily = {"une", "fil", "indicateurs", *RUBRICS}
     if base:
-        sm = "".join(f"<url><loc>{esc(base + ('' if p == 'une' else file_of(p)))}</loc><lastmod>{today if p in daily else max('2026-12-15', (article_date(P[p]['h']) or NOW).date().isoformat()) if p.startswith('a-') else '2026-12-15'}</lastmod>"
+        sm = "".join(f"<url><loc>{esc(base + ('' if p == 'une' else file_of(p)))}</loc><lastmod>{today if p in daily else max('2026-12-15', (article_date(P[p]['h']) or NOW).date().isoformat()) if p.startswith('a-') else '2026-12-24'}</lastmod>"
                      f"<changefreq>{'daily' if p in daily else 'monthly'}</changefreq></url>" for p in urls)
         (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + sm + "</urlset>\n", encoding="utf-8")
         (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n", encoding="utf-8")

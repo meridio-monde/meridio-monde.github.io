@@ -16,7 +16,7 @@ function engine() {
       const c = document.createElement("canvas");
       if (!(c.getContext("webgl2") || c.getContext("webgl"))) return null;
       const [{ createGlobe }, geo] = await Promise.all([import("./globe.js"), fetch("data/geo3d.json").then((r) => r.json())]);
-      G = createGlobe({ day: "tex/day.jpg", night: "tex/night.jpg", geo, onPick: (p) => { if (p.id) location.hash = "a-" + p.id; } });
+      G = createGlobe({ day: "tex/day.jpg", night: "tex/night.jpg", geo, onPick: (p) => { if (p.id) go("a-" + p.id); } });
       return G;
     } catch (e) { console.warn("3D indisponible", e); return null; }
   })();
@@ -145,17 +145,46 @@ addEventListener("scroll", () => {
 // ---------- navigation ----------
 document.addEventListener("click", (e) => { const a = e.target.closest("a[data-anchor]"); if (a) anchor = a.dataset.anchor; });
 document.addEventListener("submit", (e) => e.preventDefault());
-let firstRoute = true;
+let firstRoute = true, current = null;
+const fileOf = (id) => (id === "une" ? "./" : id + ".html");
+// Page demandée : ancien lien « #page », sinon adresse « /page.html ».
+function currentId() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (PAGES[h] || h === "indispo") return h;
+  const f = location.pathname.split("/").pop().replace(/\.html$/, "");
+  return PAGES[f] ? f : f === "" || f === "index" ? "une" : document.body.dataset.page || "une";
+}
+function go(id) {
+  if (id !== current) history.pushState(null, "", fileOf(id));
+  route();
+}
+function nav() { // retour, avance, ancien lien « #page », ancre interne
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (currentId() !== current) route();
+  else if (PAGES[h]) history.replaceState(null, "", fileOf(h));
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a[href]");
+  if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target === "_blank") return;
+  const m = /^(?:\.\/|([a-z0-9-]+)\.html)$/.exec(a.getAttribute("href"));
+  const id = m && (m[1] || "une");
+  if (!id || !PAGES[id]) return;
+  e.preventDefault();
+  go(id);
+});
 function route() {
-  const id = decodeURIComponent(location.hash.slice(1)) || document.body.dataset.page || "une";
-  if (!PAGES[id] && id !== "indispo" && document.getElementById(id)) return; // ancre interne
+  const id = currentId();
+  const inner = decodeURIComponent(location.hash.slice(1));
+  if (PAGES[inner]) history.replaceState(null, "", fileOf(inner));
+  else if (firstRoute && inner && inner !== "indispo") anchor = inner;
+  current = id;
   ios.forEach((o) => o.disconnect()); ios = [];
   const p = PAGES[id];
   main.innerHTML = p ? p.h : INDISPO;
   document.title = p ? p.t : "Meridio";
-  document.querySelectorAll(".rubnav a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + id));
+  document.querySelectorAll(".rubnav a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === fileOf(id)));
   main.querySelectorAll("form").forEach((f) => f.addEventListener("submit", (e) => e.preventDefault()));
-  motion(main); main.querySelectorAll("figure[data-chart]").forEach(chart); filters(main); macro(main); focusArea(main); mountGlobe(main);
+  motion(main); main.querySelectorAll("figure[data-chart]").forEach(chart); filters(main); quiz(main); macro(main); focusArea(main); mountGlobe(main);
   const target = anchor && document.getElementById(anchor);
   anchor = null;
   if (target) target.scrollIntoView(); else scrollTo(0, 0);
@@ -164,6 +193,26 @@ function route() {
   if (!firstRoute && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: location.pathname + location.hash });
   firstRoute = false;
 }
+// Quiz des fiches « Comprendre ».
+function quiz(root) {
+  root.querySelectorAll("fieldset[data-quiz]").forEach((f) => {
+    const bs = [...f.querySelectorAll("button")], good = Number(f.dataset.quiz), out = f.querySelector(".qz");
+    bs.forEach((b, i) => { b.onclick = () => {
+      bs.forEach((x, j) => { x.disabled = true; x.classList.toggle("good", j === good); x.classList.toggle("bad", j === i && i !== good); });
+      out.hidden = false;
+      out.textContent = i === good ? "Bonne réponse !" : `Raté. La bonne réponse : ${bs[good].textContent}.`;
+    }; });
+  });
+}
+// Partage : menu du téléphone ou de la tablette, sinon copie du lien. Aucun traceur.
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("[data-share]");
+  if (!b) return;
+  try {
+    if (navigator.share) await navigator.share({ title: b.dataset.title, url: b.dataset.share });
+    else { await navigator.clipboard.writeText(b.dataset.share); const t = b.textContent; b.textContent = "Lien copié"; setTimeout(() => { b.textContent = t; }, 2000); }
+  } catch (err) { /* partage annulé */ }
+});
 // Compteur public (réglage GoatCounter « Allow adding visitor counts on your website »).
 function gcTotal(root) {
   const box = root.querySelector("[data-gc]"), out = root.querySelector("#gc-total");
@@ -181,6 +230,7 @@ function optout(root) {
   b.onclick = () => { if (localStorage.getItem("skipgc") === "t") localStorage.removeItem("skipgc"); else localStorage.setItem("skipgc", "t"); paint(); };
   paint();
 }
-addEventListener("hashchange", route);
+addEventListener("popstate", nav);
+addEventListener("hashchange", nav);
 fetch("pages.json").then((r) => r.json()).then((p) => { PAGES = p; route(); }).catch(() => { main.innerHTML = INDISPO; });
 }

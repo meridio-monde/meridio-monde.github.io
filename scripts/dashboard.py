@@ -88,7 +88,14 @@ def goatcounter(code: str, token: str, today: dt.date) -> dict | None:
     try:
         hits = [{"path": h.get("path", ""), "title": h.get("title", ""), "count": int(h.get("count", 0)), "event": bool(h.get("event"))}
                 for h in api("stats/hits", limit=100).get("hits", [])]
-        out["pages"] = [h for h in hits if not h["event"]][:10]
+        merged = {}  # anciennes adresses « /#page » et nouvelles « /page.html » comptées ensemble
+        for h in hits:
+            if not h["event"]:
+                path = "/" if h["path"] in ("/#une", "/index.html") else h["path"].replace("/#", "/") + ".html" if h["path"].startswith("/#") else h["path"].split("#")[0] or "/"
+                m = merged.setdefault(path, {**h, "path": path, "count": 0})
+                m["count"] += h["count"]
+        out["pages"] = sorted(merged.values(), key=lambda h: -h["count"])[:10]
+        out["partages"] = sum(h["count"] for h in hits if h["path"].strip("/") == "clic-partage")
         out["soutenir_views"] = sum(h["count"] for h in hits if "soutenir" in h["path"] and not h["event"])
         out["kofi_clicks"] = sum(h["count"] for h in hits if h["path"].strip("/") == "clic-kofi")
     except Exception as e:
@@ -220,8 +227,8 @@ def tile(label: str, value: str, sub: str = "") -> str:
 
 
 # ---------- Bluesky, parcours, journal ----------
-FORMAT_LABELS = {"essentiel": "L'essentiel en 3 titres", "chiffre": "Le chiffre du jour", "explique": "Info expliquée",
-                 "question": "Question ouverte", "soutien": "Soutien", "presentation": "Présentation", "carte": "Carte de lien (ancien format)"}
+FORMAT_LABELS = {"essentiel": "Carrousel du matin", "chiffre": "Le chiffre du jour", "explique": "Info expliquée",
+                 "quiz": "Quiz", "article": "Article de la semaine", "question": "Question ouverte", "soutien": "Soutien", "presentation": "Présentation", "carte": "Carte de lien (ancien format)"}
 
 
 def interactions(p: dict) -> int:
@@ -265,14 +272,14 @@ def bluesky_html(snap: dict, days: list[str]) -> str:
             f'{fmt(p.get("quotes", 0))} citations · {fmt(p.get("visits"))} visites</div></div></li>')
     rub = {r["id"]: r["label"] for r in snap["rubrics"]}
     t = snap.get("traffic") or {}
-    funnel = [("Bluesky → site", t.get("bluesky_30d", 0)), ("Page Soutenir", t.get("soutenir_views", 0)), ("Clics Ko-fi", t.get("kofi_clicks", 0))]
+    funnel = [("Bluesky → site", t.get("bluesky_30d", 0)), ("Page Soutenir", t.get("soutenir_views", 0)), ("Partages", t.get("partages", 0)), ("Clics Ko-fi", t.get("kofi_clicks", 0))]
     return (
         f'<div class="grid"><section class="card"><h2>Derniers posts Bluesky</h2><ul class="posts">{"".join(cards) or "<li>Aucun post pour le moment.</li>"}</ul></section>'
         f'<section class="card"><h2>Abonnés Bluesky (30 jours)</h2>{columns([(d, foll.get(d)) for d in days], "abonnés") if foll else NO_DATA}'
         f'{table(["Jour", "Abonnés"], [[d, fmt(v)] for d, v in sorted(foll.items())[-30:]])}</section></div>'
         f'<div class="grid"><section class="card"><h2>Meilleur format</h2>{ranking(posts, "format", FORMAT_LABELS)}</section>'
         f'<section class="card"><h2>Meilleure rubrique</h2>{ranking(posts, "rubric", rub)}</section></div>'
-        f'<section class="card" style="margin-bottom:16px"><h2>Parcours : de Bluesky au don (30 jours)</h2>'
+        f'<section class="card" style="margin-bottom:16px"><h2>Parcours : de Bluesky au partage et au don (30 jours)</h2>'
         f'{hbars(funnel, "")if t else NO_DATA}</section>')
 
 
