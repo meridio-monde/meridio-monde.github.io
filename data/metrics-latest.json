@@ -1,13 +1,13 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25T06:41+00:00",
- "generated_fr": "25 déc. 2026 · 7 h 41",
+ "generated": "2026-12-25T06:43+00:00",
+ "generated_fr": "25 déc. 2026 · 7 h 43",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 125
+   "n": 128
   },
   {
    "id": "macroeconomie",
@@ -17,7 +17,7 @@
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 6
+   "n": 3
   },
   {
    "id": "entreprises",
@@ -211,25 +211,11 @@
     "event": false
    }
   ],
-  "refs": [
-   {
-    "name": "(direct)",
-    "count": 61
-   },
-   {
-    "name": "github.com",
-    "count": 11
-   },
-   {
-    "name": "go.bsky.app",
-    "count": 1
-   }
-  ],
+  "refs": [],
   "total_30d": 71,
   "partages": 1,
   "soutenir_views": 2,
   "kofi_clicks": 1,
-  "bluesky_30d": 1,
   "bluesky_by_day": {}
  },
  "bluesky_handle": "did:plc:wneprvamu5wq5uez2b4zv2ov",
@@ -308,6 +294,26 @@
     "quotes": 0,
     "visits": 0,
     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreicvog7t4oxxabw26klj6qfi6hwpth2o5bydifemcpfrnarfw63azi"
+   },
+   {
+    "date": "2026-12-25",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5hykye5c72l",
+    "cid": "bafyreifgtraofsxfbnh74ecpakskrk23a5ijrmuinf6slbzjrjlob2n4ry",
+    "format": "quiz",
+    "rubric": "macroeconomie",
+    "link": "https://meridio-monde.github.io/comprendre-pib.html?utm_source=bluesky&utm_campaign=2026-12-25",
+    "page": "comprendre-pib.html",
+    "image": true,
+    "images": 1,
+    "quiz": "comprendre-pib-1",
+    "text": "Quiz éco : Que mesure le PIB ?\n\nA. La richesse détenue par les ménages\nB. La valeur de la production d'un pays sur une période\nC. Le montant de la dette publique\nD. Le total des exportations\n\n→ La réponse : meridio-monde.github.io\n#économie #actualité",
+    "sources": [],
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": 0,
+    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreib57fqq5ckn6e5mwxuuz7fbnprzkadbzd332rxyqavd6ut3hyvgta"
    }
   ],
   "followers": {
@@ -320,7 +326,7 @@
   "profile": {
    "handle": "meridio-world.bsky.social",
    "followers": 1,
-   "posts": 4,
+   "posts": 5,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
    "pinned": true,
@@ -330,19 +336,19 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-25T06:41+00:00",
+   "at": "2026-12-25T06:43+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-24T12:20+00:00",
+   "at": "2026-12-25T06:42+00:00",
    "note": "à jour"
   },
   "post": {
    "ok": true,
-   "at": "2026-12-24T06:42+00:00",
-   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5fi3ezzsw2p",
-   "format": "chiffre",
+   "at": "2026-12-25T06:42+00:00",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5hykye5c72l",
+   "format": "quiz",
    "image": true
   }
  },
@@ -499,6 +505,15 @@
    "indicateur": "pages vues par visite",
    "resultat": null,
    "commit": "globe sans carte graphique"
+  },
+  {
+   "date": "2026-12-25",
+   "constat": "Le titre principal, sur les « actions hostiles » de l'Iran, était classé en Marchés & Finance à cause du mot « actions ».",
+   "changement": "Les mots « actions » et « obligations » ne comptent plus seuls : il faut une tournure boursière (rachat d'actions, marchés actions, obligations d'État).",
+   "hypothese": "Des titres bien rangés rendent la une plus crédible.",
+   "indicateur": "titres mal classés relevés chaque jour",
+   "resultat": null,
+   "commit": "tri des titres"
   }
  ],
  "agent_actif": true,
