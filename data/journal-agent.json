@@ -151,5 +151,14 @@
   "indicateur": "pages vues par visite",
   "resultat": null,
   "commit": "globe sans carte graphique"
+ },
+ {
+  "date": "2026-12-25",
+  "constat": "Le titre principal, sur les « actions hostiles » de l'Iran, était classé en Marchés & Finance à cause du mot « actions ».",
+  "changement": "Les mots « actions » et « obligations » ne comptent plus seuls : il faut une tournure boursière (rachat d'actions, marchés actions, obligations d'État).",
+  "hypothese": "Des titres bien rangés rendent la une plus crédible.",
+  "indicateur": "titres mal classés relevés chaque jour",
+  "resultat": null,
+  "commit": "tri des titres"
  }
 ]
