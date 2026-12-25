@@ -92,17 +92,17 @@
  {
   "date": "2026-12-25",
   "items": 200,
-  "feeds_ok": 11,
+  "feeds_ok": 10,
   "feeds": 11,
   "rub": {
-   "geopolitique": 128,
-   "macroeconomie": 22,
+   "geopolitique": 125,
+   "macroeconomie": 20,
    "marches": 3,
    "entreprises": 2,
-   "technologie": 14,
-   "energie-climat": 15,
+   "technologie": 17,
+   "energie-climat": 16,
    "societe": 2,
-   "sciences": 14
+   "sciences": 15
   },
   "visits_yesterday": 18,
   "visits_30d": 71
