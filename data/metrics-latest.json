@@ -1,23 +1,23 @@
 {
- "date": "2026-12-24",
- "generated": "2026-12-24T14:12+00:00",
- "generated_fr": "24 déc. 2026 · 15 h 12",
+ "date": "2026-12-25",
+ "generated": "2026-12-25T06:41+00:00",
+ "generated_fr": "25 déc. 2026 · 7 h 41",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 123
+   "n": 125
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 23
+   "n": 22
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 4
+   "n": 6
   },
   {
    "id": "entreprises",
@@ -27,35 +27,35 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 17
+   "n": 14
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 14
+   "n": 15
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 4
+   "n": 2
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 13
+   "n": 14
   }
  ],
  "sources": {
-  "France 24": 48,
-  "RFI": 50,
-  "Le Monde · International": 47,
-  "Le Monde · Économie": 18,
-  "Le Monde · Planète": 11,
-  "Le Monde · Pixels": 11,
-  "BCE": 1,
+  "France 24": 52,
+  "RFI": 51,
+  "Le Monde · International": 41,
+  "Le Monde · Planète": 13,
+  "Le Monde · Économie": 20,
+  "Le Monde · Pixels": 9,
   "Le Monde · Sciences": 6,
+  "BCE": 1,
   "ONU Info": 6,
-  "Le Monde · Argent": 2
+  "Le Monde · Argent": 1
  },
  "feeds": [
   {
@@ -66,12 +66,12 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 24
+   "n": 23
   },
   {
    "name": "ONU Info",
    "ok": true,
-   "n": 30
+   "n": 0
   },
   {
    "name": "Le Monde · International",
@@ -116,7 +116,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-11-24": 0,
    "2026-11-25": 0,
    "2026-11-26": 0,
    "2026-11-27": 0,
@@ -146,14 +145,15 @@
    "2026-12-21": 26,
    "2026-12-22": 12,
    "2026-12-23": 0,
-   "2026-12-24": 15,
-   "2026-12-25": 0
+   "2026-12-24": 18,
+   "2026-12-25": 0,
+   "2026-12-26": 0
   },
   "pages": [
    {
     "path": "/",
     "title": "Meridio · Le monde, en clair",
-    "count": 12,
+    "count": 13,
     "event": false
    },
    {
@@ -214,7 +214,7 @@
   "refs": [
    {
     "name": "(direct)",
-    "count": 58
+    "count": 61
    },
    {
     "name": "github.com",
@@ -225,8 +225,8 @@
     "count": 1
    }
   ],
-  "total_30d": 69,
-  "partages": 0,
+  "total_30d": 71,
+  "partages": 1,
   "soutenir_views": 2,
   "kofi_clicks": 1,
   "bluesky_30d": 1,
@@ -314,7 +314,8 @@
    "2026-12-21": 0,
    "2026-12-22": 2,
    "2026-12-23": 2,
-   "2026-12-24": 1
+   "2026-12-24": 1,
+   "2026-12-25": 1
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
@@ -329,7 +330,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-24T14:13+00:00",
+   "at": "2026-12-25T06:41+00:00",
    "followers": 1
   },
   "profil": {
