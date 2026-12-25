@@ -1,23 +1,23 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25T11:39+00:00",
- "generated_fr": "25 déc. 2026 · 12 h 39",
+ "generated": "2026-12-25T12:03+00:00",
+ "generated_fr": "25 déc. 2026 · 13 h 03",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 125
+   "n": 126
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 20
+   "n": 21
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 3
+   "n": 2
   },
   {
    "id": "entreprises",
@@ -27,12 +27,12 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 17
+   "n": 18
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 16
+   "n": 17
   },
   {
    "id": "societe",
@@ -42,26 +42,25 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 15
+   "n": 12
   }
  ],
  "sources": {
+  "France 24": 56,
   "RFI": 51,
-  "Le Monde · International": 41,
+  "Le Monde · International": 38,
   "Le Monde · Pixels": 11,
-  "Le Monde · Sciences": 7,
-  "France 24": 48,
+  "Le Monde · Sciences": 5,
   "Le Monde · Planète": 14,
   "Le Monde · Économie": 20,
   "BCE": 1,
-  "ONU Info": 6,
-  "Le Monde · Argent": 1
+  "ONU Info": 4
  },
  "feeds": [
   {
    "name": "France 24",
-   "ok": false,
-   "n": 0
+   "ok": true,
+   "n": 24
   },
   {
    "name": "RFI",
@@ -350,12 +349,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-25T11:40+00:00",
+   "at": "2026-12-25T12:03+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-25T06:42+00:00",
+   "at": "2026-12-25T11:40+00:00",
    "note": "à jour"
   },
   "post": {
@@ -547,11 +546,6 @@
    "p": 2,
    "k": "légal",
    "t": "Compléter l'identité de l'éditeur (nom, adresse) dans config.json : obligatoire dès le premier don reçu sur Ko-fi."
-  },
-  {
-   "p": 2,
-   "k": "contenu",
-   "t": "Flux en panne : France 24. Vérifier l'adresse ou le remplacer."
   },
   {
    "p": 2,
