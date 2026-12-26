@@ -93,6 +93,28 @@
    "quotes": 0,
    "visits": 0,
    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreib57fqq5ckn6e5mwxuuz7fbnprzkadbzd332rxyqavd6ut3hyvgta"
+  },
+  {
+   "date": "2026-12-26",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5kizct5e32o",
+   "cid": "bafyreiel22ihjgarjymjzlxit57p5tdojqvzo6vrksjyarq72c7ltigqk4",
+   "format": "essentiel",
+   "rubric": "geopolitique",
+   "link": "https://meridio-monde.github.io/fil.html?utm_source=bluesky&utm_campaign=2026-12-26",
+   "page": "fil.html",
+   "image": true,
+   "images": 4,
+   "text": "Ce matin dans le monde :\n\nLe Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine (France 24)\n\nLes autres sujets sont dans les images.\n\n→ Tous les titres : meridio-monde.github.io\n#géopolitique #international",
+   "sources": [
+    "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine",
+    "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
+    "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe"
+   ],
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "visits": null
   }
  ],
  "followers": {
