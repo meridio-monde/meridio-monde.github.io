@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-26T11:07+00:00",
+ "updated": "2026-12-26T11:35+00:00",
  "items": [
+  {
+   "t": "Camembert, parmesan... Aux États-Unis, une loi vise à passer outre les appellations européennes protégées",
+   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-camembert-parmesan-aux-%C3%A9tats-unis-une-loi-vise-%C3%A0-passer-outre-les-appellations-europ%C3%A9ennes-prot%C3%A9g%C3%A9es",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-26T11:17+00:00"
+  },
+  {
+   "t": "Guerre en Ukraine: après l'expiration de la trêve, la Russie frappe Kiev et fait plusieurs morts",
+   "u": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-26T11:09+00:00"
+  },
+  {
+   "t": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
+   "u": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-26T11:07+00:00"
+  },
+  {
+   "t": "En Corée du Sud, un temple virtuel pour se ressourcer en ligne fait sensation",
+   "u": "https://www.rfi.fr/fr/asie-pacifique/20261226-en-cor%C3%A9e-du-sud-un-temple-virtuel-pour-se-ressourcer-en-ligne-fait-sensation",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-26T10:59+00:00"
+  },
   {
    "t": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
    "u": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
@@ -1372,34 +1400,6 @@
    "s": "France 24",
    "r": "geopolitique",
    "d": "2026-12-24T09:25+00:00"
-  },
-  {
-   "t": "Trump mène des exercices militaires près de Cuba sur fond de tensions accrues",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-trump-m%C3%A8ne-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions-accrues",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-24T09:21+00:00"
-  },
-  {
-   "t": "Noël en Ukraine : reportage auprès d'une ONG d'aide aux enfants",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-no%C3%ABl-en-ukraine-reportage-aupr%C3%A8s-d-une-ong-d-aide-aux-enfants",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-24T09:14+00:00"
-  },
-  {
-   "t": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-24T09:11+00:00"
-  },
-  {
-   "t": "Ukraine : entrée en vigueur d'un cessez-le-feu de 48h pour Noël",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-24T09:05+00:00"
   }
  ],
  "fx": {
