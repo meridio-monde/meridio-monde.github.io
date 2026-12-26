@@ -65,7 +65,7 @@ KEYWORDS = [
     ("technologie", "intelligence artificielle, ia, openai, nvidia, puce, puces, semi-conducteurs, numerique, cyberattaque, technologie, logiciel, apple, google, microsoft, meta, tiktok, internet, donnees personnelles"),
     ("entreprises", "entreprise, entreprises, pdg, resultats, chiffre d'affaires, benefice, rachat, fusion, acquisition, licenciements, usine, constructeur, stellantis, renault, airbus, totalenergies, lvmh, faillite"),
     ("sciences", "science, scientifique, scientifiques, etude, chercheurs, espace, nasa, esa, fusee, telescope, sante, virus, vaccin, epidemie, medecine, decouverte"),
-    ("geopolitique", "guerre, armee, militaire, frappe, frappes, missile, missiles, otan, onu, sanctions, diplomatie, sommet, president, election, elections, gouvernement, ministre, parlement, ukraine, russie, israel, gaza, iran, chine, etats-unis, trump, poutine, conflit, cessez-le-feu, attaque, attentat, terrorisme, terroriste, otages, coup d'etat, opposition, desarmement, diplomate, ambassade, frontiere, liban, hezbollah, syrie, irak, yemen, arabie saoudite, turquie, egypte, israelien, palestinien, palestiniens, hamas, cisjordanie, venezuela, cuba, mexique, bresil, argentine, colombie, coree du nord, coree du sud, japon, taiwan, inde, pakistan, afghanistan, bangladesh, birmanie, soudan, mali, niger, burkina faso, rdc, congo, ethiopie, nigeria, afrique du sud, serbie, kosovo, pologne, hongrie, allemagne, royaume-uni, europe, union europeenne, bruxelles, kremlin, maison blanche, pekin, washington, moscou, kiev, kramatorsk, zelensky, macron, vance, nunez, barrot, lecornu, moyen-orient, haiti, jordanie, indonesie, senegal, cameroun, tunisie"),
+    ("geopolitique", "guerre, ambassadeur, ambassadrice, russe, russes, finlande, armee, militaire, frappe, frappes, missile, missiles, otan, onu, sanctions, diplomatie, sommet, president, election, elections, gouvernement, ministre, parlement, ukraine, russie, israel, gaza, iran, chine, etats-unis, trump, poutine, conflit, cessez-le-feu, attaque, attentat, terrorisme, terroriste, otages, coup d'etat, opposition, desarmement, diplomate, ambassade, frontiere, liban, hezbollah, syrie, irak, yemen, arabie saoudite, turquie, egypte, israelien, palestinien, palestiniens, hamas, cisjordanie, venezuela, cuba, mexique, bresil, argentine, colombie, coree du nord, coree du sud, japon, taiwan, inde, pakistan, afghanistan, bangladesh, birmanie, soudan, mali, niger, burkina faso, rdc, congo, ethiopie, nigeria, afrique du sud, serbie, kosovo, pologne, hongrie, allemagne, royaume-uni, europe, union europeenne, bruxelles, kremlin, maison blanche, pekin, washington, moscou, kiev, kramatorsk, zelensky, macron, vance, nunez, barrot, lecornu, moyen-orient, haiti, jordanie, indonesie, senegal, cameroun, tunisie"),
     ("societe", "justice, proces, greve, manifestation, education, ecole, migrants, migration, refugies, droits des femmes, logement, pauvrete, mobilisation, vie chere, colere sociale, peine de mort, execution, religion, masculinisme"),
 ]
 EXCLUDE = [w.strip() for w in "football, handball, hand, euro de hand, euro de football, volley, volley-ball, natation, ski, biathlon, judo, athletisme, boxe, golf, sport, sportif, sportive, match, championnat, coupe du monde, medaille, ligue 1, ligue des champions, mondial de football, tennis, rugby, basket, cyclisme, tour de france, jeux olympiques, formule 1, ballon d'or, mercato, people, horoscope, meteo, recette, faits divers, cinema, festival, buche, buches, gastronomie, chef etoile, defile de mode, concert, album, serie tele, replay, telerealite, loto, insolite".split(",")]
@@ -178,8 +178,12 @@ def parse_feed(raw: bytes):
             yield {"title": title, "link": link, "date": date}
 
 
+# Expressions courantes dont un mot tromperait le tri (« espace aérien » n'est pas de l'espace, « état de santé » n'est pas de la science).
+FAUX_AMIS = re.compile(r"espaces? (?:aeriens?|maritimes?|publics?|physiques?|schengen)|etat de sante")
+
+
 def classify(title: str, source: str):
-    t = " " + plain(title) + " "
+    t = " " + FAUX_AMIS.sub(" ", plain(title)) + " "
     has = lambda w: re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", t)
     if any(has(w) for w in EXCLUDE):
         return None

@@ -160,5 +160,14 @@
   "indicateur": "titres mal classés relevés chaque jour",
   "resultat": null,
   "commit": "tri des titres"
+ },
+ {
+  "date": "2026-12-26",
+  "constat": "Un titre sur la violation de l'« espace aérien » finlandais était classé en Sciences, et il figurait dans le post du jour.",
+  "changement": "« Espace aérien », « espace public » ou « état de santé » ne comptent plus pour les Sciences. « Ambassadeur », « russe » et « Finlande » renvoient à la Géopolitique.",
+  "hypothese": "Des titres bien rangés rendent la une et les posts plus crédibles.",
+  "indicateur": "titres mal classés relevés chaque jour",
+  "resultat": null,
+  "commit": "tri des titres (2)"
  }
 ]
