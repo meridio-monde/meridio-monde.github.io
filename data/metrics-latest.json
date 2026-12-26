@@ -1,33 +1,33 @@
 {
- "date": "2026-12-25",
- "generated": "2026-12-25T12:03+00:00",
- "generated_fr": "25 déc. 2026 · 13 h 03",
+ "date": "2026-12-26",
+ "generated": "2026-12-26T06:41+00:00",
+ "generated_fr": "26 déc. 2026 · 7 h 41",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 126
+   "n": 128
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 21
+   "n": 17
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 2
+   "n": 3
   },
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 2
+   "n": 1
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 18
+   "n": 22
   },
   {
    "id": "energie-climat",
@@ -37,24 +37,25 @@
   {
    "id": "societe",
    "label": "Société",
-   "n": 2
+   "n": 1
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 12
+   "n": 11
   }
  ],
  "sources": {
+  "RFI": 48,
   "France 24": 56,
-  "RFI": 51,
-  "Le Monde · International": 38,
-  "Le Monde · Pixels": 11,
-  "Le Monde · Sciences": 5,
+  "Le Monde · International": 41,
+  "Le Monde · Économie": 17,
+  "Le Monde · Pixels": 13,
   "Le Monde · Planète": 14,
-  "Le Monde · Économie": 20,
+  "Le Monde · Sciences": 4,
+  "ONU Info": 5,
   "BCE": 1,
-  "ONU Info": 4
+  "Le Monde · Argent": 1
  },
  "feeds": [
   {
@@ -70,7 +71,7 @@
   {
    "name": "ONU Info",
    "ok": true,
-   "n": 0
+   "n": 30
   },
   {
    "name": "Le Monde · International",
@@ -115,7 +116,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-11-25": 0,
    "2026-11-26": 0,
    "2026-11-27": 0,
    "2026-11-28": 0,
@@ -146,7 +146,8 @@
    "2026-12-23": 0,
    "2026-12-24": 18,
    "2026-12-25": 0,
-   "2026-12-26": 0
+   "2026-12-26": 0,
+   "2026-12-27": 0
   },
   "pages": [
    {
@@ -334,7 +335,8 @@
    "2026-12-22": 2,
    "2026-12-23": 2,
    "2026-12-24": 1,
-   "2026-12-25": 1
+   "2026-12-25": 1,
+   "2026-12-26": 1
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
@@ -349,12 +351,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-25T12:03+00:00",
+   "at": "2026-12-26T06:41+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-25T11:40+00:00",
+   "at": "2026-12-25T12:04+00:00",
    "note": "à jour"
   },
   "post": {
