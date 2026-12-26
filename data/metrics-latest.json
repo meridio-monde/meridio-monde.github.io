@@ -1,38 +1,38 @@
 {
  "date": "2026-12-26",
- "generated": "2026-12-26T06:43+00:00",
- "generated_fr": "26 déc. 2026 · 7 h 43",
+ "generated": "2026-12-26T11:07+00:00",
+ "generated_fr": "26 déc. 2026 · 12 h 07",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 131
+   "n": 137
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 17
+   "n": 16
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 3
+   "n": 2
   },
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 1
+   "n": 0
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 22
+   "n": 19
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 17
+   "n": 16
   },
   {
    "id": "societe",
@@ -42,20 +42,18 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 8
+   "n": 9
   }
  ],
  "sources": {
-  "RFI": 48,
-  "France 24": 56,
-  "Le Monde · International": 41,
-  "Le Monde · Économie": 17,
-  "Le Monde · Pixels": 13,
-  "Le Monde · Planète": 14,
-  "Le Monde · Sciences": 4,
-  "ONU Info": 5,
-  "BCE": 1,
-  "Le Monde · Argent": 1
+  "Le Monde · International": 38,
+  "France 24": 65,
+  "RFI": 50,
+  "Le Monde · Économie": 21,
+  "Le Monde · Pixels": 7,
+  "Le Monde · Planète": 11,
+  "Le Monde · Sciences": 3,
+  "ONU Info": 5
  },
  "feeds": [
   {
@@ -374,7 +372,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-26T06:43+00:00",
+   "at": "2026-12-26T11:07+00:00",
    "followers": 1
   },
   "profil": {
@@ -585,6 +583,11 @@
    "p": 2,
    "k": "audience",
    "t": "Moins de 300 visites en 30 jours : partager le fil sur les réseaux (X, LinkedIn, Reddit r/france) et soigner les titres des pages."
+  },
+  {
+   "p": 3,
+   "k": "contenu",
+   "t": "Rubriques vides dans le fil : Entreprises. Ajouter une source ou des mots-clés."
   },
   {
    "p": 3,
