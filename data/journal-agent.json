@@ -169,5 +169,14 @@
   "indicateur": "titres mal classés relevés chaque jour",
   "resultat": null,
   "commit": "tri des titres (2)"
+ },
+ {
+  "date": "2026-12-27",
+  "constat": "Le titre principal commençait par une minuscule, et un sujet sur les armes nucléaires en orbite était classé en Énergie & Climat.",
+  "changement": "La majuscule revient quand « En direct » est retiré d'un titre. Armes, essais et menace nucléaires vont en Géopolitique.",
+  "hypothese": "Des titres propres et bien rangés rendent la une plus crédible.",
+  "indicateur": "titres mal classés relevés chaque jour",
+  "resultat": null,
+  "commit": "titres (3)"
  }
 ]

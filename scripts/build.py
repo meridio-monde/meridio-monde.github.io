@@ -174,16 +174,19 @@ def parse_feed(raw: bytes):
         if title and link.startswith("http"):
             title = re.sub(r"\s+", " ", html.unescape(title))
             title = re.sub(r"^(?:[^\w«\"(]+\s*)+", "", title)  # pastilles, émojis
-            title = re.sub(r"^(?:Replay|Vidéo|VIDÉO|En direct|DIRECT|Live)\s*[-:–]\s*", "", title, flags=re.I)
+            court = re.sub(r"^(?:Replay|Vidéo|VIDÉO|En direct|DIRECT|Live)\s*[-:–]\s*", "", title, flags=re.I)
+            title = court if court == title else court[:1].upper() + court[1:]  # sans « En direct : », la suite reprend une majuscule
             yield {"title": title, "link": link, "date": date}
 
 
 # Expressions courantes dont un mot tromperait le tri (« espace aérien » n'est pas de l'espace, « état de santé » n'est pas de la science).
 FAUX_AMIS = re.compile(r"espaces? (?:aeriens?|maritimes?|publics?|physiques?|schengen)|etat de sante")
 
+ARME = re.compile(r"(?:armes?|arsena(?:l|ux)|militarisation|dissuasion|ogives?|menace|essais?) nucleaires?")  # sujet militaire, pas d'énergie
+
 
 def classify(title: str, source: str):
-    t = " " + FAUX_AMIS.sub(" ", plain(title)) + " "
+    t = " " + ARME.sub("militaire", FAUX_AMIS.sub(" ", plain(title))) + " "
     has = lambda w: re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", t)
     if any(has(w) for w in EXCLUDE):
         return None
