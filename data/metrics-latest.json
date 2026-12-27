@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T06:41+00:00",
- "generated_fr": "27 déc. 2026 · 7 h 41",
+ "generated": "2026-12-27T06:43+00:00",
+ "generated_fr": "27 déc. 2026 · 7 h 43",
  "items": 200,
  "rubrics": [
   {
@@ -32,7 +32,7 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 18
+   "n": 17
   },
   {
    "id": "societe",
@@ -42,7 +42,7 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 9
+   "n": 10
   }
  ],
  "sources": {
@@ -348,6 +348,25 @@
     "quotes": 0,
     "visits": 0,
     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreiddslbkesonnhyiqrgk3vzvrva5gqiykmlnf2wata2wfg4azcngk4"
+   },
+   {
+    "date": "2026-12-27",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5mzi2cylb2q",
+    "cid": "bafyreickrllifqmf243yhoxjv5hqhqnmbxbbi7kaxt3jm7xwd2pb7rfpmy",
+    "format": "outil",
+    "rubric": "macroeconomie",
+    "link": "https://meridio-monde.github.io/defi-du-jour.html?utm_source=bluesky&utm_campaign=2026-12-27",
+    "page": "defi-du-jour.html",
+    "image": true,
+    "images": 0,
+    "text": "Le défi du jour : quatre capitales et une question d'économie, les mêmes pour tout le monde.\n\nUne minute pour jouer. Combien sur 5 ?\n\n→ Essayer : meridio-monde.github.io\n#économie #actualité",
+    "sources": [],
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": 0,
+    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreih6n45mocs6zkuklr4oem64vy3htzqozoiix3dz7iki22nb667yte"
    }
   ],
   "followers": {
@@ -362,7 +381,7 @@
   "profile": {
    "handle": "meridio-world.bsky.social",
    "followers": 1,
-   "posts": 6,
+   "posts": 7,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
    "pinned": true,
@@ -372,19 +391,19 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-27T06:41+00:00",
+   "at": "2026-12-27T06:43+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-26T11:36+00:00",
+   "at": "2026-12-27T06:42+00:00",
    "note": "à jour"
   },
   "post": {
    "ok": true,
-   "at": "2026-12-26T06:42+00:00",
-   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5kizct5e32o",
-   "format": "essentiel",
+   "at": "2026-12-27T06:42+00:00",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5mzi2cylb2q",
+   "format": "outil",
    "image": true
   }
  },
@@ -559,6 +578,15 @@
    "indicateur": "titres mal classés relevés chaque jour",
    "resultat": null,
    "commit": "tri des titres (2)"
+  },
+  {
+   "date": "2026-12-27",
+   "constat": "Le titre principal commençait par une minuscule, et un sujet sur les armes nucléaires en orbite était classé en Énergie & Climat.",
+   "changement": "La majuscule revient quand « En direct » est retiré d'un titre. Armes, essais et menace nucléaires vont en Géopolitique.",
+   "hypothese": "Des titres propres et bien rangés rendent la une plus crédible.",
+   "indicateur": "titres mal classés relevés chaque jour",
+   "resultat": null,
+   "commit": "titres (3)"
   }
  ],
  "agent_actif": true,
