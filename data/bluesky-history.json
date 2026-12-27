@@ -116,6 +116,24 @@
    "quotes": 0,
    "visits": 0,
    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreiddslbkesonnhyiqrgk3vzvrva5gqiykmlnf2wata2wfg4azcngk4"
+  },
+  {
+   "date": "2026-12-27",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5mzi2cylb2q",
+   "cid": "bafyreickrllifqmf243yhoxjv5hqhqnmbxbbi7kaxt3jm7xwd2pb7rfpmy",
+   "format": "outil",
+   "rubric": "macroeconomie",
+   "link": "https://meridio-monde.github.io/defi-du-jour.html?utm_source=bluesky&utm_campaign=2026-12-27",
+   "page": "defi-du-jour.html",
+   "image": true,
+   "images": 0,
+   "text": "Le défi du jour : quatre capitales et une question d'économie, les mêmes pour tout le monde.\n\nUne minute pour jouer. Combien sur 5 ?\n\n→ Essayer : meridio-monde.github.io\n#économie #actualité",
+   "sources": [],
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "visits": null
   }
  ],
  "followers": {
