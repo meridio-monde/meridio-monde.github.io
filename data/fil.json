@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-27T11:17+00:00",
+ "updated": "2026-12-27T11:42+00:00",
  "items": [
+  {
+   "t": "Les réserves de gaz de l’UE atteignent un niveau très bas, mais se vident moins vite que prévu",
+   "u": "https://www.rfi.fr/fr/europe/20261227-les-r%C3%A9serves-de-gaz-de-l-ue-atteignent-un-niveau-tr%C3%A8s-bas-mais-se-vident-moins-vite-que-pr%C3%A9vu",
+   "s": "RFI",
+   "r": "energie-climat",
+   "d": "2026-12-27T11:28+00:00"
+  },
   {
    "t": "Mobilisation antigouvernementale à Tel-Aviv : 31 policiers blessés",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-mobilisation-antigouvernementale-%C3%A0-tel-aviv-31-policiers-bless%C3%A9s",
@@ -1393,13 +1400,6 @@
    "s": "France 24",
    "r": "geopolitique",
    "d": "2026-12-24T18:08+00:00"
-  },
-  {
-   "t": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "technologie",
-   "d": "2026-12-24T18:00+00:00"
   }
  ],
  "fx": {

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T11:17+00:00",
- "generated_fr": "27 déc. 2026 · 12 h 17",
+ "generated": "2026-12-27T11:42+00:00",
+ "generated_fr": "27 déc. 2026 · 12 h 42",
  "items": 200,
  "rubrics": [
   {
@@ -27,12 +27,12 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 17
+   "n": 16
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 16
+   "n": 17
   },
   {
    "id": "societe",
@@ -46,11 +46,11 @@
   }
  ],
  "sources": {
+  "RFI": 59,
   "France 24": 59,
   "Le Monde · International": 42,
   "Le Monde · Planète": 12,
-  "Le Monde · Économie": 19,
-  "RFI": 58,
+  "Le Monde · Économie": 18,
   "Le Monde · Sciences": 4,
   "Le Monde · Pixels": 6
  },
@@ -391,12 +391,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-27T11:17+00:00",
+   "at": "2026-12-27T11:42+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-27T06:42+00:00",
+   "at": "2026-12-27T11:18+00:00",
    "note": "à jour"
   },
   "post": {
