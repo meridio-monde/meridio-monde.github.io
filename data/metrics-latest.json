@@ -1,18 +1,18 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T06:43+00:00",
- "generated_fr": "27 déc. 2026 · 7 h 43",
+ "generated": "2026-12-27T11:17+00:00",
+ "generated_fr": "27 déc. 2026 · 12 h 17",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 143
+   "n": 144
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 10
+   "n": 11
   },
   {
    "id": "marches",
@@ -32,27 +32,27 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 17
+   "n": 16
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 0
+   "n": 1
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 10
+   "n": 8
   }
  ],
  "sources": {
-  "France 24": 54,
+  "France 24": 59,
+  "Le Monde · International": 42,
+  "Le Monde · Planète": 12,
+  "Le Monde · Économie": 19,
   "RFI": 58,
-  "Le Monde · International": 46,
-  "Le Monde · Planète": 14,
   "Le Monde · Sciences": 4,
-  "Le Monde · Pixels": 6,
-  "Le Monde · Économie": 18
+  "Le Monde · Pixels": 6
  },
  "feeds": [
   {
@@ -63,7 +63,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 24
+   "n": 23
   },
   {
    "name": "ONU Info",
@@ -391,7 +391,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-27T06:43+00:00",
+   "at": "2026-12-27T11:17+00:00",
    "followers": 1
   },
   "profil": {
@@ -611,11 +611,6 @@
    "p": 2,
    "k": "audience",
    "t": "Moins de 300 visites en 30 jours : partager le fil sur les réseaux (X, LinkedIn, Reddit r/france) et soigner les titres des pages."
-  },
-  {
-   "p": 3,
-   "k": "contenu",
-   "t": "Rubriques vides dans le fil : Société. Ajouter une source ou des mots-clés."
   },
   {
    "p": 3,

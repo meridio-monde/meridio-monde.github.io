@@ -1,8 +1,113 @@
 {
- "updated": "2026-12-27T06:43+00:00",
+ "updated": "2026-12-27T11:17+00:00",
  "items": [
   {
-   "t": "Un haut responsable du Hezbollah tué par une frappe israélienne au sud de Beyrouth",
+   "t": "Mobilisation antigouvernementale à Tel-Aviv : 31 policiers blessés",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-mobilisation-antigouvernementale-%C3%A0-tel-aviv-31-policiers-bless%C3%A9s",
+   "s": "France 24",
+   "r": "societe",
+   "d": "2026-12-27T11:02+00:00"
+  },
+  {
+   "t": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
+   "u": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-27T11:00+00:00"
+  },
+  {
+   "t": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
+   "u": "https://www.lemonde.fr/videos/video/2026/12/27/stravaleaks-comment-le-monde-a-enquete-sur-les-deplacements-indiscrets-d-agents-de-securite-de-vladimir-poutine_6825868_1669088.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-27T11:00+00:00"
+  },
+  {
+   "t": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-27T11:00+00:00"
+  },
+  {
+   "t": "Cuba : un navire de guerre américain repéré au large de l'île",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-27T10:53+00:00"
+  },
+  {
+   "t": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "marches",
+   "d": "2026-12-27T10:42+00:00"
+  },
+  {
+   "t": "Guerre en Ukraine : le pont de Crimée, ou enjeu stratégique de la guerre",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-guerre-en-ukraine-le-pont-de-crim%C3%A9e-ou-enjeu-strat%C3%A9gique-de-la-guerre",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-27T10:35+00:00"
+  },
+  {
+   "t": "Election présidentielle en Serbie après l'explosion près de Belgrade",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-27T10:28+00:00"
+  },
+  {
+   "t": "Présidentielles en Serbie : 6.4 millions de serbes appelés aux urnes",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-27T10:18+00:00"
+  },
+  {
+   "t": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-27T10:11+00:00"
+  },
+  {
+   "t": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-27T10:09+00:00"
+  },
+  {
+   "t": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-27T09:56+00:00"
+  },
+  {
+   "t": "Israël : manifestations contre le gouvernement, violents heurts avec la police",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-27T09:54+00:00"
+  },
+  {
+   "t": "À la Une: Palestine et Israël, la Terre Sainte et ses conflits",
+   "u": "https://www.rfi.fr/fr/podcasts/revue-de-presse-des-hebdomadaires-fran%C3%A7ais/20261227-%C3%A0-la-une-palestine-et-isra%C3%ABl-la-terre-sainte-et-ses-conflits",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-27T09:23+00:00"
+  },
+  {
+   "t": "Liban: Israël reprend ses frappes après avoir tué le chef militaire du Hezbollah",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-27T08:20+00:00"
+  },
+  {
+   "t": "Le Liban fait état d'une \"série de frappes\" israéliennes dans l'est",
    "u": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
    "s": "France 24",
    "r": "geopolitique",
@@ -37,14 +142,14 @@
    "d": "2026-12-27T05:30+00:00"
   },
   {
-   "t": "Serbie: la transition démocratique du pays au cœur de l'élection présidentielle",
+   "t": "Serbie: la transition démocratique au cœur de l'élection présidentielle",
    "u": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
    "s": "RFI",
    "r": "geopolitique",
    "d": "2026-12-27T05:28+00:00"
   },
   {
-   "t": "Liban : le Hezbollah annonce la mort de son chef militaire dans une frappe d’Israël au sud de Beyrouth",
+   "t": "Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes",
    "u": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
    "s": "Le Monde · International",
    "r": "geopolitique",
@@ -77,6 +182,13 @@
    "s": "Le Monde · Planète",
    "r": "energie-climat",
    "d": "2026-12-27T03:39+00:00"
+  },
+  {
+   "t": "Les États-Unis déploient des avions près de Cuba, accentuant la menace d'une intervention militaire",
+   "u": "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-27T03:15+00:00"
   },
   {
    "t": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
@@ -114,7 +226,7 @@
    "d": "2026-12-26T22:29+00:00"
   },
   {
-   "t": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride",
+   "t": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride, accroissant la pression sur La Havane",
    "u": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
    "s": "Le Monde · International",
    "r": "geopolitique",
@@ -277,7 +389,7 @@
   {
    "t": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison",
    "u": "https://www.lemonde.fr/international/article/2026/12/26/en-russie-azat-miftakhov-un-doctorant-condamne-par-le-regime-de-poutine-resout-des-problemes-mathematiques-depuis-sa-prison_6825505_3210.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Sciences",
    "r": "geopolitique",
    "d": "2026-12-26T14:30+00:00"
   },
@@ -1288,118 +1400,6 @@
    "s": "Le Monde · Économie",
    "r": "technologie",
    "d": "2026-12-24T18:00+00:00"
-  },
-  {
-   "t": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
-   "u": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-24T17:29+00:00"
-  },
-  {
-   "t": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-24T17:00+00:00"
-  },
-  {
-   "t": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-24T16:39+00:00"
-  },
-  {
-   "t": "La Thaïlande réclame l'aide de Moscou pour retrouver ses ressortissants engagés dans l'armée russe en Ukraine",
-   "u": "https://www.rfi.fr/fr/asie-pacifique/20261224-la-tha%C3%AFlande-r%C3%A9clame-l-aide-de-moscou-pour-retrouver-ses-ressortissants-engag%C3%A9s-dans-l-arm%C3%A9e-russe-en-ukraine",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-24T16:36+00:00"
-  },
-  {
-   "t": "En Ukraine, un banquet de Noël pour sensibiliser à l'adoption des orphelins de guerre",
-   "u": "https://www.france24.com/fr/europe/20261224-ukraine-banquet-noel-sensibiliser-adoption-orphelins-guerre-russie",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-24T16:34+00:00"
-  },
-  {
-   "t": "ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations",
-   "u": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html",
-   "s": "Le Monde · Sciences",
-   "r": "sciences",
-   "d": "2026-12-24T16:22+00:00"
-  },
-  {
-   "t": "Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/24/sainte-soline-la-prefecture-autorise-le-remplissage-de-la-megabassine-contre-des-mesures-de-compensation_6825109_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-24T16:04+00:00"
-  },
-  {
-   "t": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-ebola-le-kenya-annonce-la-fin-de-l-%C3%A9pid%C3%A9mie-sur-son-territoire",
-   "s": "France 24",
-   "r": "sciences",
-   "d": "2026-12-24T16:02+00:00"
-  },
-  {
-   "t": "Au Japon, des enseignants créent la polémique en reproduisant des actes de discrimination dont furent victimes les chrétiens au XVIᵉ siècle",
-   "u": "https://www.lemonde.fr/international/article/2026/12/24/au-japon-des-enseignants-creent-la-polemique-en-reproduisant-des-actes-de-discrimination-dont-furent-victimes-les-chretiens-au-xvi-siecle_6825108_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-24T16:00+00:00"
-  },
-  {
-   "t": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
-   "u": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
-   "s": "Le Monde · Planète",
-   "r": "geopolitique",
-   "d": "2026-12-24T15:50+00:00"
-  },
-  {
-   "t": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
-   "u": "https://www.rfi.fr/fr/monde/20261224-onu-ce-que-dit-la-crise-de-succession-d-antonio-guterres-sur-l-%C3%A9tat-des-nations-unies",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-24T15:41+00:00"
-  },
-  {
-   "t": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
-   "s": "Le Monde · Économie",
-   "r": "marches",
-   "d": "2026-12-24T15:14+00:00"
-  },
-  {
-   "t": "Dans le sud du Liban, le dernier Noël des casques bleus dans un village chrétien",
-   "u": "https://www.lemonde.fr/international/article/2026/12/24/au-liban-sud-le-dernier-noel-des-casques-bleus-dans-un-village-chretien_6825100_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-24T15:01+00:00"
-  },
-  {
-   "t": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
-   "u": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-24T14:45+00:00"
-  },
-  {
-   "t": "Au Royaume-Uni, plusieurs étudiants et professeurs de Cambridge demandent la démission des deux principaux dirigeants de la prestigieuse université",
-   "u": "https://www.lemonde.fr/international/article/2026/12/24/au-royaume-uni-plusieurs-etudiants-et-professeurs-de-cambridge-demandent-la-demission-des-deux-principaux-dirigeants-de-la-prestigieuse-universite_6825097_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-24T14:44+00:00"
-  },
-  {
-   "t": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261224-les-%C3%A9tats-unis-m%C3%A8nent-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-24T14:37+00:00"
   }
  ],
  "fx": {
