@@ -1,18 +1,18 @@
 {
- "date": "2026-12-26",
- "generated": "2026-12-26T11:35+00:00",
- "generated_fr": "26 déc. 2026 · 12 h 35",
+ "date": "2026-12-27",
+ "generated": "2026-12-27T06:41+00:00",
+ "generated_fr": "27 déc. 2026 · 7 h 41",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 137
+   "n": 143
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 16
+   "n": 10
   },
   {
    "id": "marches",
@@ -22,22 +22,22 @@
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 0
+   "n": 1
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 19
+   "n": 17
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 16
+   "n": 18
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 1
+   "n": 0
   },
   {
    "id": "sciences",
@@ -46,14 +46,13 @@
   }
  ],
  "sources": {
-  "RFI": 53,
-  "France 24": 62,
-  "Le Monde · International": 38,
-  "Le Monde · Économie": 21,
-  "Le Monde · Pixels": 7,
-  "Le Monde · Planète": 11,
-  "Le Monde · Sciences": 3,
-  "ONU Info": 5
+  "France 24": 54,
+  "RFI": 58,
+  "Le Monde · International": 46,
+  "Le Monde · Planète": 14,
+  "Le Monde · Sciences": 4,
+  "Le Monde · Pixels": 6,
+  "Le Monde · Économie": 18
  },
  "feeds": [
   {
@@ -64,7 +63,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 23
+   "n": 24
   },
   {
    "name": "ONU Info",
@@ -114,7 +113,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-11-26": 0,
    "2026-11-27": 0,
    "2026-11-28": 0,
    "2026-11-29": 0,
@@ -145,7 +143,8 @@
    "2026-12-24": 18,
    "2026-12-25": 0,
    "2026-12-26": 0,
-   "2026-12-27": 0
+   "2026-12-27": 0,
+   "2026-12-28": 0
   },
   "pages": [
    {
@@ -357,7 +356,8 @@
    "2026-12-23": 2,
    "2026-12-24": 1,
    "2026-12-25": 1,
-   "2026-12-26": 1
+   "2026-12-26": 1,
+   "2026-12-27": 1
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
@@ -372,12 +372,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-26T11:35+00:00",
+   "at": "2026-12-27T06:41+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-26T11:08+00:00",
+   "at": "2026-12-26T11:36+00:00",
    "note": "à jour"
   },
   "post": {
@@ -587,7 +587,7 @@
   {
    "p": 3,
    "k": "contenu",
-   "t": "Rubriques vides dans le fil : Entreprises. Ajouter une source ou des mots-clés."
+   "t": "Rubriques vides dans le fil : Société. Ajouter une source ou des mots-clés."
   },
   {
    "p": 3,
