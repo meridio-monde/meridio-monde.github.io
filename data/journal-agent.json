@@ -5,7 +5,7 @@
   "changement": "Mise en service : posts avec image en 4 formats, profil Bluesky, suivi des visites par post et des clics Ko-fi, tableau de bord étendu.",
   "hypothese": "Un post illustré et régulier, avec un lien suivi, amène les premiers visiteurs réguliers.",
   "indicateur": "visites venues de Bluesky et abonnés",
-  "resultat": null,
+  "resultat": "1 visite venue de Bluesky en 7 jours, 1 abonné, 1 clic Ko-fi. Trop peu pour conclure. Gardé.",
   "commit": "mise en service"
  },
  {
@@ -178,5 +178,14 @@
   "indicateur": "titres mal classés relevés chaque jour",
   "resultat": null,
   "commit": "titres (3)"
+ },
+ {
+  "date": "2026-12-28",
+  "constat": "72 visites depuis le lancement, une seule entre le 25 et le 27 décembre, aucune venue de Google. Point faible : personne ne trouve le site.",
+  "changement": "Premier article du lundi, sur une question que les gens se posent (hausse des taux de la BCE, crédit et épargne). Liens dans les deux sens entre l'article et les calculateurs.",
+  "hypothese": "Un article daté et relié aux outils donne à Google un ensemble de pages sur le même sujet, et au lecteur une suite.",
+  "indicateur": "visites de l'article et des calculateurs de crédit, visites venues de Google",
+  "resultat": null,
+  "commit": "article taux BCE"
  }
 ]

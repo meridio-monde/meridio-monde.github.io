@@ -353,3 +353,12 @@ def apply(P: dict, rates: dict, fx: dict, series: dict, base: str) -> None:
         ids = [i for i in ids if i in OUTILS]
         if pid in P and ids:
             P[pid]["h"] += cartes(ids + ["quiz-economie", "defi-du-jour"], "À essayer")
+    vus = set()
+    for pid, p in reversed(list(P.items())):  # articles du lundi, du plus récent au plus ancien : liens dans les deux sens
+        ids = [i for i in p.get("outils", []) if i in pages]
+        if not ids:
+            continue
+        p["h"] += cartes(ids + ["defi-du-jour"], "Faites le calcul pour vous")
+        for i in set(ids) - vus:
+            vus.add(i)
+            P[i]["h"] += f'<section class="wrap" style="padding-bottom:40px"><p class="eyebrow">À lire aussi</p><p style="font-size:18px;margin:6px 0 0"><a href="#{pid}" style="color:var(--cy,#4fd8eb)">{esc(p["titre"])}</a></p></section>'

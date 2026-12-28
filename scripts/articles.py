@@ -151,7 +151,7 @@ def apply(P: dict, rubrics: dict, contact: str) -> dict:
         if pid in P:
             print(f"  ! article écarté {slug} : cette adresse existe déjà", file=sys.stderr)
             continue
-        P[pid] = {"t": a["titre"] + " · Meridio", "h": page(a, rubrics, contact, fiches)}
+        P[pid] = {"t": a["titre"] + " · Meridio", "h": page(a, rubrics, contact, fiches), "outils": a.get("outils", []), "titre": a["titre"]}
         img = RUBRICS_OK[a["rubrique"]]
         images[pid] = f"img/orb/{img}.jpg"
         card = (f'<div data-subs="[]"><a class="ra" href="#{pid}" style="--rc:{rubrics[a["rubrique"]][1]}"><div class="cv"><img alt="" decoding="async" height="405" loading="lazy" '

@@ -91,7 +91,7 @@ Un article par semaine, rédigé par l'agent : `content/articles/<adresse-courte
  "date": "2026-12-28", "chapo": "80 à 260 caractères",
  "sections": [{"titre": "…", "paragraphes": [{"type": "fait | declaration | analyse", "texte": "…", "sources": [1, 2]}]}],
  "important": "…", "ensuite": "…", "comprendre": ["2 à 5 points"],
- "chiffres": [{"valeur": "2,75 %", "legende": "unité, période, source"}], "fiches": ["comprendre-inflation"],
+ "chiffres": [{"valeur": "2,75 %", "legende": "unité, période, source"}], "fiches": ["comprendre-inflation"], "outils": ["calcul-credit-immobilier"],
  "sources": [{"nom": "BCE", "url": "https://…", "date": "2026-12-17"}],
  "corrections": [{"date": "2026-12-29", "texte": "…"}]}
 ```

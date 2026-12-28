@@ -1,0 +1,55 @@
+{
+ "titre": "Hausse des taux de la BCE : que devient votre crédit, et votre épargne ?",
+ "rubrique": "macroeconomie",
+ "date": "2026-12-28",
+ "chapo": "Le principal taux de la BCE est à 2,75 % depuis le 23 décembre. Un crédit immobilier déjà signé à taux fixe ne bouge pas. Pour un nouveau prêt ou un livret, l'effet est plus lent.",
+ "sections": [
+  {"titre": "Ce que la BCE a décidé", "paragraphes": [
+   {"type": "fait", "texte": "Le 17 décembre, la Banque centrale européenne a relevé ses trois taux directeurs d'un quart de point. Son taux de dépôt est passé de 2,50 % à 2,75 % le 23 décembre.", "sources": [1, 2]},
+   {"type": "fait", "texte": "C'est la troisième hausse de l'année, après celles de juin et de septembre. Au début de 2026, ce taux était à 2 %.", "sources": [2]},
+   {"type": "declaration", "texte": "La BCE explique son choix par les prix de l'énergie, qui montent depuis mars et tardent à redescendre. Elle veut éviter que cette hausse gagne tous les autres prix. Elle prévoit une inflation moyenne de 3,1 % en 2026 comme en 2027, alors que son objectif est de 2 %.", "sources": [1]}
+  ]},
+  {"titre": "Vous avez déjà un crédit immobilier", "paragraphes": [
+   {"type": "analyse", "texte": "Si votre taux est fixe, rien ne change. Votre mensualité reste celle du contrat jusqu'à la fin, quoi que décide la BCE."},
+   {"type": "fait", "texte": "C'est le cas le plus courant en France : en octobre, 99,1 % des nouveaux crédits immobiliers étaient à taux fixe, hors prêts relais.", "sources": [3]},
+   {"type": "analyse", "texte": "Avec un taux variable, la mensualité ou la durée peut changer. Votre contrat dit quand, et dans quelles limites."}
+  ]},
+  {"titre": "Vous voulez emprunter", "paragraphes": [
+   {"type": "fait", "texte": "Les taux montaient déjà avant cette décision. Pour un nouveau crédit immobilier, le taux moyen était de 3,37 % en octobre, contre 3,32 % en septembre, sans l'assurance ni les frais.", "sources": [3]},
+   {"type": "analyse", "texte": "La BCE ne fixe pas le taux de votre prêt. Votre banque le choisit en regardant ce que l'argent lui coûte, sur une longue durée, et la concurrence. Une hausse de la BCE pousse donc les taux vers le haut, mais pas forcément tout de suite ni d'autant."},
+   {"type": "analyse", "texte": "Un exemple pour se faire une idée : 200 000 euros sur 20 ans à 3,37 % coûtent environ 1 147 euros par mois, hors assurance. Avec un quart de point de plus, soit 3,62 %, on passe à 1 172 euros. L'écart est d'environ 26 euros par mois, et de 6 200 euros sur toute la durée."}
+  ]},
+  {"titre": "Vous avez un livret A", "paragraphes": [
+   {"type": "fait", "texte": "Le livret A rapporte 1,7 % depuis le 1er août. C'est l'État qui fixe ce taux, pas la BCE.", "sources": [4]},
+   {"type": "fait", "texte": "La Banque de France fait le calcul deux fois par an. La formule tient compte de l'inflation et des taux à court terme des marchés. Le gouverneur propose ensuite un taux au ministre de l'Économie.", "sources": [5]},
+   {"type": "analyse", "texte": "Les taux à court terme suivent de près ceux de la BCE. Trois hausses en un an tirent donc le calcul vers le haut. Mais la formule regarde une moyenne sur six mois : la hausse du 23 décembre y pèsera très peu cette fois. L'inflation compte aussi, et le gouvernement garde le dernier mot."}
+  ]},
+  {"titre": "Vous avez un compte à terme", "paragraphes": [
+   {"type": "fait", "texte": "Sur ces comptes, l'argent est bloqué pendant une durée fixée au départ. Les nouveaux contrats de moins de deux ans rapportaient 2,76 % en moyenne aux ménages en octobre, soit 0,16 point de plus qu'en septembre.", "sources": [6]},
+   {"type": "fait", "texte": "Tous dépôts confondus, en comptant les comptes courants, les ménages touchaient 1,31 % en moyenne.", "sources": [6]},
+   {"type": "analyse", "texte": "Attention en comparant : les intérêts du livret A sont nets d'impôts, ceux d'un compte à terme sont en général imposés. Et tant que les prix montent plus vite que votre épargne, elle perd du pouvoir d'achat."}
+  ]}
+ ],
+ "important": "Un crédit à taux fixe déjà signé ne change pas. La hausse compte surtout pour ceux qui vont emprunter, et elle met du temps à arriver jusqu'aux livrets.",
+ "ensuite": "En 2026, le taux du livret A a changé le 1er février et le 1er août. La prochaine révision est donc à surveiller début 2027. La BCE, elle, dit décider réunion par réunion, sans s'engager sur la suite.",
+ "comprendre": [
+  "Taux de dépôt : ce que la BCE verse aux banques qui lui confient leur argent. Il sert de repère aux autres taux.",
+  "Quart de point : 0,25 point de pourcentage. Passer de 2,50 % à 2,75 %, c'est un quart de point de plus.",
+  "Taux fixe : un taux écrit dans le contrat, qui ne bouge pas pendant toute la durée du prêt."
+ ],
+ "chiffres": [
+  {"valeur": "2,75 %", "legende": "taux de dépôt de la BCE depuis le 23 décembre 2026 (BCE)"},
+  {"valeur": "3,37 %", "legende": "taux moyen des nouveaux crédits immobiliers, octobre 2026, hors assurance et frais (Banque de France)"},
+  {"valeur": "1,7 %", "legende": "taux du livret A depuis le 1er août 2026 (Banque de France)"}
+ ],
+ "outils": ["calcul-credit-immobilier", "combien-emprunter", "interets-composes"],
+ "fiches": ["comprendre-taux-interet", "comprendre-banque-centrale", "comprendre-inflation"],
+ "sources": [
+  {"nom": "BCE : décisions de politique monétaire", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html", "date": "2026-12-17"},
+  {"nom": "BCE : historique des taux directeurs", "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.fr.html", "date": "2026-12-23"},
+  {"nom": "Banque de France : crédits aux particuliers, octobre 2026", "url": "https://www.banque-france.fr/fr/statistiques/credit/credits-aux-particuliers-2026-10", "date": "2026-12-07"},
+  {"nom": "Banque de France : le livret A", "url": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/epargne/livret-a", "date": "2026-09-15"},
+  {"nom": "Banque de France : proposition de taux du livret A et du LEP", "url": "https://www.banque-france.fr/fr/communiques-de-presse/le-gouverneur-de-la-banque-de-france-propose-de-relever-le-taux-du-livret-17-et-de-maintenir-celui", "date": "2026-07-15"},
+  {"nom": "Banque de France : rémunération des dépôts, octobre 2026", "url": "https://www.banque-france.fr/fr/statistiques/epargne/taux-de-remuneration-des-depots-bancaires-2026-10", "date": "2026-12-01"}
+ ]
+}
