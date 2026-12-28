@@ -1,18 +1,18 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T13:27+00:00",
- "generated_fr": "28 déc. 2026 · 14 h 27",
+ "generated": "2026-12-28T14:04+00:00",
+ "generated_fr": "28 déc. 2026 · 15 h 04",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 145
+   "n": 148
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 13
+   "n": 12
   },
   {
    "id": "marches",
@@ -27,7 +27,7 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 11
+   "n": 9
   },
   {
    "id": "energie-climat",
@@ -46,12 +46,12 @@
   }
  ],
  "sources": {
+  "France 24": 61,
   "Le Monde · International": 50,
   "RFI": 53,
-  "France 24": 58,
-  "Le Monde · Économie": 17,
+  "Le Monde · Économie": 16,
   "Le Monde · Planète": 8,
-  "Le Monde · Pixels": 5,
+  "Le Monde · Pixels": 3,
   "Le Monde · Sciences": 3,
   "ONU Info": 4,
   "Le Monde · Argent": 2
@@ -414,12 +414,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-28T13:27+00:00",
+   "at": "2026-12-28T14:05+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-28T06:42+00:00",
+   "at": "2026-12-28T13:28+00:00",
    "note": "à jour"
   },
   "post": {
