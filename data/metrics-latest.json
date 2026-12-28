@@ -1,13 +1,13 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T06:46+00:00",
- "generated_fr": "28 déc. 2026 · 7 h 46",
+ "generated": "2026-12-28T13:27+00:00",
+ "generated_fr": "28 déc. 2026 · 14 h 27",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 140
+   "n": 145
   },
   {
    "id": "macroeconomie",
@@ -17,7 +17,7 @@
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 4
+   "n": 5
   },
   {
    "id": "entreprises",
@@ -27,12 +27,12 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 13
+   "n": 11
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 15
+   "n": 11
   },
   {
    "id": "societe",
@@ -46,14 +46,15 @@
   }
  ],
  "sources": {
-  "France 24": 51,
-  "Le Monde · International": 49,
-  "RFI": 56,
-  "Le Monde · Économie": 21,
-  "Le Monde · Planète": 12,
-  "Le Monde · Pixels": 4,
+  "Le Monde · International": 50,
+  "RFI": 53,
+  "France 24": 58,
+  "Le Monde · Économie": 17,
+  "Le Monde · Planète": 8,
+  "Le Monde · Pixels": 5,
   "Le Monde · Sciences": 3,
-  "ONU Info": 4
+  "ONU Info": 4,
+  "Le Monde · Argent": 2
  },
  "feeds": [
   {
@@ -64,7 +65,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 25
+   "n": 23
   },
   {
    "name": "ONU Info",
@@ -144,7 +145,7 @@
    "2026-12-25": 0,
    "2026-12-26": 0,
    "2026-12-27": 1,
-   "2026-12-28": 0,
+   "2026-12-28": 1,
    "2026-12-29": 0
   },
   "pages": [
@@ -212,7 +213,7 @@
   "refs": [
    {
     "name": "(direct)",
-    "count": 62
+    "count": 63
    },
    {
     "name": "github.com",
@@ -223,7 +224,7 @@
     "count": 1
    }
   ],
-  "total_30d": 72,
+  "total_30d": 73,
   "partages": 1,
   "soutenir_views": 2,
   "kofi_clicks": 1,
@@ -243,7 +244,7 @@
     "page": "fil.html",
     "image": false,
     "text": "🌍 L'essentiel du monde ce matin, 21 déc.",
-    "likes": 2,
+    "likes": 1,
     "reposts": 0,
     "replies": 0,
     "quotes": 0,
@@ -260,7 +261,7 @@
     "image": true,
     "text": "Bienvenue sur Meridio.\n\nChaque matin, l'essentiel de l'actualité mondiale en français : géopolitique, économie, marchés, climat, tech. Titres de sources reconnues (RFI, France 24, Le Monde, ONU Info…), classés par rubrique. Compte automatisé.\n\n→ meridio-monde.github.io",
     "sources": [],
-    "likes": 1,
+    "likes": 0,
     "reposts": 0,
     "replies": 0,
     "quotes": 0,
@@ -382,9 +383,9 @@
     "serie": "usd",
     "text": "Le chiffre du jour : 1,0695 $\n\nUn euro en dollars, au 24 décembre. C'est 2,4 % de moins qu'il y a un mois.\n\nQuand l'euro baisse, ce que l'Europe achète en dollars coûte plus cher. Le pétrole, par exemple.\n\n→ Les autres repères : meridio-monde.github.io\n#bourse #finance",
     "sources": [],
-    "likes": 0,
+    "likes": 1,
     "reposts": 0,
-    "replies": 0,
+    "replies": 1,
     "quotes": 0,
     "visits": 0,
     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreig25rewjti2nigduezv5lvovk54cmlz5gus4gq4nurm3uvtmwaiwu"
@@ -413,7 +414,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-28T06:46+00:00",
+   "at": "2026-12-28T13:27+00:00",
    "followers": 1
   },
   "profil": {
