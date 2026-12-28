@@ -135,6 +135,25 @@
    "quotes": 0,
    "visits": 0,
    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreih6n45mocs6zkuklr4oem64vy3htzqozoiix3dz7iki22nb667yte"
+  },
+  {
+   "date": "2026-12-28",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5pjwmyhuw2o",
+   "cid": "bafyreib6nngfhfprlpcd2lp3wwgcrs36icfke54t23y7abgooiijnpzja4",
+   "format": "chiffre",
+   "rubric": "marches",
+   "link": "https://meridio-monde.github.io/indicateurs.html?utm_source=bluesky&utm_campaign=2026-12-28",
+   "page": "indicateurs.html",
+   "image": true,
+   "images": 1,
+   "serie": "usd",
+   "text": "Le chiffre du jour : 1,0695 $\n\nUn euro en dollars, au 24 décembre. C'est 2,4 % de moins qu'il y a un mois.\n\nQuand l'euro baisse, ce que l'Europe achète en dollars coûte plus cher. Le pétrole, par exemple.\n\n→ Les autres repères : meridio-monde.github.io\n#bourse #finance",
+   "sources": [],
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "visits": null
   }
  ],
  "followers": {
