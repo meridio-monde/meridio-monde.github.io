@@ -1,13 +1,13 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T06:41+00:00",
- "generated_fr": "29 déc. 2026 · 7 h 41",
+ "generated": "2026-12-29T06:43+00:00",
+ "generated_fr": "29 déc. 2026 · 7 h 43",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 143
+   "n": 146
   },
   {
    "id": "macroeconomie",
@@ -32,7 +32,7 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 11
+   "n": 10
   },
   {
    "id": "societe",
@@ -42,7 +42,7 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 11
+   "n": 9
   }
  ],
  "sources": {
@@ -389,6 +389,25 @@
     "quotes": 0,
     "visits": 0,
     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreig25rewjti2nigduezv5lvovk54cmlz5gus4gq4nurm3uvtmwaiwu"
+   },
+   {
+    "date": "2026-12-29",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5s2g34esq2s",
+    "cid": "bafyreibdyndbjqm3e3pfuywheiuli6wkq3k632r6eexfug7fts3jn4n43a",
+    "format": "article",
+    "rubric": "macroeconomie",
+    "link": "https://meridio-monde.github.io/a-taux-bce-credit-epargne.html?utm_source=bluesky&utm_campaign=2026-12-29",
+    "page": "a-taux-bce-credit-epargne.html",
+    "image": true,
+    "images": 0,
+    "text": "Hausse des taux de la BCE : que devient votre crédit, et votre épargne ?\n\nSynthèse rédigée par une IA à partir de sources citées.\n\n→ Lire l'article : meridio-monde.github.io\n#économie #actualité",
+    "sources": [],
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": 0,
+    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifmueum26yzxmrihurrpkzfr6sofp2f3iiln4bu3emoygkl7fzn2q"
    }
   ],
   "followers": {
@@ -405,7 +424,7 @@
   "profile": {
    "handle": "meridio-world.bsky.social",
    "followers": 1,
-   "posts": 8,
+   "posts": 9,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
    "pinned": true,
@@ -415,19 +434,19 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-29T06:41+00:00",
+   "at": "2026-12-29T06:43+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-28T14:06+00:00",
+   "at": "2026-12-29T06:42+00:00",
    "note": "à jour"
   },
   "post": {
    "ok": true,
-   "at": "2026-12-28T06:42+00:00",
-   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5pjwmyhuw2o",
-   "format": "chiffre",
+   "at": "2026-12-29T06:42+00:00",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5s2g34esq2s",
+   "format": "article",
    "image": true
   }
  },
@@ -620,6 +639,15 @@
    "indicateur": "visites de l'article et des calculateurs de crédit, visites venues de Google",
    "resultat": null,
    "commit": "article taux BCE"
+  },
+  {
+   "date": "2026-12-29",
+   "constat": "Des titres sur la guerre à Gaza et en Ukraine étaient classés en Sciences et en Énergie & Climat. Quatrième erreur de tri en cinq jours.",
+   "changement": "Règle générale : un titre qui parle clairement de guerre va en Géopolitique avant tout autre tri.",
+   "hypothese": "Moins d'erreurs de tri, donc moins de corrections au cas par cas.",
+   "indicateur": "titres mal classés relevés chaque jour",
+   "resultat": null,
+   "commit": "tri des sujets de guerre"
   }
  ],
  "agent_actif": true,

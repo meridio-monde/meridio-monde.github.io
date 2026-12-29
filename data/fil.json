@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:41+00:00",
+ "updated": "2026-12-29T06:43+00:00",
  "items": [
   {
    "t": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
@@ -23,7 +23,7 @@
    "d": "2026-12-29T05:56+00:00"
   },
   {
-   "t": "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+   "t": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine",
    "u": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
    "s": "Le Monde · International",
    "r": "geopolitique",
@@ -215,7 +215,7 @@
    "t": "À Gaza, la guerre a fait plus de 75 000 morts, selon le ministère de la Santé",
    "u": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
    "s": "France 24",
-   "r": "sciences",
+   "r": "geopolitique",
    "d": "2026-12-28T20:49+00:00"
   },
   {
@@ -292,7 +292,7 @@
    "t": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
    "u": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
    "s": "RFI",
-   "r": "sciences",
+   "r": "geopolitique",
    "d": "2026-12-28T18:13+00:00"
   },
   {
@@ -698,7 +698,7 @@
    "t": "EN DIRECT, guerre en Ukraine : Kherson privée d’électricité, des pannes dans six autres régions d’Ukraine",
    "u": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-kherson-privee-d-electricite-des-pannes-dans-six-autres-regions-d-ukraine_6825724_3210.html",
    "s": "Le Monde · International",
-   "r": "energie-climat",
+   "r": "geopolitique",
    "d": "2026-12-28T10:03+00:00"
   },
   {
