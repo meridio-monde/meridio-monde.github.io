@@ -1,43 +1,43 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T06:43+00:00",
- "generated_fr": "29 déc. 2026 · 7 h 43",
+ "generated": "2026-12-29T12:50+00:00",
+ "generated_fr": "29 déc. 2026 · 13 h 50",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 146
+   "n": 148
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 18
+   "n": 21
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 3
+   "n": 2
   },
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 3
+   "n": 2
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 9
+   "n": 10
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 10
+   "n": 7
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 2
+   "n": 1
   },
   {
    "id": "sciences",
@@ -46,14 +46,14 @@
   }
  ],
  "sources": {
-  "France 24": 62,
   "Le Monde · International": 45,
+  "Le Monde · Économie": 26,
   "RFI": 46,
-  "Le Monde · Économie": 24,
-  "Le Monde · Planète": 9,
-  "Le Monde · Sciences": 5,
-  "ONU Info": 6,
+  "Le Monde · Planète": 8,
+  "France 24": 63,
   "Le Monde · Pixels": 2,
+  "Le Monde · Sciences": 5,
+  "ONU Info": 4,
   "Le Monde · Argent": 1
  },
  "feeds": [
@@ -65,7 +65,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 23
+   "n": 24
   },
   {
    "name": "ONU Info",
@@ -402,7 +402,7 @@
     "images": 0,
     "text": "Hausse des taux de la BCE : que devient votre crédit, et votre épargne ?\n\nSynthèse rédigée par une IA à partir de sources citées.\n\n→ Lire l'article : meridio-monde.github.io\n#économie #actualité",
     "sources": [],
-    "likes": 0,
+    "likes": 1,
     "reposts": 0,
     "replies": 0,
     "quotes": 0,
@@ -434,7 +434,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-29T06:43+00:00",
+   "at": "2026-12-29T12:50+00:00",
    "followers": 1
   },
   "profil": {
