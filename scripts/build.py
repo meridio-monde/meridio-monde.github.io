@@ -180,9 +180,12 @@ def parse_feed(raw: bytes):
 
 
 # Expressions courantes dont un mot tromperait le tri (« espace aérien » n'est pas de l'espace, « état de santé » n'est pas de la science).
-FAUX_AMIS = re.compile(r"espaces? (?:aeriens?|maritimes?|publics?|physiques?|schengen)|etat de sante")
+FAUX_AMIS = re.compile(r"espaces? (?:aeriens?|maritimes?|publics?|physiques?|schengen)|etat de sante|ministere de la sante")
 
 ARME = re.compile(r"(?:armes?|arsena(?:l|ux)|militarisation|dissuasion|ogives?|menace|essais?) nucleaires?")  # sujet militaire, pas d'énergie
+
+# Un sujet de guerre va en Géopolitique, même s'il parle aussi d'électricité, d'économie ou de santé.
+GUERRE = re.compile(r"\b(?:guerre en ukraine|guerre a gaza|gaza,? la guerre|morts a gaza|frappes? (?:russes?|israeliennes?|americaines?|ukrainiennes?|aeriennes?)|bombardements?|cessez-le-feu)\b")
 
 
 def classify(title: str, source: str):
@@ -190,6 +193,8 @@ def classify(title: str, source: str):
     has = lambda w: re.search(r"(?<![a-z0-9])" + re.escape(w) + r"(?![a-z0-9])", t)
     if any(has(w) for w in EXCLUDE):
         return None
+    if GUERRE.search(t):
+        return "geopolitique"
     for rub, words in KEYWORDS:
         if any(has(w.strip()) for w in words.split(",")):
             return rub

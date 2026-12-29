@@ -187,5 +187,14 @@
   "indicateur": "visites de l'article et des calculateurs de crédit, visites venues de Google",
   "resultat": null,
   "commit": "article taux BCE"
+ },
+ {
+  "date": "2026-12-29",
+  "constat": "Des titres sur la guerre à Gaza et en Ukraine étaient classés en Sciences et en Énergie & Climat. Quatrième erreur de tri en cinq jours.",
+  "changement": "Règle générale : un titre qui parle clairement de guerre va en Géopolitique avant tout autre tri.",
+  "hypothese": "Moins d'erreurs de tri, donc moins de corrections au cas par cas.",
+  "indicateur": "titres mal classés relevés chaque jour",
+  "resultat": null,
+  "commit": "tri des sujets de guerre"
  }
 ]
