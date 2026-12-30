@@ -1,13 +1,13 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T06:41+00:00",
- "generated_fr": "30 déc. 2026 · 7 h 41",
+ "generated": "2026-12-30T06:43+00:00",
+ "generated_fr": "30 déc. 2026 · 7 h 43",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 149
+   "n": 150
   },
   {
    "id": "macroeconomie",
@@ -22,7 +22,7 @@
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 4
+   "n": 3
   },
   {
    "id": "technologie",
@@ -408,6 +408,29 @@
     "quotes": 0,
     "visits": 0,
     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifmueum26yzxmrihurrpkzfr6sofp2f3iiln4bu3emoygkl7fzn2q"
+   },
+   {
+    "date": "2026-12-30",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5ukvaubms2p",
+    "cid": "bafyreigugohk6swvfvbjbxaeuk4kkhjtcl6jvpetpo7ahr6cmquoc5f62i",
+    "format": "essentiel",
+    "rubric": "geopolitique",
+    "link": "https://meridio-monde.github.io/fil.html?utm_source=bluesky&utm_campaign=2026-12-30",
+    "page": "fil.html",
+    "image": true,
+    "images": 4,
+    "text": "Ce matin dans le monde :\n\nCongo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées (France 24)\n\nLes autres sujets sont dans les images.\n\n→ Tous les titres : meridio-monde.github.io\n#géopolitique #international",
+    "sources": [
+     "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+     "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+     "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html"
+    ],
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": 0,
+    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreif7iaaikvisy35hnhaosc2a7r4t42lazciluz5tc2lyfamkf6g6au"
    }
   ],
   "followers": {
@@ -425,7 +448,7 @@
   "profile": {
    "handle": "meridio-world.bsky.social",
    "followers": 1,
-   "posts": 9,
+   "posts": 10,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
    "pinned": true,
@@ -435,19 +458,19 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-30T06:41+00:00",
+   "at": "2026-12-30T06:43+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-29T13:27+00:00",
+   "at": "2026-12-30T06:42+00:00",
    "note": "à jour"
   },
   "post": {
    "ok": true,
-   "at": "2026-12-29T06:42+00:00",
-   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5s2g34esq2s",
-   "format": "article",
+   "at": "2026-12-30T06:42+00:00",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5ukvaubms2p",
+   "format": "essentiel",
    "image": true
   }
  },
@@ -649,6 +672,15 @@
    "indicateur": "titres mal classés relevés chaque jour",
    "resultat": null,
    "commit": "tri des sujets de guerre"
+  },
+  {
+   "date": "2026-12-30",
+   "constat": "La médiation entre l'Iran et les États-Unis était classée en Entreprises à cause du mot « résultats ».",
+   "changement": "« Résultats » ne compte plus seul : il faut « résultats annuels », « trimestriels », « financiers » ou « résultat net ».",
+   "hypothese": "Moins d'erreurs de tri.",
+   "indicateur": "titres mal classés relevés chaque jour",
+   "resultat": null,
+   "commit": "tri « résultats »"
   }
  ],
  "agent_actif": true,
