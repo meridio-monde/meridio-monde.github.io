@@ -1,23 +1,23 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T06:43+00:00",
- "generated_fr": "30 déc. 2026 · 7 h 43",
+ "generated": "2026-12-30T12:00+00:00",
+ "generated_fr": "30 déc. 2026 · 13 h 00",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 150
+   "n": 143
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 20
+   "n": 19
   },
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 2
+   "n": 3
   },
   {
    "id": "entreprises",
@@ -27,17 +27,17 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 11
+   "n": 15
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 7
+   "n": 9
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 1
+   "n": 2
   },
   {
    "id": "sciences",
@@ -46,15 +46,16 @@
   }
  ],
  "sources": {
+  "France 24": 55,
+  "Le Monde · International": 50,
   "RFI": 46,
-  "Le Monde · Planète": 7,
-  "France 24": 62,
-  "Le Monde · International": 47,
-  "Le Monde · Économie": 23,
-  "Le Monde · Pixels": 5,
-  "Réserve fédérale": 1,
+  "Le Monde · Économie": 24,
   "Le Monde · Sciences": 5,
-  "ONU Info": 4
+  "Le Monde · Planète": 8,
+  "Le Monde · Pixels": 7,
+  "Réserve fédérale": 1,
+  "ONU Info": 3,
+  "Le Monde · Argent": 1
  },
  "feeds": [
   {
@@ -65,7 +66,7 @@
   {
    "name": "RFI",
    "ok": true,
-   "n": 24
+   "n": 23
   },
   {
    "name": "ONU Info",
@@ -458,7 +459,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-30T06:43+00:00",
+   "at": "2026-12-30T12:00+00:00",
    "followers": 1
   },
   "profil": {
