@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29",
- "generated": "2026-12-29T13:26+00:00",
- "generated_fr": "29 déc. 2026 · 14 h 26",
+ "date": "2026-12-30",
+ "generated": "2026-12-30T06:41+00:00",
+ "generated_fr": "30 déc. 2026 · 7 h 41",
  "items": 200,
  "rubrics": [
   {
@@ -12,7 +12,7 @@
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 21
+   "n": 20
   },
   {
    "id": "marches",
@@ -22,7 +22,7 @@
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 2
+   "n": 4
   },
   {
    "id": "technologie",
@@ -42,19 +42,19 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 7
+   "n": 6
   }
  ],
  "sources": {
-  "Le Monde · International": 45,
-  "France 24": 64,
-  "Le Monde · Pixels": 3,
-  "RFI": 45,
-  "Le Monde · Économie": 26,
-  "Le Monde · Planète": 8,
-  "Le Monde · Sciences": 4,
-  "ONU Info": 4,
-  "Le Monde · Argent": 1
+  "RFI": 46,
+  "Le Monde · Planète": 7,
+  "France 24": 62,
+  "Le Monde · International": 47,
+  "Le Monde · Économie": 23,
+  "Le Monde · Pixels": 5,
+  "Réserve fédérale": 1,
+  "Le Monde · Sciences": 5,
+  "ONU Info": 4
  },
  "feeds": [
   {
@@ -115,7 +115,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-11-29": 0,
    "2026-11-30": 0,
    "2026-12-01": 0,
    "2026-12-02": 0,
@@ -146,7 +145,8 @@
    "2026-12-27": 1,
    "2026-12-28": 1,
    "2026-12-29": 0,
-   "2026-12-30": 0
+   "2026-12-30": 0,
+   "2026-12-31": 0
   },
   "pages": [
    {
@@ -419,7 +419,8 @@
    "2026-12-26": 1,
    "2026-12-27": 1,
    "2026-12-28": 1,
-   "2026-12-29": 1
+   "2026-12-29": 1,
+   "2026-12-30": 1
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
@@ -434,12 +435,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-29T13:26+00:00",
+   "at": "2026-12-30T06:41+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-29T12:51+00:00",
+   "at": "2026-12-29T13:27+00:00",
    "note": "à jour"
   },
   "post": {
