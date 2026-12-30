@@ -1,13 +1,13 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T12:00+00:00",
- "generated_fr": "30 déc. 2026 · 13 h 00",
+ "generated": "2026-12-30T12:43+00:00",
+ "generated_fr": "30 déc. 2026 · 13 h 43",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 143
+   "n": 144
   },
   {
    "id": "macroeconomie",
@@ -42,17 +42,17 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 6
+   "n": 5
   }
  ],
  "sources": {
   "France 24": 55,
-  "Le Monde · International": 50,
+  "Le Monde · Pixels": 8,
+  "Le Monde · International": 49,
   "RFI": 46,
   "Le Monde · Économie": 24,
-  "Le Monde · Sciences": 5,
-  "Le Monde · Planète": 8,
-  "Le Monde · Pixels": 7,
+  "Le Monde · Sciences": 4,
+  "Le Monde · Planète": 9,
   "Réserve fédérale": 1,
   "ONU Info": 3,
   "Le Monde · Argent": 1
@@ -459,12 +459,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-30T12:00+00:00",
+   "at": "2026-12-30T12:43+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-30T06:42+00:00",
+   "at": "2026-12-30T12:01+00:00",
    "note": "à jour"
   },
   "post": {

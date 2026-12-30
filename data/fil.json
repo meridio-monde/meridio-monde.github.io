@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-30T12:00+00:00",
+ "updated": "2026-12-30T12:43+00:00",
  "items": [
+  {
+   "t": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T12:01+00:00"
+  },
+  {
+   "t": "Les bandes dessinées et mangas préférés des lecteurs du « Monde » en 2026",
+   "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/les-bandes-dessinees-et-mangas-preferes-des-lecteurs-du-monde-en-2026_6826586_4355770.html",
+   "s": "Le Monde · Pixels",
+   "r": "technologie",
+   "d": "2026-12-30T12:00+00:00"
+  },
   {
    "t": "Tchad-Niger : une relation de voisinage marquée par le soupçon, sur fond de crise sécuritaire",
    "u": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
@@ -198,6 +212,13 @@
    "d": "2026-12-30T07:30+00:00"
   },
   {
+   "t": "Après le piratage du site de l'Assemblée, Lecornu dénonce des cyberattaques \"sans précédent\"",
+   "u": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T07:28+00:00"
+  },
+  {
    "t": "Cuba : « Le peuple cubain mérite de pouvoir déterminer qui le dirige », selon Marco Rubio",
    "u": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-selon-marco-rubio_6826037_3210.html",
    "s": "Le Monde · International",
@@ -347,7 +368,7 @@
   {
    "t": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
    "u": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Planète",
    "r": "geopolitique",
    "d": "2026-12-30T04:00+00:00"
   },
@@ -1379,27 +1400,6 @@
    "s": "RFI",
    "r": "geopolitique",
    "d": "2026-12-28T17:29+00:00"
-  },
-  {
-   "t": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv",
-   "u": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-28T17:26+00:00"
-  },
-  {
-   "t": "Trafic de puces Nvidia : l'entreprise Megaspeed inculpée d'infractions financières à Singapour",
-   "u": "https://www.france24.com/fr/asie-pacifique/20261228-trafic-de-puces-nvidia-l-entreprise-megaspeed-inculp%C3%A9e-d-infractions-financi%C3%A8res-%C3%A0-singapour",
-   "s": "France 24",
-   "r": "technologie",
-   "d": "2026-12-28T17:03+00:00"
-  },
-  {
-   "t": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
-   "u": "https://www.lemonde.fr/sciences/article/2026/12/28/l-actualite-scientifique-2026-vue-par-le-monde-retrouvez-les-24-faits-marquants-et-cinq-personnalites-de-l-annee_6826075_1650684.html",
-   "s": "Le Monde · Sciences",
-   "r": "sciences",
-   "d": "2026-12-28T17:00+00:00"
   }
  ],
  "fx": {
