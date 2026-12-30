@@ -196,5 +196,14 @@
   "indicateur": "titres mal classés relevés chaque jour",
   "resultat": null,
   "commit": "tri des sujets de guerre"
+ },
+ {
+  "date": "2026-12-30",
+  "constat": "La médiation entre l'Iran et les États-Unis était classée en Entreprises à cause du mot « résultats ».",
+  "changement": "« Résultats » ne compte plus seul : il faut « résultats annuels », « trimestriels », « financiers » ou « résultat net ».",
+  "hypothese": "Moins d'erreurs de tri.",
+  "indicateur": "titres mal classés relevés chaque jour",
+  "resultat": null,
+  "commit": "tri « résultats »"
  }
 ]
