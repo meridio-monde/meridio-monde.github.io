@@ -1,18 +1,18 @@
 {
- "date": "2026-12-30",
- "generated": "2026-12-30T12:43+00:00",
- "generated_fr": "30 déc. 2026 · 13 h 43",
+ "date": "2026-12-31",
+ "generated": "2026-12-31T06:41+00:00",
+ "generated_fr": "31 déc. 2026 · 7 h 41",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 144
+   "n": 138
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 19
+   "n": 20
   },
   {
    "id": "marches",
@@ -22,7 +22,7 @@
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 3
+   "n": 2
   },
   {
    "id": "technologie",
@@ -32,30 +32,30 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 9
+   "n": 10
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 2
+   "n": 3
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 5
+   "n": 9
   }
  ],
  "sources": {
-  "France 24": 55,
-  "Le Monde · Pixels": 8,
-  "Le Monde · International": 49,
+  "Le Monde · Économie": 23,
+  "Le Monde · Sciences": 7,
+  "France 24": 51,
   "RFI": 46,
-  "Le Monde · Économie": 24,
-  "Le Monde · Sciences": 4,
-  "Le Monde · Planète": 9,
-  "Réserve fédérale": 1,
-  "ONU Info": 3,
-  "Le Monde · Argent": 1
+  "Le Monde · International": 39,
+  "Le Monde · Planète": 11,
+  "Réserve fédérale": 2,
+  "Le Monde · Pixels": 10,
+  "ONU Info": 9,
+  "Le Monde · Argent": 2
  },
  "feeds": [
   {
@@ -116,7 +116,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-11-30": 0,
    "2026-12-01": 0,
    "2026-12-02": 0,
    "2026-12-03": 0,
@@ -147,7 +146,8 @@
    "2026-12-28": 1,
    "2026-12-29": 0,
    "2026-12-30": 0,
-   "2026-12-31": 0
+   "2026-12-31": 0,
+   "2027-01-01": 0
   },
   "pages": [
    {
@@ -444,7 +444,8 @@
    "2026-12-27": 1,
    "2026-12-28": 1,
    "2026-12-29": 1,
-   "2026-12-30": 1
+   "2026-12-30": 1,
+   "2026-12-31": 1
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
@@ -459,12 +460,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-30T12:43+00:00",
+   "at": "2026-12-31T06:41+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-30T12:01+00:00",
+   "at": "2026-12-30T12:44+00:00",
    "note": "à jour"
   },
   "post": {

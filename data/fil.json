@@ -1,12 +1,586 @@
 {
- "updated": "2026-12-30T12:43+00:00",
+ "updated": "2026-12-31T06:41+00:00",
  "items": [
+  {
+   "t": "Le budget 2027 publié au Journal officiel, une première à cette date depuis deux ans",
+   "u": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-31T06:31+00:00"
+  },
+  {
+   "t": "Les 10 billets du blog « Réalités Biomédicales » les plus lus de 2026",
+   "u": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/31/les-10-billets-du-blog-realites-biomedicales-les-plus-lus-de-2026_6826950_6579630.html",
+   "s": "Le Monde · Sciences",
+   "r": "sciences",
+   "d": "2026-12-31T06:30+00:00"
+  },
+  {
+   "t": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-31T06:28+00:00"
+  },
+  {
+   "t": "Iran: la télévision d'État accuse Israël d'avoir assassiné un scientifique près de Téhéran",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261231-iran-la-t%C3%A9l%C3%A9vision-d-%C3%A9tat-accuse-isra%C3%ABl-d-avoir-assassin%C3%A9-un-scientifique-pr%C3%A8s-de-t%C3%A9h%C3%A9ra",
+   "s": "RFI",
+   "r": "sciences",
+   "d": "2026-12-31T06:07+00:00"
+  },
+  {
+   "t": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
+   "u": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-31T05:59+00:00"
+  },
+  {
+   "t": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-31T05:55+00:00"
+  },
+  {
+   "t": "A Cuba, des opposants interpellés tandis que Miguel Diaz-Canel appelle à résister à Washington",
+   "u": "https://www.lemonde.fr/international/article/2026/12/31/a-cuba-des-opposants-interpelles-tandis-que-miguel-diaz-canel-appelle-a-resister-a-washington_6826947_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-31T05:33+00:00"
+  },
+  {
+   "t": "« La belle aventure » du bathyscaphe, ce sous-marin qui fut le premier explorateur des abysses, bientôt restauré à Toulon",
+   "u": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html",
+   "s": "Le Monde · Sciences",
+   "r": "sciences",
+   "d": "2026-12-31T05:30+00:00"
+  },
+  {
+   "t": "Qui est mort en 2026 ? La liste des disparitions marquantes de l’année",
+   "u": "https://www.lemonde.fr/disparitions/visuel/2026/12/31/les-morts-de-2026-notre-retrospective-des-disparitions-marquantes-de-l-annee_6826912_3382.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-31T05:20+00:00"
+  },
+  {
+   "t": "La France à l’heure du déclassement : les scientifiques à la recherche d’un nouveau souffle",
+   "u": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html",
+   "s": "Le Monde · Sciences",
+   "r": "sciences",
+   "d": "2026-12-31T05:09+00:00"
+  },
+  {
+   "t": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
+   "s": "Le Monde · International",
+   "r": "technologie",
+   "d": "2026-12-31T05:00+00:00"
+  },
+  {
+   "t": "Quand la maison de vente aux enchères adjuge une fausse Rolex",
+   "u": "https://www.lemonde.fr/argent/article/2026/12/31/quand-la-maison-de-vente-aux-encheres-adjuge-une-fausse-rolex_6826851_1657007.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-31T05:00+00:00"
+  },
+  {
+   "t": "En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-31T05:00+00:00"
+  },
+  {
+   "t": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias",
+   "u": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-31T04:55+00:00"
+  },
+  {
+   "t": "« L’attaque américaine contre Cuba est une parfaite illustration de l’effondrement de l’ordre international et de l’hypocrisie de ses acteurs »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-31T04:30+00:00"
+  },
+  {
+   "t": "Dans les Etats baltes, la menace russe soude de plus en plus les sociétés",
+   "u": "https://www.lemonde.fr/international/article/2026/12/31/dans-les-etats-baltes-la-menace-russe-soude-de-plus-en-plus-les-societes_6826783_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-31T04:30+00:00"
+  },
+  {
+   "t": "« Ke Dezemba, boss ! » : en décembre, l’Afrique du Sud change de visage",
+   "u": "https://www.lemonde.fr/afrique/article/2026/12/31/decembre-le-mois-du-carpe-diem-en-afrique-du-sud_6826784_3212.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-31T04:30+00:00"
+  },
+  {
+   "t": "Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre »",
+   "u": "https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-31T04:30+00:00"
+  },
+  {
+   "t": "« C’est presque de l’esclavage à rebours » : enquête sur les expulsions de migrants en Afrique par l’administration Trump",
+   "u": "https://www.lemonde.fr/afrique/article/2026/12/31/c-est-presque-de-l-esclavage-a-rebours-enquete-sur-les-expulsions-de-migrants-en-afrique-par-l-administration-trump_6826780_3212.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-31T04:29+00:00"
+  },
+  {
+   "t": "Cuba : tout comprendre à l’attaque américaine",
+   "u": "https://www.lemonde.fr/podcasts/article/2026/12/31/cuba-tout-comprendre-a-l-attaque-americaine_6826747_5463015.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-31T04:00+00:00"
+  },
+  {
+   "t": "Est du Soudan: attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
+   "u": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-31T03:39+00:00"
+  },
+  {
+   "t": "La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-31T03:20+00:00"
+  },
+  {
+   "t": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261231-nouvelle-frappe-au-liban-une-continuit%C3%A9-de-la-politique-de-benjamin-netanyahu",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-31T03:18+00:00"
+  },
+  {
+   "t": "Coupures de courant et frappes avant le début de la trêve du Nouvel An",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261231-coupures-de-courant-et-frappes-avant-le-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-31T03:03+00:00"
+  },
+  {
+   "t": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
+   "u": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-31T02:46+00:00"
+  },
+  {
+   "t": "Soudan : une attaque de drones vise Gedaref, un caméraman d'Al Jazeera tué",
+   "u": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-31T01:28+00:00"
+  },
+  {
+   "t": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+   "u": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-31T01:18+00:00"
+  },
+  {
+   "t": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-31T00:29+00:00"
+  },
+  {
+   "t": "Avant son départ de l'ONU, Antonio Guterres salue le travail de la Finul",
+   "u": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T23:38+00:00"
+  },
+  {
+   "t": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
+   "u": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T23:14+00:00"
+  },
+  {
+   "t": "RDC: le gouvernement répond à l'enquête de RFI sur l'exposition à l'uranium près des mines de cobalt",
+   "u": "https://www.rfi.fr/fr/afrique/20261230-rdc-le-gouvernement-r%C3%A9pond-%C3%A0-l-enqu%C3%AAte-de-rfi-sur-l-exposition-%C3%A0-l-uranium-pr%C3%A8s-des-mines-de-cobalt",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T22:27+00:00"
+  },
+  {
+   "t": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
+   "u": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
+   "s": "RFI",
+   "r": "macroeconomie",
+   "d": "2026-12-30T22:01+00:00"
+  },
+  {
+   "t": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
+   "u": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T21:20+00:00"
+  },
+  {
+   "t": "Début de la trêve du Nouvel An après des frappes meurtrières entre l'Ukraine et la Russie",
+   "u": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T21:11+00:00"
+  },
+  {
+   "t": "En Cisjordanie occupée, une vague d'arrestations arbitraires cible journalistes et anciens détenus",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261230-en-cisjordanie-occup%C3%A9e-une-vague-d-arrestations-arbitraires-cible-journalistes-et-anciens-d%C3%A9tenus",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T20:21+00:00"
+  },
+  {
+   "t": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
+   "u": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
+   "s": "Le Monde · Planète",
+   "r": "geopolitique",
+   "d": "2026-12-30T20:02+00:00"
+  },
+  {
+   "t": "Irak: le groupe armé pro-iranien Al-Noujaba accepte le démantèlement d'une de ses brigades",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-le-groupe-arm%C3%A9-pro-iranien-al-noujaba-accepte-le-d%C3%A9mant%C3%A8lement-d-une-de-ses-brigades",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T19:35+00:00"
+  },
+  {
+   "t": "L'Iran met la Corée du sud en garde après l'expansion de sa mission navale près du détroit d'Ormuz",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261230-l-iran-met-la-cor%C3%A9e-du-sud-en-garde-apr%C3%A8s-l-expansion-de-sa-mission-navale-pr%C3%A8s-du-d%C3%A9troit-d-ormuz",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T19:21+00:00"
+  },
+  {
+   "t": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "s": "Réserve fédérale",
+   "r": "macroeconomie",
+   "d": "2026-12-30T19:00+00:00"
+  },
+  {
+   "t": "L’Italie suspend ses livraisons d’armes à l’Ukraine",
+   "u": "https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-30T18:58+00:00"
+  },
+  {
+   "t": "L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
+   "u": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP",
+   "s": "France 24",
+   "r": "macroeconomie",
+   "d": "2026-12-30T18:40+00:00"
+  },
+  {
+   "t": "Les bons réflexes à avoir en cas de fuite de données",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/30/les-bons-reflexes-a-avoir-en-cas-de-fuite-de-donnees_6691437_4408997.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-30T18:29+00:00"
+  },
+  {
+   "t": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
+   "u": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-30T18:00+00:00"
+  },
+  {
+   "t": "La bataille des « personnalités préférées » des Français",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/30/presse-la-bataille-des-personnalites-preferees_6826632_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-30T18:00+00:00"
+  },
+  {
+   "t": "Gaza toujours interdite d’accès à la presse étrangère par les autorités israéliennes",
+   "u": "https://www.lemonde.fr/international/article/2026/12/30/gaza-toujours-interdite-d-acces-a-la-presse-etrangere-par-les-autorites-israeliennes_6826630_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:59+00:00"
+  },
+  {
+   "t": "Snapchat : les adolescents ne pourront pas passer plus de quatre-vingt-dix minutes par jour sur l’application dans une grande partie des Etats-Unis",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/30/snapchat-les-adolescents-ne-pourront-pas-passer-plus-de-quatre-vingt-dix-minutes-par-jour-sur-l-application-dans-une-grande-partie-des-etats-unis_6826629_4408996.html",
+   "s": "Le Monde · Pixels",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:54+00:00"
+  },
+  {
+   "t": "Allemagne : après l'effondrement d'un immeuble, un mandat d'arrêt émis contre un résident",
+   "u": "https://www.france24.com/fr/europe/20261230-allemagne-apr%C3%A8s-effondrement-immeuble-mandat-arr%C3%AAt-%C3%A9mis-contre-r%C3%A9sident",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:51+00:00"
+  },
+  {
+   "t": "Guerre en Ukraine: à qui profitent vraiment les trêves entre Kiev et Moscou?",
+   "u": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:51+00:00"
+  },
+  {
+   "t": "Comment une campagne de désinformation a visé la France après une attaque de Boko Haram au Tchad",
+   "u": "https://www.france24.com/fr/afrique/20261230-comment-campagne-d%C3%A9sinformation-vis%C3%A9-france-apr%C3%A8s-attaque-boko-haram-tchad",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:44+00:00"
+  },
+  {
+   "t": "Cyberattaques: des secrets de l'IA de Google piratés, l'ampleur du vol encore inconnue",
+   "u": "https://www.rfi.fr/fr/technologies/20261230-cyberattaques-des-secrets-de-l-ia-de-google-pirat%C3%A9s-l-ampleur-du-vol-encore-inconnue",
+   "s": "RFI",
+   "r": "technologie",
+   "d": "2026-12-30T17:41+00:00"
+  },
+  {
+   "t": "Guerre en Ukraine : « Pendant que des missiles tombent sur Kiev, des femmes accouchent dans les abris »",
+   "u": "https://www.lemonde.fr/international/article/2026/12/30/guerre-en-ukraine-pendant-que-des-missiles-tombent-sur-kiev-des-femmes-accouchent-dans-les-abris_6826628_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:30+00:00"
+  },
+  {
+   "t": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/30/nos-liens-millenaires-avec-les-animaux-ont-modele-notre-biologie-comme-nos-societes_6826627_3232.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-30T17:30+00:00"
+  },
+  {
+   "t": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:23+00:00"
+  },
+  {
+   "t": "Interdit d'exporter sa viande vers l'UE, le Brésil menace de prendre des mesures de «réciprocité»",
+   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-interdit-d-exporter-sa-viande-vers-l-ue-le-br%C3%A9sil-menace-de-prendre-des-mesures-de-r%C3%A9ciprocit%C3%A9",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:08+00:00"
+  },
+  {
+   "t": "Après les frappes contre Cuba, Trump n'obtient qu'un soutien mitigé de ses alliés d'Amérique latine",
+   "u": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:04+00:00"
+  },
+  {
+   "t": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-derni%C3%A8re-phase-du-plus-grand-%C3%A9change-de-prisonniers-avec-la-russie",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:02+00:00"
+  },
+  {
+   "t": "Donald Trump veut interdire les transferts d’argent vers la Somalie",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261230-donald-trump-veut-interdire-les-transferts-d-argent-vers-la-somalie",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T17:01+00:00"
+  },
+  {
+   "t": "La crise des déchets à Cuba est-elle réellement la faute du communisme ?",
+   "u": "https://www.france24.com/fr/am%C3%A9riques/20261230-crise-d%C3%A9chets-cuba-est-elle-r%C3%A9ellement-faute-communisme",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T16:54+00:00"
+  },
+  {
+   "t": "Israël frappe un car transportant des armes du Hezbollah dans le nord du Liban, le mouvement dément",
+   "u": "https://www.france24.com/fr/moyen-orient/20261230-isra%C3%ABl-a-frapp%C3%A9-un-car-transportant-des-armes-du-hezbollah-au-liban-le-mouvement-d%C3%A9ment",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T16:52+00:00"
+  },
+  {
+   "t": "Bangladesh : après le retour avorté de l’ancienne dirigeante Sheikh Hasina, Dacca tente de reprendre la main",
+   "u": "https://www.lemonde.fr/international/article/2026/12/30/bangladesh-apres-le-retour-avorte-de-l-ancienne-dirigeante-sheikh-hasina-dacca-tente-de-reprendre-la-main_6826618_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-30T16:46+00:00"
+  },
+  {
+   "t": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-30T16:44+00:00"
+  },
+  {
+   "t": "Cyberattaque d’Isoskèle : la justice ouvre une enquête sur l’attaque ayant touché la filiale de La Poste et prestataire de Canal+",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/30/cyberattaque-d-isoskele-la-justice-ouvre-une-enquete-sur-l-attaque-ayant-touche-la-filiale-de-la-poste-et-prestataire-de-canal_6826614_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "technologie",
+   "d": "2026-12-30T16:15+00:00"
+  },
+  {
+   "t": "En RDC, de jeunes danseurs font vivre le Breakdance",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20261230-en-rdc-de-jeunes-danseurs-font-vivre-le-breakdance",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2026-12-30T16:09+00:00"
+  },
+  {
+   "t": "Sommés de quitter le Niger avant le 31 décembre, des dizaines de milliers d’Arabes mahamid fuient vers le Tchad et le Nigeria",
+   "u": "https://www.lemonde.fr/afrique/article/2026/12/30/sommes-de-quitter-le-niger-avant-le-31-decembre-des-dizaines-de-milliers-d-arabes-mahamid-fuient-vers-le-tchad-et-le-nigeria_6826611_3212.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2026-12-30T16:00+00:00"
+  },
+  {
+   "t": "« Survivre », l’histoire humaine au prisme de la génétique",
+   "u": "https://www.lemonde.fr/sciences/article/2026/12/30/survivre-l-histoire-humaine-au-prisme-de-la-genetique_6826612_1650684.html",
+   "s": "Le Monde · Sciences",
+   "r": "sciences",
+   "d": "2026-12-30T16:00+00:00"
+  },
+  {
+   "t": "Liban: l'armée israélienne frappe un car, l'accusant de transporter des armes pour le Hezbollah",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T15:59+00:00"
+  },
+  {
+   "t": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
+   "u": "https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html",
+   "s": "Le Monde · Pixels",
+   "r": "technologie",
+   "d": "2026-12-30T15:51+00:00"
+  },
+  {
+   "t": "Des touristes iraniens bloqués en Thaïlande après la suspension de leurs vols par les États-Unis",
+   "u": "https://www.rfi.fr/fr/asie-pacifique/20261230-des-touristes-iraniens-bloqu%C3%A9s-en-tha%C3%AFlande-apr%C3%A8s-la-suspension-de-leurs-vols-par-les-%C3%A9tats-unis",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T15:20+00:00"
+  },
+  {
+   "t": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement du Rasonque par l’Assurance-maladie",
+   "u": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html",
+   "s": "Le Monde · Sciences",
+   "r": "sciences",
+   "d": "2026-12-30T15:07+00:00"
+  },
+  {
+   "t": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-30T14:22+00:00"
+  },
+  {
+   "t": "Irak, Iran et Cuba: comment les États-Unis ont justifié des guerres et opérations contestées",
+   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-irak-iran-et-cuba-comment-les-%C3%A9tats-unis-ont-justifi%C3%A9-des-guerres-et-op%C3%A9rations-contest%C3%A9es",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T14:12+00:00"
+  },
+  {
+   "t": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "geopolitique",
+   "d": "2026-12-30T14:00+00:00"
+  },
+  {
+   "t": "L’Union européenne interdit l’importation de produits liés à la déforestation",
+   "u": "https://www.rfi.fr/fr/environnement/20261230-l-union-europ%C3%A9enne-interdit-l-importation-de-produits-li%C3%A9s-%C3%A0-la-d%C3%A9forestation",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T13:19+00:00"
+  },
+  {
+   "t": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
+   "u": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html",
+   "s": "Le Monde · Pixels",
+   "r": "geopolitique",
+   "d": "2026-12-30T13:18+00:00"
+  },
+  {
+   "t": "« Le droit international n’est pas affaibli par les seules puissances prédatrices, le dérèglement climatique contribue aussi à son érosion »",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/30/le-droit-international-n-est-pas-affaibli-par-les-seules-puissances-predatrices-le-dereglement-climatique-contribue-aussi-a-son-erosion_6826591_3232.html",
+   "s": "Le Monde · Planète",
+   "r": "energie-climat",
+   "d": "2026-12-30T13:00+00:00"
+  },
+  {
+   "t": "En Israël, Benyamin Netanyahu refuse de quitter la résidence du Premier ministre à Jérusalem",
+   "u": "https://www.rfi.fr/fr/moyen-orient/20261230-en-isra%C3%ABl-benyamin-netanyahu-refuse-de-quitter-la-r%C3%A9sidence-du-premier-ministre-%C3%A0-j%C3%A9rusalem",
+   "s": "RFI",
+   "r": "geopolitique",
+   "d": "2026-12-30T12:41+00:00"
+  },
   {
    "t": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
    "s": "France 24",
    "r": "geopolitique",
    "d": "2026-12-30T12:01+00:00"
+  },
+  {
+   "t": "António Guterres quitte l’ONU sans renoncer à son combat pour la paix",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160092",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-30T12:00+00:00"
+  },
+  {
+   "t": "Au Liban, le rideau tombe sur un demi-siècle de présence des Casques bleus",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160090",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-30T12:00+00:00"
+  },
+  {
+   "t": "Yémen : Guterres exige la libération immédiate des humanitaires et employés de l’ONU détenus par les Houthis",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160089",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-30T12:00+00:00"
+  },
+  {
+   "t": "RDC : Ebola franchit le cap des 14 000 cas et des 7 000 morts",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160087",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-30T12:00+00:00"
+  },
+  {
+   "t": "En Thaïlande, le calvaire de 240 migrants retenus en captivité",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160088",
+   "s": "ONU Info",
+   "r": "societe",
+   "d": "2026-12-30T12:00+00:00"
+  },
+  {
+   "t": "RDC : six ménages sur dix peinent à se nourrir, les enfants durement touchés",
+   "u": "https://news.un.org/feed/view/fr/story/2026/12/1160086",
+   "s": "ONU Info",
+   "r": "geopolitique",
+   "d": "2026-12-30T12:00+00:00"
   },
   {
    "t": "Les bandes dessinées et mangas préférés des lecteurs du « Monde » en 2026",
@@ -25,7 +599,7 @@
   {
    "t": "Une partie du Brésil accablée par une étouffante vague de chaleur",
    "u": "https://www.lemonde.fr/planete/article/2026/12/30/une-partie-du-bresil-accablee-par-une-etouffante-vague-de-chaleur_6826581_3244.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Planète",
    "r": "geopolitique",
    "d": "2026-12-30T11:30+00:00"
   },
@@ -205,7 +779,7 @@
    "d": "2026-12-30T08:28+00:00"
   },
   {
-   "t": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+   "t": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives toujours inaccessibles ; une enquête ouverte",
    "u": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
    "s": "Le Monde · Pixels",
    "r": "technologie",
@@ -270,9 +844,30 @@
   {
    "t": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
    "u": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Pixels",
    "r": "marches",
    "d": "2026-12-30T05:04+00:00"
+  },
+  {
+   "t": "« You Can See Everything » : comment Elizabeth Holmes a monté l’une des plus grandes escroqueries de la Silicon Valley ? Comprendre en trois minutes",
+   "u": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/30/you-can-see-everything-comment-elizabeth-holmes-a-monte-l-une-des-plus-grandes-escroqueries-de-la-silicon-valley-comprendre-en-trois-minutes_6826559_6176282.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-30T05:00+00:00"
+  },
+  {
+   "t": "Le difficile retour sur terre des licornes de la tech française",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-30T05:00+00:00"
+  },
+  {
+   "t": "A Aix-les-Bains, l’immobilier résiste en dépit de prix élevés",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/30/a-aix-les-bains-l-immobilier-resiste-en-depit-de-prix-eleves_6826554_3234.html",
+   "s": "Le Monde · Économie",
+   "r": "macroeconomie",
+   "d": "2026-12-30T05:00+00:00"
   },
   {
    "t": "En Egypte, l’heure de vérité pour le site d’information « Mada Masr », épine dans le pied du régime Al-Sissi",
@@ -310,27 +905,6 @@
    "d": "2026-12-30T05:00+00:00"
   },
   {
-   "t": "« You Can See Everything » : comment Elizabeth Holmes a monté l’une des plus grandes escroqueries de la Silicon Valley ? Comprendre en trois minutes",
-   "u": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/30/you-can-see-everything-comment-elizabeth-holmes-a-monte-l-une-des-plus-grandes-escroqueries-de-la-silicon-valley-comprendre-en-trois-minutes_6826559_6176282.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-30T05:00+00:00"
-  },
-  {
-   "t": "Dans la tech, le difficile retour sur terre des licornes françaises",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-30T05:00+00:00"
-  },
-  {
-   "t": "A Aix-les-Bains, l’immobilier résiste en dépit de prix élevés",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/30/a-aix-les-bains-l-immobilier-resiste-en-depit-de-prix-eleves_6826554_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-30T05:00+00:00"
-  },
-  {
    "t": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
    "u": "https://www.france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an",
    "s": "France 24",
@@ -359,16 +933,16 @@
    "d": "2026-12-30T04:15+00:00"
   },
   {
-   "t": "« Trump, le début de la fin » (7/7) : l’Amérique seule au monde ?",
-   "u": "https://www.lemonde.fr/podcasts/article/2026/12/30/trump-le-debut-de-la-fin-7-7-l-amerique-seule-au-monde_6826489_5463015.html",
-   "s": "Le Monde · International",
+   "t": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
+   "s": "Le Monde · Planète",
    "r": "geopolitique",
    "d": "2026-12-30T04:00+00:00"
   },
   {
-   "t": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
-   "s": "Le Monde · Planète",
+   "t": "« Trump, le début de la fin » (7/7) : l’Amérique seule au monde ?",
+   "u": "https://www.lemonde.fr/podcasts/article/2026/12/30/trump-le-debut-de-la-fin-7-7-l-amerique-seule-au-monde_6826489_5463015.html",
+   "s": "Le Monde · International",
    "r": "geopolitique",
    "d": "2026-12-30T04:00+00:00"
   },
@@ -450,7 +1024,7 @@
    "d": "2026-12-29T22:59+00:00"
   },
   {
-   "t": "En Russie, au moins une dizaine de morts dans une frappe ukrainienne dans la région de Koursk",
+   "t": "Ukraine: après une nouvelle journée de frappes, début de la trêve du Nouvel An entre Kiev et Moscou",
    "u": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
    "s": "RFI",
    "r": "geopolitique",
@@ -697,8 +1271,8 @@
   {
    "t": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
    "u": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
+   "s": "Le Monde · Argent",
+   "r": "marches",
    "d": "2026-12-29T15:15+00:00"
   },
   {
@@ -718,7 +1292,7 @@
   {
    "t": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
    "u": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
-   "s": "Le Monde · Économie",
+   "s": "Le Monde · Argent",
    "r": "technologie",
    "d": "2026-12-29T14:00+00:00"
   },
@@ -826,628 +1400,54 @@
    "s": "RFI",
    "r": "geopolitique",
    "d": "2026-12-29T11:34+00:00"
-  },
-  {
-   "t": "A Cuba, l’administration Trump engagée dans une nouvelle errance stratégique",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/a-cuba-l-administration-trump-engagee-dans-une-nouvelle-errance-strategique_6826246_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T11:29+00:00"
-  },
-  {
-   "t": "Les trafics d’animaux sauvages, de plantes, d’ivoire et de coraux en expansion, selon les douanes françaises",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/29/les-trafics-d-animaux-sauvages-de-plantes-d-ivoire-et-de-coraux-en-expansion-selon-les-douanes-francaises_6826243_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "macroeconomie",
-   "d": "2026-12-29T11:21+00:00"
-  },
-  {
-   "t": "La Mongolie intronise un garçon de 11 ans comme chef spirituel de la branche locale du bouddhisme, principale religion du pays, au risque d’irriter la Chine",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel-de-la-branche-locale-du-bouddhisme-principale-religion-du-pays-au-risque-d-irriter-la-chine_6826242_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T11:18+00:00"
-  },
-  {
-   "t": "Frappes à Cuba : \"Avec Trump, Poutine et Xi, on passe de la force du droit au droit du plus fort\"",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-cuba-trump-poutine-xi-passe-force-droit-plus-fort",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T11:13+00:00"
-  },
-  {
-   "t": "Au Japon, le gouvernement accélère le rythme des exécutions capitales",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/au-japon-le-gouvernement-accelere-le-rythme-des-executions-capitales_6826241_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T11:13+00:00"
-  },
-  {
-   "t": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T11:02+00:00"
-  },
-  {
-   "t": "En images : 2026, l'année où l'IA est (vraiment) entrée dans nos vies",
-   "u": "https://www.france24.com/fr/%C3%A9co-tech/20261229-en-images-2026-ann%C3%A9e-o%C3%B9-ia-est-vraiment-entr%C3%A9e-dans-nos-vies-intelligence-artificielle-tech",
-   "s": "France 24",
-   "r": "technologie",
-   "d": "2026-12-29T10:51+00:00"
-  },
-  {
-   "t": "En Côte d’Ivoire, derrière le cacao labellisé, une grande confusion",
-   "u": "https://www.lemonde.fr/afrique/article/2026/12/29/en-cote-d-ivoire-derriere-le-cacao-labellise-une-grande-confusion_6826238_3212.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-29T10:41+00:00"
-  },
-  {
-   "t": "SNCF : des retards de TGV vers le Sud-Est en raison de la panne d’un train entre Le Creusot et Mâcon",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/29/sncf-des-retards-de-tgv-vers-le-sud-est-en-raison-de-la-panne-d-un-train-entre-le-creusot-et-macon_6826237_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-29T10:37+00:00"
-  },
-  {
-   "t": "Cyberattaque contre le Grand Orient de France : un homme de 22 ans jugé le 8 janvier",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/29/cyberattaque-contre-le-grand-orient-de-france-un-homme-de-22-ans-juge-le-8-janvier_6826236_4408996.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-29T10:36+00:00"
-  },
-  {
-   "t": "Drépanocytose : « A quoi bon dépister chaque enfant si l’on ne garantit pas ensuite à chacun, où qu’il vive, une prise en charge complète ? »",
-   "u": "https://www.lemonde.fr/sciences/article/2026/12/29/drepanocytose-a-quoi-bon-depister-chaque-enfant-si-l-on-ne-garantit-pas-ensuite-a-chacun-ou-qu-il-vive-une-prise-en-charge-complete_6826235_1650684.html",
-   "s": "Le Monde · Sciences",
-   "r": "sciences",
-   "d": "2026-12-29T10:30+00:00"
-  },
-  {
-   "t": "Cuba : un coup de force américain inacceptable",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/29/cuba-un-coup-de-force-americain-inacceptable_6826234_3232.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T10:30+00:00"
-  },
-  {
-   "t": "De l'Iran à Cuba, les interventions militaires de Donald Trump, qui promettait d'être un «président de la paix»",
-   "u": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261229-de-l-iran-%C3%A0-cuba-les-interventions-militaires-de-donald-trump-qui-promettait-d-%C3%AAtre-un-pr%C3%A9sident-de-la-paix",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-29T10:23+00:00"
-  },
-  {
-   "t": "Frappes à Cuba : que dit le droit international ?",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-que-dit-le-droit-international",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T09:51+00:00"
-  },
-  {
-   "t": "Des milliers de Cubains rassemblés à La Havane pour protester contre l'attaque des États-Unis",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261229-des-milliers-de-cubains-rassembl%C3%A9s-%C3%A0-la-havane-pour-protester-contre-l-attaque-des-%C3%A9tats-unis",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T09:45+00:00"
-  },
-  {
-   "t": "Frappes à Cuba : que dit le droit des États-Unis ?",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-que-dit-le-droit-des-%C3%A9tats-unis",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T09:44+00:00"
-  },
-  {
-   "t": "Cuba : scènes de liesse à Miami après les frappes américaines",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-sc%C3%A8nes-de-liesse-%C3%A0-miami-apr%C3%A8s-les-frappes-am%C3%A9ricaines",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T09:42+00:00"
-  },
-  {
-   "t": "Cuba : des manifestations contre l'intervention américaine",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-des-manifestations-contre-l-intervention-am%C3%A9ricaine",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T09:40+00:00"
-  },
-  {
-   "t": "Finlande : Poutine évoque une \"erreur technique\" après l'incursion d'un missile russe",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261229-finlande-poutine-%C3%A9voque-une-erreur-technique-apr%C3%A8s-l-incursion-d-un-missile-russe",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T09:39+00:00"
-  },
-  {
-   "t": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
-   "u": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-zaporijia-s-alourdit-des-coupures-d-electricite-dans-plusieurs-regions-d-ukraine_6825724_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T09:37+00:00"
-  },
-  {
-   "t": "Le conseil de la simplification pour les entreprises sera instauré en janvier, avec pour mission d’évaluer l’impact « technique, administratif ou financier » des futurs textes législatifs et réglementaires",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "entreprises",
-   "d": "2026-12-29T09:16+00:00"
-  },
-  {
-   "t": "Le réchauffement climatique dépassera 1,5 °C mais cet objectif ne doit pas être perdu de vue",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/29/le-rechauffement-climatique-depassera-1-5-c-mais-cet-objectif-ne-doit-pas-etre-perdu-de-vue_6826227_3232.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-29T09:00+00:00"
-  },
-  {
-   "t": "COP31 : « Un consensus entre près de 200 pays paraissant hors d’atteinte, il faut avancer avec ceux qui le veulent »",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/29/cop31-un-consensus-entre-pres-de-200-pays-paraissant-hors-d-atteinte-il-faut-avancer-avec-ceux-qui-le-veulent_6826226_3232.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-29T09:00+00:00"
-  },
-  {
-   "t": "L’extrême droite brésilienne séduite par le « modèle Paraguayen » : ici, « c’est la loi de l’entrepreneur »",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/29/l-extreme-droite-bresilienne-seduite-par-le-modele-paraguayen-ici-c-est-la-loi-de-l-entrepreneur_6826228_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-29T09:00+00:00"
-  },
-  {
-   "t": "Thaïlande: un vaste scandale de corruption et de fraude électorale vise de nombreux sénateurs et le gouvernement",
-   "u": "https://www.rfi.fr/fr/asie-pacifique/20261229-tha%C3%AFlande-un-vaste-scandale-de-corruption-et-fraude-%C3%A9lectorale-vise-de-nombreux-s%C3%A9nateurs-et-le-gouvernement",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-29T08:44+00:00"
-  },
-  {
-   "t": "Pourquoi le Canada est l’autre victime des frappes américaines sur Cuba",
-   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-29T08:31+00:00"
-  },
-  {
-   "t": "Le Mexique exige le \"respect\" de la \"souveraineté\" de Cuba après l'attaque américaine",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261229-le-mexique-exige-le-respect-de-la-souverainet%C3%A9-de-cuba-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T08:01+00:00"
-  },
-  {
-   "t": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
-   "u": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T07:47+00:00"
-  },
-  {
-   "t": "Les pays d’Asie du Sud-Est s’alarment du recrutement de leurs ressortissants dans l’armée russe",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/les-pays-d-asie-du-sud-est-s-alarment-du-recrutement-de-leurs-ressortissants-dans-l-armee-russe_6826222_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T07:00+00:00"
-  },
-  {
-   "t": "Derrière les frappes américaines sur Cuba, les motivations divergentes de Donald Trump et de Marco Rubio",
-   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-derri%C3%A8re-les-frappes-am%C3%A9ricaines-sur-cuba-les-motivations-divergentes-de-donald-trump-et-de-marco-rubio",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-29T06:48+00:00"
-  },
-  {
-   "t": "Le Bangladesh accuse l'Inde d'avoir facilité l'apparition d'Hasina à la frontière",
-   "u": "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T06:43+00:00"
-  },
-  {
-   "t": "Mali: nouvelle vague d'«arrestations» par la sécurité d'État",
-   "u": "https://www.rfi.fr/fr/afrique/20261229-mali-nouvelle-vague-d-arrestations-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-29T06:25+00:00"
-  },
-  {
-   "t": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
-   "u": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T06:09+00:00"
-  },
-  {
-   "t": "« Même en prison, nous avions plus de droits qu’ici… » : comment la Russie a envoyé des détenues au front",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/meme-en-prison-nous-avions-plus-de-droits-qu-ici-comment-la-russie-a-envoye-des-detenues-au-front_6826220_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T06:00+00:00"
-  },
-  {
-   "t": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts",
-   "u": "https://www.rfi.fr/fr/europe/20261229-ukraine-la-russie-poursuit-ses-frappes-avant-la-tr%C3%AAve-du-nouvel-an-et-fait-plusieurs-morts",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-29T05:56+00:00"
-  },
-  {
-   "t": "Marco Rubio, figure centrale des frappes américaines contre Cuba",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261229-marco-rubio-figure-centrale-des-frappes-am%C3%A9ricaines-contre-cuba",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T05:36+00:00"
-  },
-  {
-   "t": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine",
-   "u": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T05:20+00:00"
-  },
-  {
-   "t": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
-   "u": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T05:16+00:00"
-  },
-  {
-   "t": "ETF : comment investir sans frais de courtage",
-   "u": "https://www.lemonde.fr/argent/article/2026/12/29/etf-comment-investir-sans-frais-de-courtage_6826191_1657007.html",
-   "s": "Le Monde · Argent",
-   "r": "marches",
-   "d": "2026-12-29T05:00+00:00"
-  },
-  {
-   "t": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-29T05:00+00:00"
-  },
-  {
-   "t": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
-   "u": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-29T05:00+00:00"
-  },
-  {
-   "t": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
-   "u": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
-   "s": "Le Monde · Planète",
-   "r": "energie-climat",
-   "d": "2026-12-29T05:00+00:00"
-  },
-  {
-   "t": "Des momies retirées de musées britanniques faute de « consentement » des défunts",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/des-momies-retirees-de-musees-britanniques-faute-de-consentement-des-defunts_6826200_3210.html",
-   "s": "Le Monde · Sciences",
-   "r": "sciences",
-   "d": "2026-12-29T05:00+00:00"
-  },
-  {
-   "t": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-29T05:00+00:00"
-  },
-  {
-   "t": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/guerre-en-ukraine-pres-de-cinq-ans-apres-le-debut-de-l-offensive-russe-l-armee-de-vladimir-poutine-peine-a-recruter_6826190_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T05:00+00:00"
-  },
-  {
-   "t": "Une figure de la dissidence cubaine emprisonnée après l'attaque américaine",
-   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-29T04:53+00:00"
-  },
-  {
-   "t": "Frappes américaines à Cuba : en Europe, des réactions prudentes ; à Moscou et Pékin, des condamnations non dénuées d’arrière-pensées",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T04:39+00:00"
-  },
-  {
-   "t": "Au Guatemala, trente ans après les accords de paix, la difficulté d’entretenir la mémoire de la guerre civile",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/au-guatemala-trente-ans-apres-les-accords-de-paix-la-difficulte-d-entretenir-la-memoire-de-la-guerre-civile_6826186_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T04:30+00:00"
-  },
-  {
-   "t": "« Trump, le début de la fin » (6/7) : l’internationale réactionnaire après Trump",
-   "u": "https://www.lemonde.fr/podcasts/article/2026/12/29/trump-le-debut-de-la-fin-6-7-l-internationale-reactionnaire-apres-trump_6826156_5463015.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T04:00+00:00"
-  },
-  {
-   "t": "Cuba : la gauche française se retrouve dans la critique de Donald Trump malgré quelques divergences",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T04:00+00:00"
-  },
-  {
-   "t": "Selon les experts, l’armée cubaine ne représente pas une menace pour les Etats-Unis, contrairement à ce qu’affirme Donald Trump",
-   "u": "https://www.lemonde.fr/international/article/2026/12/29/selon-les-experts-l-armee-cubaine-ne-represente-pas-une-menace-pour-les-etats-unis-contrairement-a-ce-qu-affirme-donald-trump_6826154_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-29T04:00+00:00"
-  },
-  {
-   "t": "Cyberattaques: en 2026, l'intelligence artificielle a mis le piratage à la portée de tous",
-   "u": "https://www.rfi.fr/fr/france/20261229-cyberattaques-en-2026-l-intelligence-artificielle-a-mis-le-piratage-%C3%A0-la-port%C3%A9e-de-tous",
-   "s": "RFI",
-   "r": "technologie",
-   "d": "2026-12-29T03:56+00:00"
-  },
-  {
-   "t": "Cuba en direct : la Chine estime que les frappes américaines risquent de \"saper\" la paix régionale",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261229-cuba-en-direct-sous-la-menace-nouvelles-frappes-americaines-etats-unis-europe-donald-trump-condamnation-onu",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T03:21+00:00"
-  },
-  {
-   "t": "Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs",
-   "u": "https://www.rfi.fr/fr/afrique/20261229-ha%C3%AFti-l-arm%C3%A9e-ivoirienne-d%C3%A9ploie-ses-premiers-effectifs-au-sein-de-la-mission-multinationale-de-r%C3%A9pression-des-gangs",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-29T03:00+00:00"
-  },
-  {
-   "t": "Israël: à Jaffa, l'inquiétude des citoyens arabes face à une vague d'agressions racistes",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261229-isra%C3%ABl-%C3%A0-jaffa-l-inqui%C3%A9tude-des-citoyens-arabes-face-%C3%A0-une-vague-d-agressions-racistes",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-29T02:08+00:00"
-  },
-  {
-   "t": "Les frappes américaines à Cuba condamnées à travers le monde",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-29T00:46+00:00"
-  },
-  {
-   "t": "Indonésie: à Bornéo, les habitants inquiets par les feux de forêt",
-   "u": "https://www.rfi.fr/fr/podcasts/reportage-international/20261228-indon%C3%A9sie-%C3%A0-born%C3%A9o-les-habitants-inquiets-par-les-feux-de-for%C3%AAt",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-28T23:00+00:00"
-  },
-  {
-   "t": "États-Unis - Cuba : le retour d'un bras de fer historique",
-   "u": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-28T22:39+00:00"
-  },
-  {
-   "t": "La présidente du Mexique sort de sa position de \"non ingérence\" et appelle au dialogue",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-pr%C3%A9sidente-du-mexique-sort-de-sa-position-de-non-ing%C3%A9rence-et-appelle-au-dialogue",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-28T22:21+00:00"
-  },
-  {
-   "t": "États-Unis: Donald Trump menace d'interdire les transferts d'argent vers la Somalie",
-   "u": "https://www.rfi.fr/fr/afrique/20261228-%C3%A9tats-unis-donald-trump-menace-d-interdire-les-transferts-d-argent-vers-la-somalie",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-28T22:11+00:00"
-  },
-  {
-   "t": "\"Ce n'est pas vraiment une surprise\" : témoignage et images de Cuba, après les frappes américaines",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-28T21:46+00:00"
-  },
-  {
-   "t": "Après les frappes états-uniennes à Cuba, la guerre des fausses images en ligne",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261228-apr%C3%A8s-frappes-%C3%A9tats-uniennes-cuba-guerre-fausses-images-ligne",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-28T21:05+00:00"
-  },
-  {
-   "t": "Les brèves critiques « essais » du « Monde des livres » : Christian Baudelot, Elie During, Sébastien Malaprade, Rahul Markovits, Montaigne…",
-   "u": "https://www.lemonde.fr/livres/article/2026/12/28/les-breves-critiques-essais-du-monde-des-livres-christian-baudelot-elie-during-sebastien-malaprade-rahul-markovits-montaigne_6826094_3260.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-28T21:00+00:00"
-  },
-  {
-   "t": "À Gaza, la guerre a fait plus de 75 000 morts, selon le ministère de la Santé",
-   "u": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-28T20:49+00:00"
-  },
-  {
-   "t": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
-   "s": "Le Monde · Économie",
-   "r": "geopolitique",
-   "d": "2026-12-28T20:28+00:00"
-  },
-  {
-   "t": "Israël: le possible recours au Shin Bet pour identifier les émeutiers irrite Benyamin Netanyahu",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261228-isra%C3%ABl-le-possible-recours-au-shin-bet-pour-identifier-les-%C3%A9meutiers-irrite-benyamin-netanyahu",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-28T20:11+00:00"
-  },
-  {
-   "t": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
-   "s": "Le Monde · Pixels",
-   "r": "technologie",
-   "d": "2026-12-28T20:04+00:00"
-  },
-  {
-   "t": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
-   "s": "Le Monde · Économie",
-   "r": "macroeconomie",
-   "d": "2026-12-28T20:03+00:00"
-  },
-  {
-   "t": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie et «présente ses excuses»",
-   "u": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-28T19:51+00:00"
-  },
-  {
-   "t": "ONU: les attaques contre les personnes LGBTQ+ menacent aussi la démocratie, alerte Volker Türk",
-   "u": "https://www.rfi.fr/fr/monde/20261228-onu-les-attaques-contre-les-personnes-lgbtq-menacent-aussi-la-d%C3%A9mocratie-alerte-volker-t%C3%BCrk",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-28T19:41+00:00"
-  },
-  {
-   "t": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
-   "u": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-28T19:40+00:00"
-  },
-  {
-   "t": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre », affirme le président Miguel Diaz-Canel",
-   "u": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-28T19:39+00:00"
-  },
-  {
-   "t": "Frappe américaine contre Cuba : la chronologie de la montée en tension sous Donald Trump",
-   "u": "https://www.lemonde.fr/les-decodeurs/article/2026/12/28/frappe-americaine-contre-cuba-la-chronologie-de-la-montee-en-tension-sous-donald-trump_6826088_4355770.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-28T19:00+00:00"
-  },
-  {
-   "t": "Plusieurs rassemblements en France pour dénoncer l'attaque américaine à Cuba",
-   "u": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-28T18:29+00:00"
-  },
-  {
-   "t": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
-   "u": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-28T18:13+00:00"
-  },
-  {
-   "t": "Après les bombardements américains à Cuba, les condamnations du Brésil et du Mexique, l’attentisme du reste de l’Amérique latine",
-   "u": "https://www.lemonde.fr/international/article/2026/12/28/apres-les-bombardements-americains-a-cuba-les-condamnations-du-bresil-et-du-mexique-l-attentisme-du-reste-de-l-amerique-latine_6826086_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-28T18:13+00:00"
-  },
-  {
-   "t": "En cartes : Cuba, de l’asphyxie économique à la démonstration de force américaine",
-   "u": "https://www.lemonde.fr/international/visuel/2026/12/28/en-cartes-cuba-de-l-asphyxie-economique-a-la-demonstration-de-force-americaine_6716523_3211.html",
-   "s": "Le Monde · International",
-   "r": "macroeconomie",
-   "d": "2026-12-28T18:10+00:00"
-  },
-  {
-   "t": "Cuba et les Etats-Unis dans les archives du « Monde » : du débarquement raté dans la baie des Cochons à la crise des missiles",
-   "u": "https://www.lemonde.fr/international/article/2026/12/28/cuba-et-les-etats-unis-dans-les-archives-du-monde-du-debarquement-rate-dans-la-baie-des-cochons-a-la-crise-des-missiles_6826083_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-28T17:57+00:00"
-  },
-  {
-   "t": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
-   "u": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-28T17:49+00:00"
-  },
-  {
-   "t": "Missile russe abattu en Finlande : Vladimir Poutine reconnaît la « responsabilité » de la Russie et évoque une erreur technique",
-   "u": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-erreur-technique_6826073_3211.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-28T17:39+00:00"
-  },
-  {
-   "t": "Frappes sur Cuba : Donald Trump se vante d'un succès total",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261228-frappes-sur-cuba-donald-trump-se-vante-d-un-succ%C3%A8s-total",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-28T17:37+00:00"
-  },
-  {
-   "t": "Frappes américaines sur Cuba: «Le gouvernement cubain est prêt à tout négocier sauf sur sa domination politique»",
-   "u": "https://www.rfi.fr/fr/%C3%A9conomie/20261228-frappes-am%C3%A9ricaines-sur-cuba-le-gouvernement-cubain-est-pr%C3%AAt-%C3%A0-tout-n%C3%A9gocier-sauf-sur-sa-domination-politique",
-   "s": "RFI",
-   "r": "geopolitique",
-   "d": "2026-12-28T17:29+00:00"
   }
  ],
  "fx": {
   "CHF": {
-   "v": 0.9242,
-   "d": "2026-12-29"
+   "v": 0.921,
+   "d": "2026-12-30"
   },
   "CNY": {
-   "v": 7.1143,
-   "d": "2026-12-29"
+   "v": 7.0598,
+   "d": "2026-12-30"
   },
   "GBP": {
-   "v": 0.83415,
-   "d": "2026-12-29"
+   "v": 0.83448,
+   "d": "2026-12-30"
   },
   "JPY": {
-   "v": 173.57,
-   "d": "2026-12-29"
+   "v": 172.23,
+   "d": "2026-12-30"
   },
   "USD": {
-   "v": 1.0662,
-   "d": "2026-12-29"
+   "v": 1.0597,
+   "d": "2026-12-30"
   }
  },
  "rates": {
   "fed_haut": {
    "v": 4.25,
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "since": "2026-12-10"
   },
   "fed_bas": {
    "v": 4.0,
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "since": "2026-12-10"
   },
   "brent": {
-   "v": 93.05,
-   "d": "2026-12-22",
-   "since": "2026-12-22"
+   "v": 88.09,
+   "d": "2026-12-29",
+   "since": "2026-12-29"
   },
   "us10": {
-   "v": 5.04,
-   "d": "2026-12-28",
-   "since": "2026-12-24"
+   "v": 5.07,
+   "d": "2026-12-29",
+   "since": "2026-12-29"
   },
   "bce": {
    "v": 2.75,
-   "d": "2026-12-29",
+   "d": "2026-12-30",
    "since": "2026-12-23"
   }
  }
