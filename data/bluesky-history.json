@@ -197,6 +197,26 @@
    "quotes": 0,
    "visits": 0,
    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreif7iaaikvisy35hnhaosc2a7r4t42lazciluz5tc2lyfamkf6g6au"
+  },
+  {
+   "date": "2026-12-31",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5x3dpe7ks2o",
+   "cid": "bafyreigqa5bvhgg7lzne5lgwg7d6h7vytxllpxmejojyfmwardzcvslr7y",
+   "format": "explique",
+   "rubric": "macroeconomie",
+   "link": "https://meridio-monde.github.io/comprendre-dette-publique.html?utm_source=bluesky&utm_campaign=2026-12-31",
+   "page": "comprendre-dette-publique.html",
+   "image": true,
+   "images": 0,
+   "text": "L'actu : Le budget 2027 publié au Journal officiel, une première à cette date depuis deux ans (Le Monde)\n\nPourquoi les États s'endettent-ils ?\n\n→ L'explication : meridio-monde.github.io\n#économie #actualité",
+   "sources": [
+    "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html"
+   ],
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "visits": null
   }
  ],
  "followers": {
