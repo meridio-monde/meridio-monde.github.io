@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T06:46+00:00",
- "generated_fr": "31 déc. 2026 · 7 h 46",
+ "generated": "2026-12-31T12:31+00:00",
+ "generated_fr": "31 déc. 2026 · 13 h 31",
  "items": 200,
  "rubrics": [
   {
@@ -17,22 +17,22 @@
   {
    "id": "marches",
    "label": "Marchés & Finance",
-   "n": 3
+   "n": 2
   },
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 2
+   "n": 1
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 15
+   "n": 16
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 10
+   "n": 11
   },
   {
    "id": "societe",
@@ -46,16 +46,16 @@
   }
  ],
  "sources": {
-  "Le Monde · Économie": 23,
+  "RFI": 44,
+  "France 24": 57,
+  "Le Monde · International": 41,
+  "Le Monde · Économie": 19,
+  "Le Monde · Planète": 13,
   "Le Monde · Sciences": 7,
-  "France 24": 51,
-  "RFI": 46,
-  "Le Monde · International": 39,
-  "Le Monde · Planète": 11,
   "Réserve fédérale": 2,
   "Le Monde · Pixels": 10,
-  "ONU Info": 9,
-  "Le Monde · Argent": 2
+  "ONU Info": 6,
+  "Le Monde · Argent": 1
  },
  "feeds": [
   {
@@ -481,7 +481,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-31T06:46+00:00",
+   "at": "2026-12-31T12:31+00:00",
    "followers": 1
   },
   "profil": {
