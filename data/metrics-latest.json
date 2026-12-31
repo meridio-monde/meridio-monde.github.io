@@ -1,13 +1,13 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T06:41+00:00",
- "generated_fr": "31 déc. 2026 · 7 h 41",
+ "generated": "2026-12-31T06:46+00:00",
+ "generated_fr": "31 déc. 2026 · 7 h 46",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 138
+   "n": 139
   },
   {
    "id": "macroeconomie",
@@ -42,7 +42,7 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 9
+   "n": 8
   }
  ],
  "sources": {
@@ -432,6 +432,27 @@
     "quotes": 0,
     "visits": 0,
     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreif7iaaikvisy35hnhaosc2a7r4t42lazciluz5tc2lyfamkf6g6au"
+   },
+   {
+    "date": "2026-12-31",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5x3dpe7ks2o",
+    "cid": "bafyreigqa5bvhgg7lzne5lgwg7d6h7vytxllpxmejojyfmwardzcvslr7y",
+    "format": "explique",
+    "rubric": "macroeconomie",
+    "link": "https://meridio-monde.github.io/comprendre-dette-publique.html?utm_source=bluesky&utm_campaign=2026-12-31",
+    "page": "comprendre-dette-publique.html",
+    "image": true,
+    "images": 0,
+    "text": "L'actu : Le budget 2027 publié au Journal officiel, une première à cette date depuis deux ans (Le Monde)\n\nPourquoi les États s'endettent-ils ?\n\n→ L'explication : meridio-monde.github.io\n#économie #actualité",
+    "sources": [
+     "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html"
+    ],
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": 0,
+    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreihwiwiuczc356ibbgf7cagozesfml2ug7svh5slraeo5h7lwzvjqi"
    }
   ],
   "followers": {
@@ -450,7 +471,7 @@
   "profile": {
    "handle": "meridio-world.bsky.social",
    "followers": 1,
-   "posts": 10,
+   "posts": 11,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
    "pinned": true,
@@ -460,19 +481,19 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2026-12-31T06:41+00:00",
+   "at": "2026-12-31T06:46+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-30T12:44+00:00",
+   "at": "2026-12-31T06:42+00:00",
    "note": "à jour"
   },
   "post": {
    "ok": true,
-   "at": "2026-12-30T06:42+00:00",
-   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5ukvaubms2p",
-   "format": "essentiel",
+   "at": "2026-12-31T06:42+00:00",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5x3dpe7ks2o",
+   "format": "explique",
    "image": true
   }
  },
@@ -683,6 +704,24 @@
    "indicateur": "titres mal classés relevés chaque jour",
    "resultat": null,
    "commit": "tri « résultats »"
+  },
+  {
+   "date": "2026-12-31",
+   "constat": "Aucune visite venue de Google. Les intérêts des livrets sont versés le 31 décembre : c'est le moment où la question est la plus posée.",
+   "changement": "Nouvelle page « Combien rapporte votre livret A ? » : intérêts sur un an, effet de la date de versement (règle des quinzaines), tableau livret A, LDDS et LEP. Reliée à l'article sur la BCE, à deux fiches et aux outils d'épargne.",
+   "hypothese": "Une question précise, avec un calcul par date que beaucoup de pages n'offrent pas, a plus de chances d'être trouvée.",
+   "indicateur": "visites de interets-livret-a, visites venues de Google",
+   "resultat": null,
+   "commit": "calculateur livret A"
+  },
+  {
+   "date": "2026-12-31",
+   "constat": "L'assassinat d'un scientifique en Iran était classé en Sciences.",
+   "changement": "Ce cas rejoint la règle des sujets de guerre.",
+   "hypothese": "Moins d'erreurs de tri.",
+   "indicateur": "titres mal classés relevés chaque jour",
+   "resultat": null,
+   "commit": "calculateur livret A"
   }
  ],
  "agent_actif": true,
