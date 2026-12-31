@@ -185,7 +185,7 @@ FAUX_AMIS = re.compile(r"espaces? (?:aeriens?|maritimes?|publics?|physiques?|sch
 ARME = re.compile(r"(?:armes?|arsena(?:l|ux)|militarisation|dissuasion|ogives?|menace|essais?) nucleaires?")  # sujet militaire, pas d'énergie
 
 # Un sujet de guerre va en Géopolitique, même s'il parle aussi d'électricité, d'économie ou de santé.
-GUERRE = re.compile(r"\b(?:guerre en ukraine|guerre a gaza|gaza,? la guerre|morts a gaza|frappes? (?:russes?|israeliennes?|americaines?|ukrainiennes?|aeriennes?)|bombardements?|cessez-le-feu)\b")
+GUERRE = re.compile(r"\b(?:guerre en ukraine|guerre a gaza|gaza,? la guerre|morts a gaza|frappes? (?:russes?|israeliennes?|americaines?|ukrainiennes?|aeriennes?)|bombardements?|cessez-le-feu|assassin\w* (?:un |le )?scientifique)\b")
 
 
 def classify(title: str, source: str):

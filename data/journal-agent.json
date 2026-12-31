@@ -205,5 +205,23 @@
   "indicateur": "titres mal classés relevés chaque jour",
   "resultat": null,
   "commit": "tri « résultats »"
+ },
+ {
+  "date": "2026-12-31",
+  "constat": "Aucune visite venue de Google. Les intérêts des livrets sont versés le 31 décembre : c'est le moment où la question est la plus posée.",
+  "changement": "Nouvelle page « Combien rapporte votre livret A ? » : intérêts sur un an, effet de la date de versement (règle des quinzaines), tableau livret A, LDDS et LEP. Reliée à l'article sur la BCE, à deux fiches et aux outils d'épargne.",
+  "hypothese": "Une question précise, avec un calcul par date que beaucoup de pages n'offrent pas, a plus de chances d'être trouvée.",
+  "indicateur": "visites de interets-livret-a, visites venues de Google",
+  "resultat": null,
+  "commit": "calculateur livret A"
+ },
+ {
+  "date": "2026-12-31",
+  "constat": "L'assassinat d'un scientifique en Iran était classé en Sciences.",
+  "changement": "Ce cas rejoint la règle des sujets de guerre.",
+  "hypothese": "Moins d'erreurs de tri.",
+  "indicateur": "titres mal classés relevés chaque jour",
+  "resultat": null,
+  "commit": "calculateur livret A"
  }
 ]

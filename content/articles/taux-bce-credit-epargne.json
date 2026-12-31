@@ -42,7 +42,7 @@
   {"valeur": "3,37 %", "legende": "taux moyen des nouveaux crédits immobiliers, octobre 2026, hors assurance et frais (Banque de France)"},
   {"valeur": "1,7 %", "legende": "taux du livret A depuis le 1er août 2026 (Banque de France)"}
  ],
- "outils": ["calcul-credit-immobilier", "combien-emprunter", "interets-composes"],
+ "outils": ["calcul-credit-immobilier", "combien-emprunter", "interets-livret-a"],
  "fiches": ["comprendre-taux-interet", "comprendre-banque-centrale", "comprendre-inflation"],
  "sources": [
   {"nom": "BCE : décisions de politique monétaire", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html", "date": "2026-12-17"},

@@ -42,6 +42,9 @@ OUTILS = {
     "interets-composes": ("Intérêts composés", "Ce que devient une épargne avec le temps.",
                           "Calculateur d'intérêts composés avec versements mensuels · Meridio",
                           "Capital de départ, versement par mois, taux et durée : voyez ce que devient votre épargne, année après année. Formule expliquée."),
+    "interets-livret-a": ("Intérêts du livret A", "Ce qu'il rapporte, et la règle des quinzaines.",
+                          "Calcul des intérêts du livret A : règle des quinzaines · Meridio",
+                          "Combien rapporte votre livret A sur un an, et pour un versement fait à telle date ? Calcul par quinzaine, valable aussi pour le LDDS et le LEP."),
     "objectif-epargne": ("Objectif d'épargne", "Combien mettre de côté chaque mois.",
                          "Combien épargner par mois pour atteindre son objectif ? Calcul · Meridio",
                          "10 000 € dans cinq ans ? Indiquez votre but, la durée et le taux : le calculateur donne la somme à mettre de côté chaque mois."),
@@ -56,7 +59,7 @@ OUTILS = {
                      "Le dernier prix connu du baril de Brent, sa courbe sur six mois et sa valeur en euros par litre, avec la date et la source."),
 }
 # fiche -> outils à proposer en bas de page
-LIENS = {"comprendre-inflation": ["pouvoir-achat"], "comprendre-taux-interet": ["calcul-credit-immobilier", "combien-emprunter"],
+LIENS = {"comprendre-inflation": ["pouvoir-achat", "interets-livret-a"], "comprendre-taux-interet": ["calcul-credit-immobilier", "combien-emprunter", "interets-livret-a"],
          "comprendre-banque-centrale": ["calcul-credit-immobilier"], "comprendre-dollar": ["convertisseur-euro"],
          "comprendre-bourse": ["interets-composes"], "comprendre-commerce-international": ["convertisseur-euro"],
          "comprendre-dette-publique": ["interets-composes"], "comprendre-union-europeenne": ["quiz-capitales"], "comprendre-mondialisation": ["quiz-capitales"],
@@ -236,6 +239,43 @@ def p_pouvoir() -> str:
     return page("pouvoir-achat", "Pouvoir d'achat : ce que l'inflation vous enlève", f"Avec 2{NB}% d'inflation par an, 1 000 € n'achètent plus que l'équivalent de {eur(r)} au bout de 10 ans.", outil, corps)
 
 
+LIVRETS = (1.7, "2026-08-01", 2.5, 22950, 12000)  # taux livret A et LDDS, depuis le, taux LEP, plafonds livret A et LDDS. À revoir le 1er février et le 1er août.
+BDF = "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/"
+
+
+def quinzaines(j: int, m: int) -> int:
+    """Quinzaines complètes entre un versement et le 31 décembre : il compte à partir du 16, ou du 1er du mois suivant."""
+    return 24 - ((m - 1) * 2 + (1 if j <= 15 else 2))
+
+
+def debut(j: int, m: int) -> str:
+    return f"16 {MONTHS[m - 1]}" if j <= 15 else (f"1er {MONTHS[m]}" if m < 12 else "1er janvier suivant")
+
+
+def p_livret() -> str:
+    t, d, lep, pa, pl = LIVRETS
+    s, v, j, m = 10000, 1000, 10, 3
+    q = quinzaines(j, m)
+    outil = ('<h2 class="ct">Une somme laissée toute l\'année</h2>' + calc("livret", champ("s", "Somme au 1er janvier", s, "€", 100) + champ("t", "Taux par an", t, "%", 0.1, 0, 30),
+             res(("i", "Intérêts au 31 décembre", eur(s * t / 100, 2)), ("m", "Soit, par mois", eur(s * t / 1200, 2)), ("f", "Sur le livret après", eur(s * (1 + t / 100), 2))))
+             + '<h2 class="ct">Un versement en cours d\'année</h2>' + calc("quinzaine", champ("s", "Versement", v, "€", 100) + champ("j", "Jour", j, "", 1, 1, 31) + champ("m", "Mois (1 à 12)", m, "", 1, 1, 12) + champ("t", "Taux par an", t, "%", 0.1, 0, 30),
+             res(("i", "Intérêts au 31 décembre", eur(v * t / 100 * q / 24, 2)), ("d", "L'argent rapporte à partir du", debut(j, m)), ("q", "Quinzaines comptées", str(q)))))
+    corps = (f'<p class="small">Taux du livret A et du LDDS : {num(t, 1)} % depuis le {jour(d)}. Taux du LEP : {num(lep, 1)} %. Le taux peut changer en cours d\'année : ce calcul le suppose fixe. '
+             f'Sources : Banque de France, pages <a href="{BDF}epargne/livret-a" rel="noopener" target="_blank">livret A</a>, <a href="{BDF}livret-de-developpement-durable-et-solidaire-ldds" rel="noopener" target="_blank">LDDS</a> '
+             f'et <a href="{BDF}epargne/livrets-epargne-populaire" rel="noopener" target="_blank">LEP</a>, lues le 31 décembre 2026.</p>')
+    corps += section("Ce que rapporte un livret en un an", table(["Sur le livret", f"Livret A, LDDS ({num(t, 1)} %)", f"LEP ({num(lep, 1)} %)"],
+                     [[eur(x), eur(x * t / 100, 2) + ("" if x <= pl else " (livret A seul)"), eur(x * lep / 100, 2) if x <= 10000 else "au-dessus du plafond"] for x in (1000, 3000, 5000, 10000, pa)]))
+    corps += section("La règle des quinzaines", "<p>La banque ne compte pas les jours. Elle coupe chaque mois en deux : du 1er au 15, puis du 16 à la fin. L'argent rapporte seulement s'il reste sur le livret pendant toute la quinzaine.</p>"
+                     f"<p>Un versement fait le 10 mars rapporte à partir du 16 mars. Fait le 17 mars, il rapporte à partir du 1er avril.</p>"
+                     "<p>Pour un retrait, c'est l'inverse. Les intérêts s'arrêtent à la fin de la quinzaine d'avant. Si vous retirez le 14, la quinzaine commencée le 1er est perdue pour cette somme. En attendant le 16, vous la gardez.</p>")
+    corps += section("Quand verser, quand retirer ?", "<p>Versez juste avant le 1er ou le 16. Retirez juste après, le 1er ou le 16. Un virement peut prendre un jour ou deux : gardez un peu de marge.</p>"
+                     f"<p>L'enjeu reste petit. Une quinzaine perdue sur 1 000 € coûte {eur(1000 * t / 2400, 2)} à {num(t, 1)} %.</p>")
+    corps += section("Quand les intérêts arrivent-ils ?", "<p>Une fois par an, le 31 décembre. Ils s'ajoutent alors à la somme et rapportent à leur tour l'année suivante. Ils sont nets d'impôts et de prélèvements sociaux.</p>"
+                     f"<p>Le livret A est plafonné à {eur(pa)}. Une fois le plafond atteint, vous ne pouvez plus verser, mais le livret continue de rapporter.</p>")
+    corps += section("Et si les prix montent plus vite ?", '<p>Un livret à 1,7 % quand les prix montent de 3 % fait perdre du pouvoir d\'achat. <a href="#pouvoir-achat">Mesurez l\'effet sur votre somme</a>. Pour une durée plus longue, voyez <a href="#interets-composes">les intérêts composés</a>.</p>')
+    return page("interets-livret-a", "Combien rapporte votre livret A ?", f"{eur(s)} laissés toute l'année sur un livret A à {num(t, 1)} % rapportent {eur(s * t / 100)}. Pour un versement en cours d'année, la date compte.", outil, corps)
+
+
 def p_petrole(rates: dict, fx: dict, series: dict) -> str:
     b, pts, usd = rates["brent"], series["brent"], fx["USD"]["v"]
     v, d = b["v"], jour(b["d"])
@@ -312,7 +352,7 @@ def p_objectif() -> str:
     corps = "<p class=\"small\">Taux supposé fixe, intérêts ajoutés chaque mois, avant impôts et frais. Ceci n'est pas un conseil en investissement.</p>"
     corps += section(f"Combien par mois, avec un taux de 2{NB}% ?", table(["Objectif"] + [f"En {y} ans" for y in (2, 5, 10)], [[eur(v)] + [eur(mois(v, 0, 2, y)) for y in (2, 5, 10)] for v in (1000, 3000, 5000, 10000, 20000, 50000)]))
     corps += section("Commencer tôt change beaucoup", f"<p>Pour avoir 10 000 €, il faut {eur(mois(b, 0, 2, 5))} par mois pendant cinq ans, ou {eur(mois(b, 0, 2, 10))} pendant dix ans. Plus la durée est longue, plus l'effort est léger, et plus les intérêts aident.</p>"
-                     '<p>À l\'inverse, vous connaissez votre versement ? <a href="#interets-composes">Voyez ce qu\'il devient</a>.</p>')
+                     '<p>À l\'inverse, vous connaissez votre versement ? <a href="#interets-composes">Voyez ce qu\'il devient</a>. Vous épargnez sur un livret A ? <a href="#interets-livret-a">Calculez ses intérêts</a>.</p>')
     return page("objectif-epargne", "Combien épargner par mois ?", f"Pour avoir 10 000 € dans 5 ans à 2{NB}%, il faut mettre {eur(m)} de côté chaque mois.", outil, corps)
 
 
@@ -337,7 +377,7 @@ def hub() -> str:
 def apply(P: dict, rates: dict, fx: dict, series: dict, base: str) -> None:
     pages = {"calcul-credit-immobilier": p_credit(), "combien-emprunter": p_emprunter(), "interets-composes": p_interets(),
              "pouvoir-achat": p_pouvoir(), "quiz-economie": p_quiz(P, base),
-             "defi-du-jour": p_defi(P, base), "quiz-capitales": p_capitales(base), "objectif-epargne": p_objectif(), "calcul-pourcentage": p_pourcent()}
+             "defi-du-jour": p_defi(P, base), "quiz-capitales": p_capitales(base), "objectif-epargne": p_objectif(), "interets-livret-a": p_livret(), "calcul-pourcentage": p_pourcent()}
     if "USD" in fx:
         pages["convertisseur-euro"] = p_devise(fx, series)
         if "brent" in rates and series.get("brent"):

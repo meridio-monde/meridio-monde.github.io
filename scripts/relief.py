@@ -36,6 +36,7 @@ ETATS = {
     "calcul-credit-immobilier": etat({"Francfort": "BCE"}, etoile("Francfort", ["Paris", "Bruxelles"]), OR, (44, 8, 4.3)),
     "combien-emprunter": etat(["Paris"], c=VE, focus=(42, 3, 4.3)),
     "interets-composes": etat(["Paris", "Londres", "New York", "Tokyo"], [("Paris", "New York"), ("Londres", "Tokyo")], VE, (35, -30, 4.3)),
+    "interets-livret-a": etat({"Paris": "Banque de France"}, etoile("Paris", ["Francfort"]), VE, (43, 4, 4.3)),
     "objectif-epargne": etat(["Paris", "New Delhi"], [("Paris", "New Delhi")], VE, (30, 35, 4.3)),
     "pouvoir-achat": etat(pays=UE, c=RO, focus=(44, 12, 4.3)),
     "calcul-pourcentage": etat(CARREFOURS, etoile("New York", ["Paris", "Brasilia"]), VI, (15, -40, 4.3)),

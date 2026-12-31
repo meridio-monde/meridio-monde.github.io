@@ -242,6 +242,12 @@ const CALC = {
   emprunt: (v) => { const n = v.a * 12, r = v.t / 1200, c = r ? (v.m * (1 - (1 + r) ** -n)) / r : v.m * n; return { c: euro(c), i: euro(v.m * n - c), s: euro(v.m * n) }; },
   epargne: (v) => { const n = v.a * 12, r = v.t / 1200, k = (1 + r) ** n, f = v.c * k + (r ? (v.v * (k - 1)) / r : v.v * n), p = v.c + v.v * n; return { f: euro(f), p: euro(p), i: euro(f - p) }; },
   objectif: (v) => { const n = v.a * 12, r = v.t / 1200, k = (1 + r) ** n, m = Math.max(0, r ? ((v.b - v.c * k) * r) / (k - 1) : (v.b - v.c) / n); return { m: euro(m), v: euro(m * n), i: euro(m ? v.b - v.c - m * n : v.c * k - v.c) }; },
+  livret: (v) => { const i = (v.s * v.t) / 100, e = (x) => dec(x, 2) + "\u00a0€"; return { i: e(i), m: e(i / 12), f: e(v.s + i) }; },
+  quinzaine: (v) => { // un versement rapporte à partir du 16, ou du 1er du mois suivant
+    if (v.j % 1 || v.m % 1 || v.j > new Date(2028, v.m, 0).getDate()) return {};
+    const a = v.j <= 15, q = 24 - ((v.m - 1) * 2 + (a ? 1 : 2)), mois = (n) => new Date(2028, n, 1).toLocaleDateString("fr-FR", { month: "long" });
+    return { i: dec((v.s * v.t * q) / 2400, 2) + "\u00a0€", d: a ? `16\u00a0${mois(v.m - 1)}` : v.m < 12 ? `1er\u00a0${mois(v.m)}` : "1er\u00a0janvier suivant", q: String(q) };
+  },
   part: (v) => ({ r: fmtN((v.n * v.p) / 100) }),
   evolution: (v) => { if (!v.a) return {}; const e = ((v.b - v.a) / v.a) * 100, d = v.b - v.a, s = d > 0 ? "+" : d < 0 ? "−" : ""; return { r: `${s}${fmtN(Math.abs(e))}\u00a0%`, d: s + fmtN(Math.abs(d)) }; },
   remise: (v) => { const e = (v.x * v.p) / 100; return { r: dec(v.x - e, 2) + "\u00a0€", e: dec(e, 2) + "\u00a0€" }; },
