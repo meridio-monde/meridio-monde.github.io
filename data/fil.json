@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-31T12:31+00:00",
+ "updated": "2026-12-31T12:58+00:00",
  "items": [
+  {
+   "t": "\"Virus du chameau\" : attention à ces intox sur un \"coronavirus mortel\" en Chine",
+   "u": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
+   "s": "France 24",
+   "r": "sciences",
+   "d": "2026-12-31T12:47+00:00"
+  },
   {
    "t": "France: Emmanuel Macron à l'heure de ses derniers vœux en tant que président de la République",
    "u": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
@@ -380,14 +387,14 @@
    "d": "2026-12-31T03:03+00:00"
   },
   {
-   "t": "Ukraine en direct : Moscou accuse Kiev de \"420 violations\" de la trêve du Nouvel An",
+   "t": "Ukraine en direct : Moscou et Kiev ont procédé à un nouvel échange de prisonniers de guerre",
    "u": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
    "s": "France 24",
    "r": "geopolitique",
    "d": "2026-12-31T02:46+00:00"
   },
   {
-   "t": "Soudan : une attaque de drones vise Gedaref, un caméraman d'Al Jazeera tué",
+   "t": "Soudan : une attaque de drones vise Gedaref et fait trois morts, dont un caméraman d'Al Jazeera",
    "u": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
    "s": "France 24",
    "r": "geopolitique",
@@ -1393,13 +1400,6 @@
    "s": "France 24",
    "r": "geopolitique",
    "d": "2026-12-29T17:13+00:00"
-  },
-  {
-   "t": "Les grands patrons de l'IA auditionnés par le Congrès américain le 9 février",
-   "u": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-les-grands-patrons-de-l-ia-auditionn%C3%A9s-par-le-congr%C3%A8s-am%C3%A9ricain-le-9-f%C3%A9vrier",
-   "s": "RFI",
-   "r": "technologie",
-   "d": "2026-12-29T17:06+00:00"
   }
  ],
  "fx": {
