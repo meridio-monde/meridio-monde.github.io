@@ -1,18 +1,18 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01T06:41+00:00",
- "generated_fr": "1 janv. 2027 · 7 h 41",
+ "generated": "2027-01-01T12:58+00:00",
+ "generated_fr": "1 janv. 2027 · 13 h 58",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 132
+   "n": 136
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 26
+   "n": 25
   },
   {
    "id": "marches",
@@ -27,33 +27,33 @@
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 12
+   "n": 9
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 13
+   "n": 16
   },
   {
    "id": "societe",
    "label": "Société",
-   "n": 4
+   "n": 3
   },
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 9
+   "n": 7
   }
  ],
  "sources": {
-  "Le Monde · International": 38,
+  "RFI": 48,
+  "France 24": 50,
+  "Le Monde · International": 43,
   "Le Monde · Économie": 21,
-  "RFI": 47,
-  "Le Monde · Planète": 16,
-  "Le Monde · Pixels": 10,
-  "France 24": 45,
-  "Le Monde · Sciences": 8,
-  "ONU Info": 12,
+  "Le Monde · Planète": 15,
+  "Le Monde · Sciences": 6,
+  "Le Monde · Pixels": 8,
+  "ONU Info": 6,
   "Le Monde · Argent": 2,
   "Réserve fédérale": 1
  },
@@ -453,6 +453,25 @@
     "quotes": 0,
     "visits": 0,
     "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreihwiwiuczc356ibbgf7cagozesfml2ug7svh5slraeo5h7lwzvjqi"
+   },
+   {
+    "date": "2027-01-01",
+    "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5zlscvf742f",
+    "cid": "bafyreihqa7aa7xxbfgrtj266nolbwhhd3i4jpyenpy3pfj675hqm7sce5a",
+    "format": "outil",
+    "rubric": "macroeconomie",
+    "link": "https://meridio-monde.github.io/quiz-capitales.html?utm_source=bluesky&utm_campaign=2027-01-01",
+    "page": "quiz-capitales.html",
+    "image": true,
+    "images": 0,
+    "text": "Kazakhstan, Australie, Côte d'Ivoire : vous connaissez leurs capitales ?\n\nDix questions au hasard, sur l'Europe ou le monde entier.\n\n→ Essayer : meridio-monde.github.io\n#économie #actualité",
+    "sources": [],
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "visits": 0,
+    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreidtbp32jm7reqcw7pex2cp4oal2wqaqtrbggsxjbepffqd75est2q"
    }
   ],
   "followers": {
@@ -472,7 +491,7 @@
   "profile": {
    "handle": "meridio-world.bsky.social",
    "followers": 1,
-   "posts": 11,
+   "posts": 12,
    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreifwtmlqmyizuvtz6tk4fxaffq4gqzmn3ini7yijngpasiubejcjt4",
    "displayName": "Meridio",
    "pinned": true,
@@ -482,19 +501,19 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2027-01-01T06:41+00:00",
+   "at": "2027-01-01T12:58+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2026-12-31T12:59+00:00",
+   "at": "2027-01-01T06:42+00:00",
    "note": "à jour"
   },
   "post": {
    "ok": true,
-   "at": "2026-12-31T06:42+00:00",
-   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5x3dpe7ks2o",
-   "format": "explique",
+   "at": "2027-01-01T06:42+00:00",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n5zlscvf742f",
+   "format": "outil",
    "image": true
   }
  },

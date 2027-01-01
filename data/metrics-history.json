@@ -221,14 +221,14 @@
   "feeds_ok": 11,
   "feeds": 11,
   "rub": {
-   "geopolitique": 132,
-   "macroeconomie": 26,
+   "geopolitique": 136,
+   "macroeconomie": 25,
    "marches": 3,
    "entreprises": 1,
-   "technologie": 12,
-   "energie-climat": 13,
-   "societe": 4,
-   "sciences": 9
+   "technologie": 9,
+   "energie-climat": 16,
+   "societe": 3,
+   "sciences": 7
   },
   "visits_yesterday": 0,
   "visits_30d": 74
