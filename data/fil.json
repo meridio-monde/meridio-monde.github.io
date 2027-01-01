@@ -1,6 +1,41 @@
 {
- "updated": "2027-01-01T12:58+00:00",
+ "updated": "2027-01-01T13:32+00:00",
  "items": [
+  {
+   "t": "« Je suis en prison dans un pays avec lequel je n’ai aucun lien » : un Cubain expulsé des Etats-Unis raconte son calvaire en Eswatini",
+   "u": "https://www.lemonde.fr/afrique/article/2027/01/01/je-suis-en-prison-dans-un-pays-avec-lequel-je-n-ai-aucun-lien-un-cubain-expulse-des-etats-unis-raconte-son-calvaire-en-eswatini_6827308_3212.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2027-01-01T13:30+00:00"
+  },
+  {
+   "t": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2027-01-01T13:27+00:00"
+  },
+  {
+   "t": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
+   "s": "France 24",
+   "r": "energie-climat",
+   "d": "2027-01-01T13:24+00:00"
+  },
+  {
+   "t": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
+   "u": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2027-01-01T13:12+00:00"
+  },
+  {
+   "t": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
+   "u": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
+   "s": "Le Monde · International",
+   "r": "geopolitique",
+   "d": "2027-01-01T13:00+00:00"
+  },
   {
    "t": "La Chine fait de la construction de ponts une vitrine de sa présence en Afrique",
    "u": "https://www.rfi.fr/fr/afrique/20270101-la-chine-fait-de-la-construction-de-ponts-une-vitrine-de-sa-pr%C3%A9sence-en-afrique",
@@ -49,6 +84,13 @@
    "s": "Le Monde · Économie",
    "r": "macroeconomie",
    "d": "2027-01-01T11:45+00:00"
+  },
+  {
+   "t": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
+   "u": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes",
+   "s": "France 24",
+   "r": "geopolitique",
+   "d": "2027-01-01T11:44+00:00"
   },
   {
    "t": "Liban : le Hezbollah bloque à nouveau des routes à Beyrouth",
@@ -142,7 +184,7 @@
    "d": "2027-01-01T10:03+00:00"
   },
   {
-   "t": "EN DIRECT, tempête Eric : les Landes et la Gironde en vigilance rouge pour pluie et inondation ; des rafales jusqu’à 140 km/h enregistrées sur la pointe bretonne",
+   "t": "EN DIRECT, tempête Eric : 52 000 foyers privés d’électricité dans le nord-ouest de la France",
    "u": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
    "s": "Le Monde · Planète",
    "r": "energie-climat",
@@ -620,7 +662,7 @@
   {
    "t": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
    "u": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Économie",
    "r": "geopolitique",
    "d": "2026-12-31T15:00+00:00"
   },
@@ -641,7 +683,7 @@
   {
    "t": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
    "u": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
-   "s": "Le Monde · International",
+   "s": "Le Monde · Économie",
    "r": "geopolitique",
    "d": "2026-12-31T14:37+00:00"
   },
@@ -1358,48 +1400,6 @@
    "s": "RFI",
    "r": "geopolitique",
    "d": "2026-12-30T17:08+00:00"
-  },
-  {
-   "t": "Après les frappes contre Cuba, Trump n'obtient qu'un soutien mitigé de ses alliés d'Amérique latine",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-30T17:04+00:00"
-  },
-  {
-   "t": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-derni%C3%A8re-phase-du-plus-grand-%C3%A9change-de-prisonniers-avec-la-russie",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-30T17:02+00:00"
-  },
-  {
-   "t": "Donald Trump veut interdire les transferts d’argent vers la Somalie",
-   "u": "https://www.france24.com/fr/vid%C3%A9o/20261230-donald-trump-veut-interdire-les-transferts-d-argent-vers-la-somalie",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-30T17:01+00:00"
-  },
-  {
-   "t": "La crise des déchets à Cuba est-elle réellement la faute du communisme ?",
-   "u": "https://www.france24.com/fr/am%C3%A9riques/20261230-crise-d%C3%A9chets-cuba-est-elle-r%C3%A9ellement-faute-communisme",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-30T16:54+00:00"
-  },
-  {
-   "t": "Israël frappe un car transportant des armes du Hezbollah dans le nord du Liban, le mouvement dément",
-   "u": "https://www.france24.com/fr/moyen-orient/20261230-isra%C3%ABl-a-frapp%C3%A9-un-car-transportant-des-armes-du-hezbollah-au-liban-le-mouvement-d%C3%A9ment",
-   "s": "France 24",
-   "r": "geopolitique",
-   "d": "2026-12-30T16:52+00:00"
-  },
-  {
-   "t": "Bangladesh : après le retour avorté de l’ancienne dirigeante Sheikh Hasina, Dacca tente de reprendre la main",
-   "u": "https://www.lemonde.fr/international/article/2026/12/30/bangladesh-apres-le-retour-avorte-de-l-ancienne-dirigeante-sheikh-hasina-dacca-tente-de-reprendre-la-main_6826618_3210.html",
-   "s": "Le Monde · International",
-   "r": "geopolitique",
-   "d": "2026-12-30T16:46+00:00"
   }
  ],
  "fx": {
@@ -1427,12 +1427,12 @@
  "rates": {
   "fed_haut": {
    "v": 4.25,
-   "d": "2026-12-31",
+   "d": "2027-01-01",
    "since": "2026-12-10"
   },
   "fed_bas": {
    "v": 4.0,
-   "d": "2026-12-31",
+   "d": "2027-01-01",
    "since": "2026-12-10"
   },
   "brent": {

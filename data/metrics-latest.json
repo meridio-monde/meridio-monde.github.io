@@ -1,13 +1,13 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01T12:58+00:00",
- "generated_fr": "1 janv. 2027 · 13 h 58",
+ "generated": "2027-01-01T13:32+00:00",
+ "generated_fr": "1 janv. 2027 · 14 h 32",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 136
+   "n": 135
   },
   {
    "id": "macroeconomie",
@@ -32,7 +32,7 @@
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 16
+   "n": 17
   },
   {
    "id": "societe",
@@ -46,10 +46,10 @@
   }
  ],
  "sources": {
+  "Le Monde · International": 42,
+  "France 24": 49,
   "RFI": 48,
-  "France 24": 50,
-  "Le Monde · International": 43,
-  "Le Monde · Économie": 21,
+  "Le Monde · Économie": 23,
   "Le Monde · Planète": 15,
   "Le Monde · Sciences": 6,
   "Le Monde · Pixels": 8,
@@ -501,12 +501,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2027-01-01T12:58+00:00",
+   "at": "2027-01-01T13:32+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2027-01-01T06:42+00:00",
+   "at": "2027-01-01T12:59+00:00",
    "note": "à jour"
   },
   "post": {
