@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-02T11:38+00:00",
- "generated_fr": "2 janv. 2027 · 12 h 38",
+ "generated": "2027-01-02T12:03+00:00",
+ "generated_fr": "2 janv. 2027 · 13 h 03",
  "items": 200,
  "rubrics": [
   {
@@ -46,11 +46,11 @@
   }
  ],
  "sources": {
+  "RFI": 48,
   "France 24": 52,
   "Le Monde · Sciences": 4,
-  "RFI": 47,
   "Le Monde · International": 45,
-  "Le Monde · Planète": 14,
+  "Le Monde · Planète": 13,
   "Le Monde · Économie": 23,
   "Le Monde · Pixels": 6,
   "ONU Info": 7,
@@ -59,8 +59,8 @@
  "feeds": [
   {
    "name": "France 24",
-   "ok": true,
-   "n": 24
+   "ok": false,
+   "n": 0
   },
   {
    "name": "RFI",
@@ -521,12 +521,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2027-01-02T11:38+00:00",
+   "at": "2027-01-02T12:04+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2027-01-02T06:42+00:00",
+   "at": "2027-01-02T11:39+00:00",
    "note": "à jour"
   },
   "post": {
@@ -790,6 +790,11 @@
    "p": 2,
    "k": "légal",
    "t": "Compléter l'identité de l'éditeur (nom, adresse) dans config.json : obligatoire dès le premier don reçu sur Ko-fi."
+  },
+  {
+   "p": 2,
+   "k": "contenu",
+   "t": "Flux en panne : France 24. Vérifier l'adresse ou le remplacer."
   },
   {
    "p": 2,
