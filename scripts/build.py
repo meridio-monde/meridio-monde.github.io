@@ -180,7 +180,7 @@ def parse_feed(raw: bytes):
 
 
 # Expressions courantes dont un mot tromperait le tri (« espace aérien » n'est pas de l'espace, « état de santé » n'est pas de la science).
-FAUX_AMIS = re.compile(r"espaces? (?:aeriens?|maritimes?|publics?|physiques?|schengen)|etat de sante|ministere de la sante")
+FAUX_AMIS = re.compile(r"espaces? (?:aeriens?|maritimes?|publics?|physiques?|schengen)|climat (?:politique|social|de tension|de peur|de confiance|des affaires)|etat de sante|ministere de la sante")
 
 ARME = re.compile(r"(?:armes?|arsena(?:l|ux)|militarisation|dissuasion|ogives?|menace|essais?) nucleaires?")  # sujet militaire, pas d'énergie
 

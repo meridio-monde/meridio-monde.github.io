@@ -223,5 +223,14 @@
   "indicateur": "titres mal classés relevés chaque jour",
   "resultat": null,
   "commit": "calculateur livret A"
+ },
+ {
+  "date": "2027-01-02",
+  "constat": "Un titre sur le « climat politique » au Congo était classé en Énergie & Climat.",
+  "changement": "« Climat politique », « climat social » et expressions proches ne comptent plus comme le climat.",
+  "hypothese": "Moins d'erreurs de tri.",
+  "indicateur": "titres mal classés relevés chaque jour",
+  "resultat": null,
+  "commit": "tri « climat politique »"
  }
 ]
