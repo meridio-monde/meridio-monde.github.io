@@ -1,18 +1,18 @@
 {
- "date": "2027-01-01",
- "generated": "2027-01-01T13:32+00:00",
- "generated_fr": "1 janv. 2027 · 14 h 32",
+ "date": "2027-01-02",
+ "generated": "2027-01-02T06:41+00:00",
+ "generated_fr": "2 janv. 2027 · 7 h 41",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 135
+   "n": 131
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 25
+   "n": 24
   },
   {
    "id": "marches",
@@ -22,12 +22,12 @@
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 1
+   "n": 2
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 9
+   "n": 12
   },
   {
    "id": "energie-climat",
@@ -37,7 +37,7 @@
   {
    "id": "societe",
    "label": "Société",
-   "n": 3
+   "n": 4
   },
   {
    "id": "sciences",
@@ -46,16 +46,15 @@
   }
  ],
  "sources": {
-  "Le Monde · International": 42,
-  "France 24": 49,
-  "RFI": 48,
-  "Le Monde · Économie": 23,
-  "Le Monde · Planète": 15,
-  "Le Monde · Sciences": 6,
-  "Le Monde · Pixels": 8,
-  "ONU Info": 6,
-  "Le Monde · Argent": 2,
-  "Réserve fédérale": 1
+  "RFI": 47,
+  "Le Monde · International": 45,
+  "Le Monde · Économie": 26,
+  "Le Monde · Planète": 16,
+  "France 24": 45,
+  "Le Monde · Sciences": 5,
+  "Le Monde · Pixels": 7,
+  "ONU Info": 7,
+  "Le Monde · Argent": 2
  },
  "feeds": [
   {
@@ -116,7 +115,6 @@
  ],
  "traffic": {
   "daily": {
-   "2026-12-02": 0,
    "2026-12-03": 0,
    "2026-12-04": 0,
    "2026-12-05": 0,
@@ -147,13 +145,14 @@
    "2026-12-30": 0,
    "2026-12-31": 0,
    "2027-01-01": 1,
-   "2027-01-02": 0
+   "2027-01-02": 1,
+   "2027-01-03": 0
   },
   "pages": [
    {
     "path": "/",
     "title": "Meridio · Le monde, en clair",
-    "count": 15,
+    "count": 16,
     "event": false
    },
    {
@@ -214,7 +213,7 @@
   "refs": [
    {
     "name": "(direct)",
-    "count": 64
+    "count": 65
    },
    {
     "name": "github.com",
@@ -225,7 +224,7 @@
     "count": 1
    }
   ],
-  "total_30d": 74,
+  "total_30d": 75,
   "partages": 1,
   "soutenir_views": 2,
   "kofi_clicks": 1,
@@ -486,7 +485,8 @@
    "2026-12-29": 1,
    "2026-12-30": 1,
    "2026-12-31": 1,
-   "2027-01-01": 1
+   "2027-01-01": 1,
+   "2027-01-02": 1
   },
   "profile": {
    "handle": "meridio-world.bsky.social",
@@ -501,12 +501,12 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2027-01-01T13:32+00:00",
+   "at": "2027-01-02T06:41+00:00",
    "followers": 1
   },
   "profil": {
    "ok": true,
-   "at": "2027-01-01T12:59+00:00",
+   "at": "2027-01-01T13:33+00:00",
    "note": "à jour"
   },
   "post": {

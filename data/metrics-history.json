@@ -232,5 +232,23 @@
   },
   "visits_yesterday": 0,
   "visits_30d": 74
+ },
+ {
+  "date": "2027-01-02",
+  "items": 200,
+  "feeds_ok": 11,
+  "feeds": 11,
+  "rub": {
+   "geopolitique": 131,
+   "macroeconomie": 24,
+   "marches": 3,
+   "entreprises": 2,
+   "technologie": 12,
+   "energie-climat": 17,
+   "societe": 4,
+   "sciences": 7
+  },
+  "visits_yesterday": 1,
+  "visits_30d": 75
  }
 ]
