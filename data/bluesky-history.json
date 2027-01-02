@@ -237,6 +237,25 @@
    "quotes": 0,
    "visits": 0,
    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wneprvamu5wq5uez2b4zv2ov/bafkreidtbp32jm7reqcw7pex2cp4oal2wqaqtrbggsxjbepffqd75est2q"
+  },
+  {
+   "date": "2027-01-02",
+   "uri": "at://did:plc:wneprvamu5wq5uez2b4zv2ov/app.bsky.feed.post/3n644avq56s2q",
+   "cid": "bafyreib3e26cekhlinbg3r3a5nj3dgrikdrg7f7b2qtwkivb6k7rl2w6te",
+   "format": "chiffre",
+   "rubric": "marches",
+   "link": "https://meridio-monde.github.io/indicateurs.html?utm_source=bluesky&utm_campaign=2027-01-02",
+   "page": "indicateurs.html",
+   "image": true,
+   "images": 1,
+   "serie": "brent",
+   "text": "Le chiffre du jour : 88,09 $\n\nLe baril de pétrole Brent, au 29 décembre. C'est 11,8 % de moins qu'il y a un mois.\n\nLe prix à la pompe suit souvent celui du pétrole, avec un peu de retard.\n\n→ Les autres repères : meridio-monde.github.io\n#bourse #finance",
+   "sources": [],
+   "likes": 0,
+   "reposts": 0,
+   "replies": 0,
+   "quotes": 0,
+   "visits": null
   }
  ],
  "followers": {
