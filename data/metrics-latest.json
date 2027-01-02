@@ -1,18 +1,18 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-02T06:42+00:00",
- "generated_fr": "2 janv. 2027 · 7 h 42",
+ "generated": "2027-01-02T11:38+00:00",
+ "generated_fr": "2 janv. 2027 · 12 h 38",
  "items": 200,
  "rubrics": [
   {
    "id": "geopolitique",
    "label": "Géopolitique",
-   "n": 132
+   "n": 140
   },
   {
    "id": "macroeconomie",
    "label": "Macroéconomie",
-   "n": 24
+   "n": 22
   },
   {
    "id": "marches",
@@ -22,17 +22,17 @@
   {
    "id": "entreprises",
    "label": "Entreprises",
-   "n": 2
+   "n": 1
   },
   {
    "id": "technologie",
    "label": "Technologie & IA",
-   "n": 12
+   "n": 10
   },
   {
    "id": "energie-climat",
    "label": "Énergie & Climat",
-   "n": 16
+   "n": 15
   },
   {
    "id": "societe",
@@ -42,17 +42,17 @@
   {
    "id": "sciences",
    "label": "Sciences",
-   "n": 7
+   "n": 5
   }
  ],
  "sources": {
+  "France 24": 52,
+  "Le Monde · Sciences": 4,
   "RFI": 47,
   "Le Monde · International": 45,
-  "Le Monde · Économie": 26,
-  "Le Monde · Planète": 16,
-  "France 24": 45,
-  "Le Monde · Sciences": 5,
-  "Le Monde · Pixels": 7,
+  "Le Monde · Planète": 14,
+  "Le Monde · Économie": 23,
+  "Le Monde · Pixels": 6,
   "ONU Info": 7,
   "Le Monde · Argent": 2
  },
@@ -485,7 +485,7 @@
     "serie": "brent",
     "text": "Le chiffre du jour : 88,09 $\n\nLe baril de pétrole Brent, au 29 décembre. C'est 11,8 % de moins qu'il y a un mois.\n\nLe prix à la pompe suit souvent celui du pétrole, avec un peu de retard.\n\n→ Les autres repères : meridio-monde.github.io\n#bourse #finance",
     "sources": [],
-    "likes": 0,
+    "likes": 1,
     "reposts": 0,
     "replies": 0,
     "quotes": 0,
@@ -521,7 +521,7 @@
  "bluesky_status": {
   "stats": {
    "ok": true,
-   "at": "2027-01-02T06:42+00:00",
+   "at": "2027-01-02T11:38+00:00",
    "followers": 1
   },
   "profil": {
